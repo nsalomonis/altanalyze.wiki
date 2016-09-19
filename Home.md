@@ -4,4 +4,4 @@ AltAnalyze is a freely available, open-source and cross-platform program that al
 
 **News Update** [9/18/14](News)
 
-![http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg](http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg)
+![http://www.altanalyze.org/image/AltAnalyze_structure_v3.jpg](http://www.altanalyze.org/image/AltAnalyze_structure_v3.jpg)
