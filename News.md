@@ -2,6 +2,12 @@
 
 Proceed [here](UpdateHistory) for detailed software version update information.
 
+## 8-23-15 ##
+We have migrated this Wiki and code repository to Github. However, documentation on this site remains accessible (specifically for version less than AltAnalyze 2.0.9.1).
+
+## 8-21-15 ##
+A radically improved version of AltAnalyze, version 2.0.9.1, is now available. This software includes improved algorithms for single-cell expression analysis ICGS, a new standalone Interactive Results Viewer, direct pseudo-alignment and quantification from FASTQ files (single or paired-end) using kallisto, a direct BAM file interface, support for Sashimi-Plots built in, new statistical methods (stringent PSI algorithm, q-value), pseudo-temporally ordering of samples with Monocle via a connection to R and more. For details please see the UpdateHistory. 
+
 ## 3-22-15 ##
 A new version of AltAnalyze, version 2.0.9, is now available with new algorithms, improved functionality and significantly enhanced features. This version represents a significant advance upon previous version. Major highlights of this version are 1) multiple independent tools and workflows for single-cell gene expression and splicing analyses (Iterative Clustering and Driver Selection or ICDS), 2) major improvements to the heatmap viewer with integrated pathway enrichment, visualization options, advanced correlation methods and interactive gene and TreeView linkouts, 3) a new splicing analysis algorithm called Reciprocal-isoform Percent Spliced In (Ri-PSI) provides improved accuracy in alternative splicing and promoter identification., 4) support for Affymetrix HTA2.0 arrays, 4) integrated support for TCGA junction expression files, 5) interactive Venn Diagrams and the ability to store gene signatures, 6) improved results menu, 7) improved PCA, MarkeFinder, network analysis, enrichment analysis, alternative exon visualization and clustering features. A number of important bug fixes have also been made.
 
