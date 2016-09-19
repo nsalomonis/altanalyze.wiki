@@ -1,7 +1,7 @@
 AltAnalyze is a freely available, open-source and cross-platform program that allows you to take [RNASeq](RNASeq) or relatively raw microarray data (CEL files or normalized), identify predicted alternative splicing or alternative promoter changes and view how these changes may affect protein sequence, domain composition, and microRNA targeting. AltAnalyze is compatible with any [RNASeq](RNASeq) data (exons and/or junctions), several Affymetrix splicing sensitive array types ([Gene 1.0](AffyGeneArray), [Exon 1.0](AffyExonArray), [junction](JAY)) as well as many [conventional array-types](CompatibleArrays) (e.g., Affymetrix, Illumina, Agilent). This software requires no advanced knowledge of bioinformatics programs or scripting. All you will need are your junction/exon read or microarray files along with some simple descriptions of the conditions that you're analyzing. [RNASeq](RNASeq) support is introduced in [AltAnalyze 2.0](http://code.google.com/p/altanalyze/downloads/list?can=2&q=version+2.02).
 
-[AltAnalyze documentation](http://www.altanalyze.org/help_main.htm), installers are provided on this website as well as at http://www.altanalyze.org. For questions not addressed here, please [contact us](ContactUs).
+[AltAnalyze documentation](http://www.altanalyze.org/help_main.htm), stand-alone archives are provided at [sourceforge](https://sourceforge.net/projects/altanalyze/files/) as well as at [github](https://github.com/nsalomonis/altanalyze). For questions not addressed here, please [contact us](ContactUs).
 
-**News Update** [9/18/14](News)
+**News Update** [8/31/16](News)
 
 ![http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg](http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg)
