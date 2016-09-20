@@ -2,7 +2,7 @@
 
 Using the new integrated Kallisto pseudoalingment and TPM quantification method, AltAnalyze completely automates gene expression analysis from beginning to end. 
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=Jylu-V7FmpY' target='_blank'><img src='http://img.youtube.com/vi/npz34x0oILE/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=Jylu-V7FmpY' target='_blank'><img src='http://img.youtube.com/vi/Jylu-V7FmpY/0.jpg' width='425' height=344 /></a>
 
 # Bulk and Single-Cell RNA-Seq Analysis #
 
@@ -16,7 +16,7 @@ Video illustrating how easy it is to analyze transcriptome datasets in AltAnalyz
 
 # The AltAnalyze Interactive Results Viewer #
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=JNA087qBZsc' target='_blank'><img src='http://img.youtube.com/vi/npz34x0oILE/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=JNA087qBZsc' target='_blank'><img src='http://img.youtube.com/vi/JNA087qBZsc/0.jpg' width='425' height=344 /></a>
 
 # How to Create a Pathway for WikiPathways in PathVisio #
 
