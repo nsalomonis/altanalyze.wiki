@@ -36,7 +36,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Interactive merging of text files
   * Interactive results visualization of AltAnalyze produced tables and image files (InteractiveResultsViewer)
 
-=== Databases ===
+### Databases ###
 
   * Over 60 species databases (varying per database version), centralized around Ensembl versions (refereed to as EnsMart).
   * Multiple versions of Ensembl supported (updated 1-2 times per year)
@@ -45,7 +45,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * GO-Elite gene marker database.
   * Downloadable versions from the GUI or command-line. 
 
-=== RNA-Seq Initial Processing ===
+### RNA-Seq Initial Processing ###
 
   * Read pseudo-alignment and gene/isoform quantification (TPM) via direct integration Kallisto (local version included with the software). FASTA files automatically downloaded for the associated version of Ensembl.
   * BAM file import support for TopHat, STAR and others. If the XS tag is missing from the BAM, AltAnalyze will use the locally installed database to filter and identify junction reads in a strand-aware manner.
@@ -55,7 +55,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Exon and junction-level quantification and gene-level RPKM calculation for output from TopHat or STAR (BED or BAM), BioScope or TCGA.
   * Gene and isoform (Ensembl transcript, RefSeq ID) support for pre-processed expression files produced from outside tools (e.g., RSEM, Express, Cufflinks).
 
-=== Microarray Initial Processing ===
+### Microarray Initial Processing ###
 
   * Affymetrix splicing sensitive microarray support (CEL files) with pre-built gene and isoform annotations included. RMA normalization is applied for exon, junction and gene-level quantification along with DABG p-value calculation.
   * Gene-level quantification for Affymetrix and Agilent mRNA arrays.
@@ -63,7 +63,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Expression normalization for any tabular dataset using quantile normalization or Combat.
   * Log2 transformation.
 
-=== Gene Expression Analysis ===
+### Gene Expression Analysis ###
 
   * Calculation of fold and comparison statistics. Non-adjusted pair-wise group p-values calculated using multiple available options and adjusted p-values using Benjamini-Hochberg or q-values. ANOVA group statistics calculated comparing all annotated groups.
   * Expression filtering options at the gene or exon-level.
@@ -79,7 +79,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Pathway visualization upon any existing WikiPathways, including those you just made (automatically from [GOElite GO-Elite] or manually).
 
 
-=== Alternative Splicing Analysis ===
+### Alternative Splicing Analysis ###
 
   * Exon-level splicing-index/FIRMA analysis for any exon-sensitive profiling platform (Affymerix exon array, junction array, RNA-Seq)
   * Reciprocal junction splicing analyses for RNA-Seq and junction arrays (ASPIRE, LinearRegression, junction-centric Percent Spliced In (PSI)).
@@ -96,7 +96,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Isoform differential expression analysis (Kallisto output).
   * ICGS analysis of PSI results.
  
-=== Gene-Set Enrichment Analysis ===
+### Gene-Set Enrichment Analysis ###
   * Pruned ontology results sets (GeneOntology, DiseaseOntology, PhenotypeOntology).
   * Multiple pathway sources (WikiPathways, Reactome, PathwayCommons, KEGG).
   * Multiple regulatory prediction analyses (PAZAR/Amadeus experimental transcription factor, WholeGenomeRVista transcription factor, microRNA binding sites detected by two or more algorithms).
@@ -105,7 +105,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Automated gene-to-term network visualization.
   * Automated comparison of enrichment results via hierarchical clustering and heatmap visualization.
 
-=== Advanced Clustering Analyses ===
+### Advanced Clustering Analyses ###
   * Hierarchical clustering using all default SciPy associated methods and metrics.
   * Automated connection to R and use of HOPACH clustering for improved cluster delineation.
   * Multiple color gradients, scaling and normalization options.
@@ -120,6 +120,5 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Store results into your local gene-set library for future clustering or GO-Elite analyses.
   * Perform [ICGS] on an input expression dataset (unsupervised), with or without additionally supplied genes or gene-sets (supervised).
 
-
-=== Other Analyses ===
+### Other Analyses ###
   * See [Tutorials].
