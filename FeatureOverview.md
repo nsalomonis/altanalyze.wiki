@@ -6,8 +6,8 @@ The below items are a current list of available features in AltAnalyze as of ver
 ## Interfaces ##
 
   * Graphical User-Interface - AltAnalyze
-  * Graphical User-Interface - [InteractiveResultsViewer AltAnalyze Results Viewer]
-  * [CommandLineMode  Command-line AltAnalyze]
+  * Graphical User-Interface - [AltAnalyze Results Viewer](InteractiveResultsViewer)
+  * [Command-line AltAnalyze](CommandLineMode)
 
 ## Major Features ##
 
