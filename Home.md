@@ -72,9 +72,9 @@ Tables are formatted (and referenced) in much the same way as figures. Simply re
 
 A list of reference material for the wiki (papers, etc.) can be found in [References](References). Each citation is formatted as follows:
 
-    <a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
+    1. <a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
 
-<a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
+1. <a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
 
 After adding a new citation there, it can be linked to in text as follows:
 
