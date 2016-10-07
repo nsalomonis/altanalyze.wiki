@@ -6,13 +6,15 @@ AltAnalyze is an extremely user-friendly and open-source analysis tool that can 
 
 ![http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg](http://www.altanalyze.org/image/AltAnalyze_structure_v4.jpg)
 
+---
+
 # Tips for Editing this Wiki
 
-In order for the content/appearance of this wiki to be consistent and play nicely with the auto-generated help documentation located on Read The Docs (ADD LINK!), there are a few guidelines to follow when editing wiki pages here:
+In order for the content/appearance of this wiki to be consistent and play nicely with the auto-generated help documentation located on Read The Docs (ADD LINK!), there are a few suggested guidelines to follow when editing wiki pages here:
 
 ## Links
 
-Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fine on GitHub wiki pages, but just show up as text when moved over to RTD. You need to make it a link as follows:
+Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fine on GitHub wiki pages, but just show up as text when moved over to RTD. You need to make them links as follows:
 
     This is a bare URL: http://www.this-page-intentionally-left-blank.org/  
     ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
@@ -21,3 +23,73 @@ Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fi
 This is a bare URL: http://www.this-page-intentionally-left-blank.org/  
 ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
 ... although better text is better: [Let's get meta!](http://www.this-page-intentionally-left-blank.org/)
+
+## Figures
+
+A nice way to display figures is to use an `h3` header for the figure name (so it can be referenced), followed by a link to the image, a blank line, some text for the caption, then a horizontal rule. The reference name will be the figure name made lowercase with spaces replaced by hyphens and other characters removed (example below):
+
+    ### Figure: Test
+    ![](images/onlyATest.jpg)
+
+    **This is a test:** Had this been an actual figure, it would have been informative. This is only a test.
+    ***
+    
+    [Show me the figure!](Home#figure-test)
+
+### Figure: Test
+![](images/onlyATest.jpg)
+
+**This is a test:** Had this been an actual figure, it would have been informative. This is only a test.
+***
+    
+[Show me the figure!](Home#figure-test)
+
+## Tables
+
+Tables are formatted (and referenced) in much the same way as figures. Simply replace the image link with the table format below (created using pipes `|`). The table must be preceded by a blank line and there must be at least 3 hyphens in each column of the second row for the table to render properly. You can add whitespace to make the text easier to read (it doesn't matter for the final Markdown display, though):
+
+    ### Table 
+
+    | | Column 1 | Column 2 | Column 3 |
+    | --- |:--- |:---:| ---:|
+    | Justification | Left | Center | Right |
+    | Numbers       | 25   | 6      | 2     |
+
+    **Data:** Mmmmmmmm, data.
+    ***
+
+### Table 
+
+| | Column 1 | Column 2 | Column 3 |
+| --- |:--- |:---:| ---:|
+| Justification | Left | Center | Right |
+| Numbers       | 25   | 6      | 2     |
+
+**Data:** Mmmmmmmm, data.
+***
+
+## References
+
+
+
+    <a name="Salomonis2007"></a>Salomonis N, *et al.* (2007) [GenMAPP 2: new features and resources for pathway analysis.](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-217) *BMC Bioinformatics* 8:217.
+
+## Extra HTML elements
+
+Some extra HTML elements that I know of so far that work fine both on the GitHub wiki pages and on RTD:
+
+- Anchors:
+
+        [You never take me anywhere!](Home#Lets_go_here)
+        
+        <a name="Lets_go_here"></a>Here you go.
+
+    [You never take me anywhere!](Home#Lets_go_here)
+    
+    <a name="Lets_go_here"></a>Here you go.
+
+- Sub/Superscript:
+
+        Been a while since I used L<sup>A</sup>T<sub>E</sub>X.
+
+    Been a while since I used L<sup>A</sup>T<sub>E</sub>X.
