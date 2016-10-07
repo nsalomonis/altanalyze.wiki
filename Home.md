@@ -10,7 +10,12 @@ AltAnalyze is an extremely user-friendly and open-source analysis tool that can 
 
 In order for the content/appearance of this wiki to be consistent and play nicely with the auto-generated help documentation located on Read The Docs (ADD LINK!), there are a few guidelines to follow when editing wiki pages here:
 
-## Lists
+## Links
 
-Lists need to be preceded by a blank line
--not like this
+Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fine on GitHub wiki pages, but just show up as text when moved over to RTD. You need to make it a link as follows:
+
+    This is a bare URL: http://www.this-page-intentionally-left-blank.org/
+    This will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/][(http://www.this-page-intentionally-left-blank.org/)
+
+This is a bare URL: http://www.this-page-intentionally-left-blank.org/
+This will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/][(http://www.this-page-intentionally-left-blank.org/)
