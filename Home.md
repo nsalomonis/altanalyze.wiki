@@ -17,5 +17,5 @@ Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fi
     This is a bare URL: http://www.this-page-intentionally-left-blank.org/
     This will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/][(http://www.this-page-intentionally-left-blank.org/)
 
-This is a bare URL: http://www.this-page-intentionally-left-blank.org/
-This will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/][(http://www.this-page-intentionally-left-blank.org/)
+This is a bare URL: http://www.this-page-intentionally-left-blank.org/  
+This will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)
