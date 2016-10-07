@@ -14,10 +14,10 @@ In order for the content/appearance of this wiki to be consistent and play nicel
 
 Bare URLs (i.e. text copied and pasted from a browser URL bar) end up linking fine on GitHub wiki pages, but just show up as text when moved over to RTD. You need to make it a link as follows:
 
-    This is a bare URL: http://www.this-page-intentionally-left-blank.org/
-    ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/][(http://www.this-page-intentionally-left-blank.org/)  
-    ... although better text is better: [Let's get meta!][(http://www.this-page-intentionally-left-blank.org/)
+    This is a bare URL: http://www.this-page-intentionally-left-blank.org/  
+    ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
+    ... although better text is better: [Let's get meta!](http://www.this-page-intentionally-left-blank.org/)
 
 This is a bare URL: http://www.this-page-intentionally-left-blank.org/  
-... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)
-... although better text is better: [Let's get meta!][(http://www.this-page-intentionally-left-blank.org/)
+... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
+... although better text is better: [Let's get meta!](http://www.this-page-intentionally-left-blank.org/)
