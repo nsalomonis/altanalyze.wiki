@@ -48,7 +48,7 @@ A nice way to display figures is to use an `h3` header for the figure name (so i
 
 Tables are formatted (and referenced) in much the same way as figures. Simply replace the image link with the table format below (created using pipes `|`). The table must be preceded by a blank line and there must be at least 3 hyphens in each column of the second row for the table to render properly. You can add whitespace to make the text easier to read (it doesn't matter for the final Markdown display, though):
 
-    ### Table 
+    ### Table: Test
 
     | | Column 1 | Column 2 | Column 3 |
     | --- |:--- |:---:| ---:|
@@ -58,7 +58,7 @@ Tables are formatted (and referenced) in much the same way as figures. Simply re
     **Data:** Mmmmmmmm, data.
     ***
 
-### Table 
+### Table: Test
 
 | | Column 1 | Column 2 | Column 3 |
 | --- |:--- |:---:| ---:|
@@ -70,9 +70,17 @@ Tables are formatted (and referenced) in much the same way as figures. Simply re
 
 ## References
 
+A list of reference material for the wiki (papers, etc.) can be found in [References](References). Each citation is formatted as follows:
 
+    <a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
 
-    <a name="Salomonis2007"></a>Salomonis N, *et al.* (2007) [GenMAPP 2: new features and resources for pathway analysis.](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-217) *BMC Bioinformatics* 8:217.
+<a name="Doe2016"></a>Doe J, *et al.* (2016) [I can't Google myself!](https://en.wikipedia.org/wiki/John_Doe) *Journal* 1:2-3.
+
+After adding a new citation there, it can be linked to in text as follows:
+
+    You think you have problems?<sup>[\[Doe2016\]](References#Doe2016)</sup>
+
+You think you have problems?<sup>[\[Doe2016\]](Home#Doe2016)</sup>
 
 ## Extra HTML elements
 
