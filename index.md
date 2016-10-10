@@ -1,5 +1,4 @@
-<img src="/images/logo.gif" style="width: 200px;"/>
-![](images/logo.gif)
+![](images/logo.gif =250x)
 
 [About Us](AboutUs)
 
