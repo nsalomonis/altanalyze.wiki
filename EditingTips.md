@@ -14,6 +14,24 @@ This is a bare URL: http://www.this-page-intentionally-left-blank.org/
 ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
 ... although better text is better: [Let's get meta!](http://www.this-page-intentionally-left-blank.org/)
 
+## Code Blocks
+
+Code-coloring for blocks of command-line code seems to look best when specifying `javascript`:
+
+    ```javascript
+    python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
+      --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none
+      --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
+    ```
+
+```javascript
+python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
+  --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none
+  --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
+```
+
+Also, breaking the command up into multiple lines makes it easier to read (no horizontal scrollbar), although admittedly it does interfere with the ability to cut and paste commands.
+
 ## Figures
 
 A nice way to display figures is to use an `h3` header for the figure name (so it can be referenced), followed by a link to the image, a blank line, some text for the caption, then a horizontal rule. The reference name will be the figure name made lowercase with spaces replaced by hyphens and other characters removed (example below):
@@ -72,7 +90,7 @@ After adding a new citation there, a pretty link in the text can be made as foll
 
 You think you have problems?<sup>[\[Doe2016\]](EditingTips#Doe2016)</sup>
 
-## Extra HTML elements
+## Extra HTML Elements
 
 Some extra HTML elements that I know of so far that work fine both on the GitHub wiki pages and on RTD:
 
