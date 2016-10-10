@@ -18,8 +18,7 @@ _Build Exon BED file from BAM_
 **For a Single BAM File**
 
 ```javascript
-bamToBed -i accepted_hits.bam -split| coverageBed -a stdin 
-  -b /home/user/BAMtoBED/Hs_cancer_exons.bed > /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
+bamToBed -i accepted_hits.bam -split| coverageBed -a stdin -b /home/user/BAMtoBED/Hs_cancer_exons.bed > /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
 ```
 
 **For Many BAM Files (one per folder)**
