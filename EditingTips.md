@@ -91,3 +91,11 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
         Been a while since I used L<sup>A</sup>T<sub>E</sub>X.
 
     Been a while since I used L<sup>A</sup>T<sub>E</sub>X.
+
+- HTML image syntax:
+
+    If you need to resize an image, you'll have to use HTML image syntax to do it:
+
+        <img src="images/onlyATest.jpg" width="200"/>
+
+    <img src="images/onlyATest.jpg" width="200"/>
