@@ -3,7 +3,7 @@ theme: readthedocs
 site_name: AltAnalyze
 site_description: Documentation for AltAnalayze
 
-repo_url: https://github.com/kpeaton/altanalyze_wikitest/wiki
+repo_url: https://github.com/nsalomonis/altanalyze/wiki
 docs_dir: ''
 
 pages:
