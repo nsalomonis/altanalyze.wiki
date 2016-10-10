@@ -24,7 +24,7 @@ A nice way to display figures is to use an `h3` header for the figure name (so i
     **This is a test:** Had this been an actual figure, it would have been informative. This is only a test.
     ***
     
-    [Show me the figure!](Home#figure-test)
+    [Show me the figure!](EditingTips#figure-test)
 
 ### Figure: Test
 ![](images/onlyATest.jpg)
@@ -32,7 +32,7 @@ A nice way to display figures is to use an `h3` header for the figure name (so i
 **This is a test:** Had this been an actual figure, it would have been informative. This is only a test.
 ***
     
-[Show me the figure!](Home#figure-test)
+[Show me the figure!](EditingTips#figure-test)
 
 ## Tables
 
@@ -70,7 +70,7 @@ After adding a new citation there, a pretty link in the text can be made as foll
 
     You think you have problems?<sup>[\[Doe2016\]](References#Doe2016)</sup>
 
-You think you have problems?<sup>[\[Doe2016\]](Home#Doe2016)</sup>
+You think you have problems?<sup>[\[Doe2016\]](EditingTips#Doe2016)</sup>
 
 ## Extra HTML elements
 
@@ -78,11 +78,11 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
 
 - Anchors:
 
-        [You never take me anywhere!](Home#Lets_go_here)
+        [You never take me anywhere!](EditingTips#Lets_go_here)
         
         <a name="Lets_go_here"></a>Here you go.
 
-    [You never take me anywhere!](Home#Lets_go_here)
+    [You never take me anywhere!](EditingTips#Lets_go_here)
     
     <a name="Lets_go_here"></a>Here you go.
 
