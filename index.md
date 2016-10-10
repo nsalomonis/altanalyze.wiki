@@ -1,4 +1,4 @@
-<img src="images/logo.gif" width="300"/>
+<img src="images/logo.gif" width="400"/>
 
 [About Us](AboutUs)
 
