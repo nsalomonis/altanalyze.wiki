@@ -4,4 +4,4 @@ The AltMouse array is an older generation (2002) Affymetrix exon-exon junction m
 
 ## Details ##
 
-AltMouse junction array analysis methods and database structure are described in more detail in [Salomonis N. et al. PNAS 2010](http://www.pnas.org/content/107/23/10514) and in the [AltAnalyze documentation](Documentation).
+AltMouse junction array analysis methods and database structure are described in more detail in the [AltAnalyze documentation](http://altanalyze.readthedocs.io/en/latest/) and elsewhere<sup>[\[Salomonis2010\]](References#Salomonis2010)</sup>.
