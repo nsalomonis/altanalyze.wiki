@@ -33,3 +33,5 @@
 1. <a name="Singer2015"></a>Singer E, *et al.* (2015) [Reactive oxygen species-mediated therapeutic response and resistance in glioblastoma.](http://www.nature.com/cddis/journal/v6/n1/full/cddis2014566a.html) *Cell Death Dis* 6:e1601.
 
 1. <a name="Krek2005"></a>Krek A, *et al.* (2005) [Combinatorial microRNA target predictions.](http://www.nature.com/ng/journal/v37/n5/full/ng1536.html) *Nat Genet* 37:495-500.
+
+1. <a name="Salomonis2010"></a>Salomonis N, *et al.* (2010) [Alternative splicing regulates mouse embryonic stem cell pluripotency and differentiation.](http://www.pnas.org/content/107/23/10514) *PNAS* 107(23):10514–10519.
