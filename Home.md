@@ -4,6 +4,5 @@ AltAnalyze documentation can be found on [Read The Docs](http://altanalyze.readt
 
 **News Update** [8/31/16](News)
 
-![](images/AltAnalyzeOverview.gif)
 
-***
+![](images/AltAnalyzeOverview.gif)
