@@ -1,3 +1,4 @@
+<img src="/images/logo.gif" style="width: 200px;"/>
 ![](images/logo.gif)
 
 [About Us](AboutUs)
