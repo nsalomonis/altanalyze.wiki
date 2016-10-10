@@ -1,6 +1,6 @@
 ## Statistical Methods Implemented in AltAnalyze ##
 
-AltAnalyze implements various previously described algorithms for gene expression quantification, differential gene expression, alternative exon expression and feature/pathway over-representation. These algorithms are implemented in the context of a rigorous exon/transcript annotation framework, based on data from Ensembl and UCSC mRNAs. Details on all of these methods is **[provided here](http://www.altanalyze.org/help.htm)**.
+AltAnalyze implements various previously described algorithms for gene expression quantification, differential gene expression, alternative exon expression and feature/pathway over-representation. These algorithms are implemented in the context of a rigorous exon/transcript annotation framework, based on data from Ensembl and UCSC mRNAs. Details on all of these methods is **[provided here](http://altanalyze.readthedocs.io/en/latest/)**.
 
 In general, implemented methods include:
 
