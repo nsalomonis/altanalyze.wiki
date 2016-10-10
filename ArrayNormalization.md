@@ -16,14 +16,14 @@ Using AltAnalyze to directly process your CEL files is the simplest option for m
 Option 2) Affymetrix Expression Console (Windows Only)
 An alternative to processing CEL files in AltAnalyze is the program Affymetrix Expression Console. Users using this program have additional options for array annotation and summarization (e.g. PLIER summarization). This program supports multiple microarray platforms, normalization algorithms and is able to download necessary library files. A pictorial view of these directions, including most of these steps is available [here](http://domaingraph.bioinf.mpi-inf.mpg.de/docu/affy_pre.php). To begin:
 
-  * Download Expression Console from [here](http://www.affymetrix.com/products_services/software/specific/expression_console_software.affx). Prior to downloading this software, you must sign up for a free Affymetrix account.
+  * Download Expression Console from [here](http://www.affymetrix.com/estore/browse/level_seven_software_products_only.jsp?productId=131414&categoryId=35623#1_1). Prior to downloading this software, you must sign up for a free Affymetrix account.
   * Extract the compressed download to a temporary new folder. Open the file with the extension ".exe" to install the software.
   * Go to the Windows Start Menu>All Programs>Affymetrix>Expression Console
   * Expression Console will prompt to you enter a new user profile name. Do so.
   * Select the Menu option File>New Study.
   * Select the "Download library files..." option from the File menu and enter your Affymetrix website username and password. Select the array type you will be analyzing data from (e.g., HuEx-1\_0-st-v2 or MOE430A). Expression Console will download the necessary library files.
   * After the download is complete, in the new window, select Add Intensity Files. Select the folder that contains your .CEL files (note: if you are looking for the Desktop, you'll need to go to C:\Documents and Settings\<your user name>\Desktop) and shift-select all .CEL files you wish to analyze.
-  * Select the button "Run Analysis" and under "Available Analyses" select the RMA analysis for your array (recommended). For an Exon 1.0 ST array, select "Exon Level - All: RMA-Sketch (including speculative content)" (recommended - full is also alright, but excludes some content).  For all other arrays, choose RMA analysis option.
+  * Select the button "Run Analysis" and under "Available Analyses" select the RMA analysis for your array (recommended). For an Exon 1.0 ST array, select "Exon Level - All: RMA-Sketch (including speculative content)" (recommended - full is also alright, but excludes some content). For all other arrays, choose RMA analysis option.
   * When prompted to add a suffix name for the study type any name or no name.
   * Expression Console will now run. This may take 30 minutes or longer, depending on the number and type of arrays. If analyzing exon array data, when finished, two new files will be saved to the folder containing your CEL files named "rma-exon-all.summary.txt' (expression file) and "dabg.summary.txt" (detection p-value file), otherwise, only an expression file will be saved. If you like you can also perform QC on your data by checking out the QC options on the lower right hand part of the Expression Console screen.
   * (**Exon array analyses**) Re-name these two files from "rma-exon-all.summary.txt' to "exp.hESC\_differentiation.txt" and "dabg.summary.txt" to "stats.hESC\_differentiation.txt" or whatever you would like to call your experiment.
@@ -35,7 +35,7 @@ An alternative to processing CEL files in AltAnalyze is the program Affymetrix E
 Affymetrix Power Tools (APT) provides similar analysis options to those found in Expression Console, but is not restricted to Windows. Unlike Expression Console, APT has a command line interface as opposed to a graphical user interface (GUI). Two modules for APT are bundled with AltAnalyze that allow users to easily process CEL files using the APT via the AltAnalyze GUI as well as calculate MiDAS p-values for pair-wise comparisons (see AltAnalyze ReadMe or tutorial 2).
 
 ### Installing APT ###
-Download APT for your operating system at: http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx#1_2. Unzip the program archive and install APT from the extracted installer.
+Download APT for your operating system [here](http://www.affymetrix.com/estore/partners_programs/programs/developer/tools/powertools.affx#1_2). Unzip the program archive and install APT from the extracted installer.
 
 **Additional Files**
 
