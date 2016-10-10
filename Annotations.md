@@ -1,6 +1,6 @@
 ## Annotations Provided in AltAnalyze ##
 
-Annotations are provided for the various analyses in AltAnalyze at the level of genes, alternative exons, splicing events, microRNA binding sites and proteins. A full description of these annotations can be found in the **[full online documentation](http://www.altanalyze.org/help.htm)**.
+Annotations are provided for the various analyses in AltAnalyze at the level of genes, alternative exons, splicing events, microRNA binding sites and proteins. A full description of these annotations can be found in the **[full online documentation](http://altanalyze.readthedocs.io/en/latest/)**.
 
 ### Gene Expression Results ###
 
@@ -25,8 +25,8 @@ Alternative isoform data is obtained through extraction of transcript data from 
   1. junctions
   1. exon/junction aligning protein domains (Ensembl)
   1. exon/junction aligning protein motifs (UniProt)
-  1. exon aligning microRNA binding sites ([various](http://www.altanalyze.org/help.htm#microrna))
-  1. [alternative splicing events, promoters and polyadenylation](http://www.altanalyze.org/help.htm#as_predict)
+  1. exon aligning microRNA binding sites ([various](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview))
+  1. [alternative splicing events, promoters and polyadenylation](Algorithms#alternative-splicing-prediction)
 
 ### Pathway Over-representation ###
 
