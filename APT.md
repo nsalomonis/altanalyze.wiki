@@ -6,4 +6,4 @@ APT files for Affymetrix array normalization (RMA) and alternative exon analysis
 
 # Details #
 
-http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx
+[http://www.affymetrix.com/estore/partners_programs/programs/developer/tools/powertools.affx](http://www.affymetrix.com/estore/partners_programs/programs/developer/tools/powertools.affx)
