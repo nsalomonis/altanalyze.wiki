@@ -1,4 +1,4 @@
-![](images/logo.gif =250x)
+![](images/logo.gif)
 
 [About Us](AboutUs)
 
