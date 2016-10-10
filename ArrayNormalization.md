@@ -57,7 +57,9 @@ Go to the Affymetrix website and download the corresponding Library files for yo
   * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
   * Type in the following APT command to have APT create an expression and detection p-value files, in this example, for the human exon array:
 
-apt-probeset-summarize  -p HuEx-1\_0-st-v2.[r2](https://code.google.com/p/altanalyze/source/detail?r=2).pgf  -c HuEx-1\_0-st-v2.[r2](https://code.google.com/p/altanalyze/source/detail?r=2).clf  -b HuEx-1\_0-st-v2.[r2](https://code.google.com/p/altanalyze/source/detail?r=2).antigenomic.bgp  --qc-probesets HuEx-1\_0-st-v2.[r2](https://code.google.com/p/altanalyze/source/detail?r=2).qcc  -s HuEx-1\_0-st-v2.[r2](https://code.google.com/p/altanalyze/source/detail?r=2).dt1.hg18.full.ps  -a rma-sketch -a dabg -o output-gene  --cel-files celfiles.txt
+```javascript
+apt-probeset-summarize  -p HuEx-1\_0-st-v2.r2.pgf  -c HuEx-1\_0-st-v2.r2.clf  -b HuEx-1\_0-st-v2.r2.antigenomic.bgp  --qc-probesets HuEx-1\_0-st-v2.r2.qcc  -s HuEx-1\_0-st-v2.r2.dt1.hg18.full.ps  -a rma-sketch  -a dabg  -o output-gene  --cel-files celfiles.txt
+```
 
 **Gene Arrays**
 
