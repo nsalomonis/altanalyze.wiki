@@ -4,6 +4,6 @@ AltInteract is a currently undeveloped plugin for Cytoscape in the early plannin
 
 As an additional functionality, this plugin will include the option of creating new interaction networks from alternatively expressed AltAnalyze genes via the plugin [GeneMANIA](http://www.genemania.org/plugin/). To obtain an overall of all disrupted interactions for all pathways, a separate project will be to obtain the same associations in the software [GO-Elite](GOElite). Future development is planned in association with AltAnalyze development and through Google Summer Code projects.
 
-![http://www.altanalyze.org/image/ERbB-example.jpg](http://www.altanalyze.org/image/ERbB-example.jpg)
+![](images/ERbB-example.jpg)
 
 Mockup of AltInteract visualization upon the WikiPathways [ErbB signaling pathway](http://www.wikipathways.org/index.php/Pathway:WP673).
