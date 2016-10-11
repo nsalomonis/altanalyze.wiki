@@ -6,6 +6,6 @@ These results are returned in the form of [spreadsheets](RunningAltAnalyze#overv
 
   * [Example analyses](CitingArticles)
   * [Overview of associated file types](AlternativeOutput)
-  * Description of the [algorithm](http://www.altanalyze.org/help.htm#inference) and underlying [annotations](http://www.altanalyze.org/help.htm#inferring_protein).
+  * Description of the [algorithm](Algorithms#proteinrna-inference-analysis) and underlying [annotations](BuildingAnnotationFiles#inferring-protein-exon-associations-overview).
   * [Detailed examples results](ProteinDirectionIndicator)
   * [Visualization in DomainGraph](DomainGraph)
