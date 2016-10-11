@@ -41,12 +41,12 @@ The below example is with Affymetrix CEL files, but the same format applies to u
   * If the name of the expression file was "exp.mESC\_differentiation.txt" or "mESC\_differentiation.txt", this file should be saved as "groups.mESC\_differentiation.txt" or "groups." plus the name of the experiment, to the same folder as the expression file.
   * The comparison file is simply two columns, each with a single number. One row illustrates comparison between the groups designated in the groups file.  In this case, we wish to compare different time-points of differentiation to 0hr, where 0hr is the control group.
 
-> | 2 | 1 |
-|:--|:--|
-> | 3 | 1 |
-> | 4 | 1 |
-> | 5 | 1 |
-> | 6 | 1 |
-> | 7 | 1 |
+    | 2 | 1 |
+    |:---|:---|
+    | 3 | 1 |
+    | 4 | 1 |
+    | 5 | 1 |
+    | 6 | 1 |
+    | 7 | 1 |
 
   * This file should be saved as "comps.mESC\_differentiation.txt", to the same folder.
