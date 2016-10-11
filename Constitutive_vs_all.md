@@ -4,4 +4,4 @@ _**Answer**_: This is a common question for new users. While the development tea
 
 For example, focusing on constitutive probesets positively biases toward exons that do not demonstrate alternative expression in the major mRNA databases. However, given that many exons in the genome are alternative expressed with novel patterns using RNA sequencing analyses, such an assumption may negatively impact alternative exon detection. Alternatively, if many exons within a gene are alternatively expressed (e.g., alternative promoter), then too much noise may exist to assess alternative expression in a specific manner.
 
-Methods such as [MADS]<sup>[\[Xing2008\]](References#Xing2008)</sup> provide an alternative approach, which relies on prediction of constitutive exons based on multiple array datasets.
+Methods such as MADS<sup>[\[Xing2008\]](References#Xing2008)</sup> provide an alternative approach, which relies on prediction of constitutive exons based on multiple array datasets.
