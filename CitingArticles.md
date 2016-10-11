@@ -32,8 +32,6 @@
 
 [Transcription factor ISL1 is essential for pacemaker development and function](http://www.jci.org/articles/view/68257). Liang X, Zhang Q, Cattaneo P, Zhuang S, Gong X, Spann NJ, Jiang C, Cao X, Zhao X, Zhang X, Bu L, Wang G, Chen HS, Zhuang T, Yan J, Geng P, Luo L, Banerjee I, Chen Y, Glass CK, Zambon AC, Chen J, Sun Y, Evans SM. J Clin Invest. 2015 Jul 20. pii: 68257. doi: 10.1172/JCI68257
 
-[Reciprocal cellular cross-talk within the tumor microenvironment promotes oncolytic virus activity](http://www.nature.com/ncomms/2015/150330/ncomms7410/full/ncomms7410.html?WT.ec_id=NCOMMS-20150405). Ilkow CS, Marguerie M, Batenchuk C, Mayer J, Ben Neriah D, Cousineau S, Falls T, Jennings VA, Boileau M, Bellamy D, Bastin D, de Souza CT, Alkayyal A, Zhang J, Le Boeuf F, Arulanandam R, Stubbert L, Sampath P, Thorne SH, Paramanthan P, Chatterjee A, Strieter RM, Burdick M, Addison CL, Stojdl DF, Atkins HL, Auer RC, Diallo JS, Lichty BD, Bell JC. Nat Med. 2015 May;21(5):530-6. doi: 10.1038/nm.3848. Epub 2015 Apr 20.
-
 [Hyperosmotic stress activates the expression of members of the miR-15/107 family and induces downregulation of anti-apoptotic genes in rat liver](http://www.nature.com/srep/2015/150721/srep12292/full/srep12292.html). Santosa D, Castoldi M, Paluschinski M, Sommerfeld A, Häussinger D. Sci Rep. 2015 Jul 21;5:12292. doi: 10.1038/srep12292.
 
 [Distinct brain transcriptome profiles in C9orf72-associated and sporadic ALS](http://www.nature.com/neuro/journal/v18/n8/full/nn.4065.html). Prudencio M, Belzil VV, Batra R, Ross CA, Gendron TF, Pregent LJ, Murray ME, Overstreet KK, Piazza-Johnston AE, Desaro P, Bieniek KF, DeTure M, Lee WC, Biendarra SM, Davis MD, Baker MC, Perkerson RB, van Blitterswijk M, Stetler CT, Rademakers R, Link CD, Dickson DW, Boylan KB, Li H, Petrucelli L. Nat Neurosci. 2015 Aug;18(8):1175-82. doi: 10.1038/nn.4065.
@@ -50,17 +48,13 @@
 
 [Surface topography enhances differentiation of mesenchymal stem cells towards osteogenic and adipogenic lineages](http://www.sciencedirect.com/science/article/pii/S0142961215004809). Abagnale G, Steger M, Nguyen VH, Hersch N, Sechi A, Joussen S, Denecke B, Merkel R, Hoffmann B, Dreser A, Schnakenberg U, Gillner A, Wagner W. Biomaterials. 2015 Aug;61:316-26. doi: 10.1016/j.biomaterials.2015.05.030.
 
-http://m.reproduction-online.org/content/149/6/625.short
+[Identification of target genes for a prolactin family paralog in mouse decidua](http://m.reproduction-online.org/content/149/6/625.short). Khorshed Alam SM, Konno T, Soares MJ. Reproduction. 2015 Jun;149:625-632.
 
-http://www.actaneurocomms.org/content/3/1/24
+[FUS/TLS deficiency causes behavioral and pathological abnormalities distinct from amyotrophic lateral sclerosis](http://www.actaneurocomms.org/content/3/1/24). Kino Y, Washizu C, Kurosawa M, Yamada M, Miyazaki H, Akagi T, Hashikawa T, Doi H, Takumi T, Hicks GG, Hattori N, Shimogori T, Nukina N. Acta Neuropathologica Communications. 2015 Apr;3:24.
 
-http://link.springer.com/article/10.1007%2Fs13277-015-3448-5
+[Microtubule disruption synergizes with oncolytic virotherapy by inhibiting interferon translation and potentiating bystander killing](http://www.nature.com/ncomms/2015/150330/ncomms7410/full/ncomms7410.html). Arulanandam R, Batenchuk C, Varette O, Zakaria C, Garcia V, Forbes NE, Davis C, Krishnan R, Karmacharya R, Cox J, Sinha A, Babawy A, Waite K, Weinstein E, Falls T, Chen A, Hamill J, De Silva N, Conrad DP, Atkins H, Garson K, Ilkow C, Kærn M, Vanderhyden B, Sonenberg N, Alain T, Le Boeuf F, Bell JC, Diallo J-S. Nature Communications. 2015 Mar;6:6410.
 
-http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4408580/
-
-http://www.nature.com/ncomms/2015/150330/ncomms7410/full/ncomms7410.html
-
-http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.3848.html. Reciprocal cellular cross-talk within the tumor microenvironment promotes oncolytic virus activity]. Ilkow CS, Marguerie M, Batenchuk C, Mayer J, Ben Neriah D, Cousineau S, Falls T, Jennings VA, Boileau M, Bellamy D, Bastin D, de Souza CT, Alkayyal A, Zhang J, Le Boeuf F, Arulanandam R, Stubbert L, Sampath P, Thorne SH, Paramanthan P, Chatterjee A, Strieter RM, Burdick M, Addison CL, Stojdl DF, Atkins HL, Auer RC, Diallo JS, Lichty BD, Bell JC. Nat Med. 2015 May;21(5):530-6. doi: 10.1038/nm.3848. Epub 2015 Apr 20.
+[Reciprocal cellular cross-talk within the tumor microenvironment promotes oncolytic virus activity](http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.3848.html). Ilkow CS, Marguerie M, Batenchuk C, Mayer J, Ben Neriah D, Cousineau S, Falls T, Jennings VA, Boileau M, Bellamy D, Bastin D, de Souza CT, Alkayyal A, Zhang J, Le Boeuf F, Arulanandam R, Stubbert L, Sampath P, Thorne SH, Paramanthan P, Chatterjee A, Strieter RM, Burdick M, Addison CL, Stojdl DF, Atkins HL, Auer RC, Diallo JS, Lichty BD, Bell JC. Nat Med. 2015 May;21(5):530-6. doi: 10.1038/nm.3848. Epub 2015 Apr 20.
 
 [Identification of novel radiation-induced p53-dependent transcripts extensively regulated during mouse brain development](http://bio.biologists.org/content/early/2015/01/23/bio.20149969.full.). Quintens R, Verreet T, Janssen A, Neefs M, Leysen L, Michaux A, Verslegers M, Samari N, Pani G, Verheyde J, Baatout S, Benotmane MA. Biol Open. 2015 Feb 13;4(3):331-44. doi: 10.1242/bio.20149969.
 
@@ -77,7 +71,6 @@ http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.3848.html. Reciprocal cel
 [A survey of computational methods in transcriptome-wide alternative splicing analysis.Wang J, Ye Z, Huang TH, Shi H, Jin V](http://www.ncbi.nlm.nih.gov/pubmed/25720307). Biomol Concepts. 2015 Mar 1;6(1):59-66.
 
 [Computational extraction of a neural molecular network through alternative splicing](http://www.biomedcentral.com/1756-0500/7/934/abstract). Alam S, Phan HT, Okazaki M, Takagi M, Kawahara K, Tsukahara T, Suzuki H.BMC Res Notes. 2014 Dec 19;7:934.
-http://www.ncbi.nlm.nih.gov/pubmed/25590302
 
 [ATF4 Gene Network Mediates Cellular Response to the Anticancer PAD Inhibitor YW3-56 in Triple Negative Breast Cancer Cells](http://www.ncbi.nlm.nih.gov/pubmed/25612620). Wang S, Chen XA, Hu J, Jiang JK, Li Y, Chen-Salis KY, Gu Y, Chen G, Thomas C, Pugh BF, Wang Y.Mol Cancer Ther. 2015 Jan 22.
 
@@ -108,7 +101,7 @@ Gene Expr Patterns. 2014 Jul 21. pii: S1567-133X(14)00059-3. doi: 10.1016/j.gep.
 
 [Alternative Splicing of MBD2 Supports Self-Renewal in Human Pluripotent Stem Cells](http://www.ncbi.nlm.nih.gov/pubmed/24813856). Lu Y, Loh YH, Li H, Cesana M, Ficarro SB, Parikh JR, Salomonis N, Toh CX, Andreadis ST, Luckey CJ, Collins JJ, Daley GQ, Marto JA. Cell Stem Cell. 2014 May 7
 
-[The conserved ubiquitin-like protein Hub1 plays a critical role in splicing in human cells](http://jmcb.oxfordjournals.org/content/early/2014/05/28/jmcb.mju026.full.pdf). Ammon, T., Mishra, S. K., Kowalska, K., Popowicz, G. M., Holak, T. A., & Jentsch, S. (2014).  Journal of molecular cell biology, mju026.
+[The conserved ubiquitin-like protein Hub1 plays a critical role in splicing in human cells](http://jmcb.oxfordjournals.org/content/early/2014/05/28/jmcb.mju026.full.pdf). Ammon, T., Mishra, S. K., Kowalska, K., Popowicz, G. M., Holak, T. A., & Jentsch, S. (2014). Journal of molecular cell biology, mju026.
 Chicago
 
 [Genome-wide characterization reveals complex interplay between TP53 and TP63 in response to genotoxic stress](http://nar.oxfordjournals.org/content/early/2014/05/13/nar.gku299.full). McDade1 SS, Patel D, Moran M, Campbell J, Fenwick K, Kozarewa, Orr NJ, Lord CJ, Ashworth AA, McCance DJ. Nucl. Acids Res. first published online May 13, 2014
@@ -125,7 +118,7 @@ Chicago
 
 [The Identification of Novel Potential Injury Mechanisms and Candidate Biomarkers in Renal Allograft Rejection by Quantitative Proteomics](http://www.mcponline.org/content/early/2013/12/12/mcp.M113.030577.long). Sigdel TK, Salomonis N, Nicora CD, Ryu S, He J, Dinh V, Orton DJ, Moore RJ, Hsieh SC, Dai H, Thien-Vu M, Xiao W, Smith RD, Qian WJ, Camp DG 2nd, Sarwal MM. Mol Cell Proteomics. 2013 Dec 12.
 
-[PhD Thesis: Novel Schizophrenia Risk Genes and Gene Expression](http://orca.cf.ac.uk/47378/1/2013KNIGHTDJPhD.pdf). Deborah Knight. http://orca.cf.ac.uk/47378/1/2013KNIGHTDJPhD.pdf
+[PhD Thesis: Novel Schizophrenia Risk Genes and Gene Expression](http://orca.cf.ac.uk/47378/1/2013KNIGHTDJPhD.pdf). Deborah Knight.
 
 [Altered gene expression in dry age-related macular degeneration suggests early loss of choroidal endothelial cells](http://www.ncbi.nlm.nih.gov/pubmed/24265543). Whitmore SS, Braun TA, Skeie JM, Haas CM, Sohn EH, Stone EM, Scheetz TE, Mullins RF.  Mol Vis. 2013 Nov 16;19:2274-2297.
 
