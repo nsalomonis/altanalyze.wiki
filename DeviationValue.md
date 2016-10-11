@@ -2,7 +2,7 @@
 
 A splicing-index statistic is a common algorithm used for detecting alternative exon expression. While this statistic provides one useful method for detecting alternative exons, it can be used in conjunction with other statistics, filters and other parameters to increase specificity of predictions prior to validation.
 
-One of these additional statistical measures is called a deviation value<sup>[\[Yamashita2012\]](References#Yamashita2012)</sup>. In AltAnalyze, a deviation value is also included from the splicing-index statistic across the entire gene to evaluate overall gene-level variation in exon-expression relative to the exon-region of interest. The authors of the study that introduce the deviation value or DV, recommend a DV>3.0 be considered as one variable contributing to a greater likelihood of alternative exon differential expression.
+One of these additional statistical measures is called a deviation value<sup>[\[Yamashita2012\]](References#Yamashita2012)</sup>. In AltAnalyze, a deviation value is also included from the splicing-index statistic across the entire gene to evaluate overall gene-level variation in exon-expression relative to the exon-region of interest. The authors of the study that introduce the deviation value (or DV) recommend a DV>3.0 be considered as one variable contributing to a greater likelihood of alternative exon differential expression.
 
 ### Additional Analysis Considerations ###
 
