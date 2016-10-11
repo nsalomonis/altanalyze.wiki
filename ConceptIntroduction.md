@@ -6,16 +6,16 @@ The software described on this website is used to understand how changes in the 
 
 Below we provide additional details on these methods:
 
-### [Gene Activity Measurement Technologies](ConceptIntroduction#gene-activity-measurement-technologies) ###
+[**Gene Activity Measurement Technologies**](ConceptIntroduction#gene-activity-measurement-technologies)
   * [Proteomics](ConceptIntroduction#proteomics)
   * [Microarrays](ConceptIntroduction#microarrays)
   * [RNA-Sequencing](ConceptIntroduction#rna-sequencing)
 
-### [Distinct Forms of Gene Regulation](ConceptIntroduction#distinct-forms-of-gene-regulation) ###
+[**Distinct Forms of Gene Regulation**](ConceptIntroduction#distinct-forms-of-gene-regulation)
   * [Transcriptional Regulation](ConceptIntroduction#transcriptional-regulation)
   * [Alternative Splicing](ConceptIntroduction#alternative-splicing)
 
-### [Bioinformatics](ConceptIntroduction#bioinformatics) ###
+[**Bioinformatics**](ConceptIntroduction#bioinformatics)
   * [Analyzing Transcriptome Profiling Data](ConceptIntroduction#analyzing-transcriptome-profiling-data)
 
 ***
