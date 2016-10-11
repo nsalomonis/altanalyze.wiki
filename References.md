@@ -35,3 +35,5 @@
 1. <a name="Krek2005"></a>Krek A, *et al.* (2005) [Combinatorial microRNA target predictions.](http://www.nature.com/ng/journal/v37/n5/full/ng1536.html) *Nat Genet* 37:495-500.
 
 1. <a name="Salomonis2010"></a>Salomonis N, *et al.* (2010) [Alternative splicing regulates mouse embryonic stem cell pluripotency and differentiation.](http://www.pnas.org/content/107/23/10514) *PNAS* 107(23):10514–10519.
+
+1. <a name="Yamashita2012"></a>Yamashita Y, *et al.* (2012) [Four parameters increase the sensitivity and specificity of the exon array analysis and disclose 25 novel aberrantly spliced exons in myotonic dystrophy.](http://www.nature.com/jhg/journal/v57/n6/full/jhg201237a.html#bib23) *J Hum Genet* 57:368-374.
