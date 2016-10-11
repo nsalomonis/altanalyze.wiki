@@ -6,17 +6,19 @@ The software described on this website is used to understand how changes in the 
 
 Below we provide additional details on these methods:
 
-### [Gene Activity Measurement Technologies](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Gene_Activity_Measurement_Technologies) ###
-  * [Proteomics](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Proteomics)
-  * [Microarrays](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Microarrays)
-  * [RNA-Sequencing](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#RNA-Sequencing)
+### [Gene Activity Measurement Technologies](ConceptIntroduction#gene-activity-measurement-technologies) ###
+  * [Proteomics](ConceptIntroduction#proteomics)
+  * [Microarrays](ConceptIntroduction#microarrays)
+  * [RNA-Sequencing](ConceptIntroduction#rna-sequencing)
 
-### [Distinct Forms of Gene Regulation](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Distinct_Forms_of_Gene_Regulation) ###
-  * [Transcriptional Regulation](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Transcriptional_Regulation)
-  * [Alternative Splicing](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Alternative_Splicing)
+### [Distinct Forms of Gene Regulation](ConceptIntroduction#distinct-forms-of-gene-regulation) ###
+  * [Transcriptional Regulation](ConceptIntroduction#transcriptional-regulation)
+  * [Alternative Splicing](ConceptIntroduction#alternative-splicing)
 
-### [Bioinformatics](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Bioinformatics) ###
-  * [Analyzing Transcriptome Profiling Data](http://code.google.com/p/altanalyze/wiki/ConceptIntroduction#Analyzing_Transcriptome_Profiling_Data)
+### [Bioinformatics](ConceptIntroduction#bioinformatics) ###
+  * [Analyzing Transcriptome Profiling Data](ConceptIntroduction#analyzing-transcriptome-profiling-data)
+
+***
 
 # Gene Activity Measurement Technologies #
 
@@ -49,6 +51,6 @@ Bioinformatics is a broad field that applies to various biological disciplines a
 
 ### Analyzing Transcriptome Profiling Data ###
 
-When it comes to RNA expression data, also known as transcriptome profiling, there are a large variety of different analytical approaches. Most of these center on the statistical analysis of gene data with the aim of determining significant differences in two biological sample groups (e.g., treatment and control). Some statistical analysis environments, such as [R](http://cran.org), allow users to perform nearly all transcriptome related bioinformatics analyses, from processing raw microarray image files to visualizing RNA differences as colors on biological pathways. Most researchers using R has a background in statistics or computer programming, hence, the associated tools can be restrictive for non-computationally oriented biologists.
+When it comes to RNA expression data, also known as transcriptome profiling, there are a large variety of different analytical approaches. Most of these center on the statistical analysis of gene data with the aim of determining significant differences in two biological sample groups (e.g., treatment and control). Some statistical analysis environments, such as [R](https://www.r-project.org/), allow users to perform nearly all transcriptome related bioinformatics analyses, from processing raw microarray image files to visualizing RNA differences as colors on biological pathways. Most researchers using R has a background in statistics or computer programming, hence, the associated tools can be restrictive for non-computationally oriented biologists.
 
 AltAnalyze was designed to be a powerful analytical resource for computational biologists and non-computational biologists alike. The software is available as both a simple to use graphical interface as well as an optional command-line version for remote use. After clicking through a few simple screens, the user will receive a highly structured set of results which often meet the bioinformatics needs of the researcher. In addition to implementing many of the most common transcriptome analyses, such as microarray data [normalization](Tutorials), [quality control](QualityControl), [RNASeq](RNASeqExpressionNorm) gene expression analyses, [clustering/heatmap visualization](Heatmaps), moderated [statistical tests](AltAnalyzeStatistics), Gene Ontology [over-representation](PathwayAnalysis) and pathway [visualization](http://code.google.com/p/go-elite/wiki/Tutorial_GUI_version#Data_Visualization), AltAnalyze performs a number of incredibly sophisticated analyses not available in any other tool. These include the: (1) determination of alternative splicing from underlying [exon and junction](AltAnalyzeStatistics) expression changes, (2) a [functional assessment](DomainAnalysis) of these differences in the context of known protein isoforms and functional protein/RNA sequences, (3) analysis of likely cell types present in a given sample (LineageProfiler) and (4) analysis of possible [transcription factor](http://code.google.com/p/go-elite/wiki/GeneSetRepository#Transcription_Factor_to_Target_Genes) regulation. As a result, AltAnalyze is the most streamlined and analytically comprehensive single analysis workflow that we are aware of.
