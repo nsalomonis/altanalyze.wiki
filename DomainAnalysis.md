@@ -2,7 +2,7 @@
 
 AltAnalyze allows users to identify putative protein domains, motifs or microRNA bindings potentially disrupted by alternative splicing in their experiment. These results are incredibly useful at prioritizing results in terms of functional effects (e.g. modified DNA-binding domains).
 
-These results are returned in the form of [spreadsheets](http://www.altanalyze.org/help.htm#results_overview) that indicate affected domains and associated protein isoforms for each analyzed splicing-event. The following links provide additional details on these analyses.
+These results are returned in the form of [spreadsheets](RunningAltAnalyze#overview-of-analysis-results) that indicate affected domains and associated protein isoforms for each analyzed splicing-event. The following links provide additional details on these analyses.
 
   * [Example analyses](CitingArticles)
   * [Overview of associated file types](AlternativeOutput)
