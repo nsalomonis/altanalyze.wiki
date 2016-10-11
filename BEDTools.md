@@ -2,7 +2,6 @@
 
 BEDTools is a suite of open-source utilities for analyzing genomic sequence and coverage from various file types, including BED, SAM and BAM files. BEDTools can be easily compiled on Unix, Linux and Mac OS X operating systems. Directions for installation on Windows can be found [here](http://bcc.bx.psu.edu/course/install-bedtools.html).
 
-
 ## Details ##
 
 See the [BEDTools documentation](http://bedtools.readthedocs.io/en/latest/) for more information.
@@ -17,7 +16,7 @@ _Build Exon BED file from BAM_
 
 **For a Single BAM File**
 
-```javascript
+```bash
 bamToBed -i accepted_hits.bam -split| coverageBed -a stdin
   -b /home/user/BAMtoBED/Hs_cancer_exons.bed >
   /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
@@ -25,7 +24,7 @@ bamToBed -i accepted_hits.bam -split| coverageBed -a stdin
 
 **For Many BAM Files (one per folder)**
 
-```javascript
+```bash
 for f in */accepted_hits.bam;
 do parentdir=`dirname $f`;
   parentdirname=`basename $parentdir`;
