@@ -27,15 +27,15 @@ python AltAnalyze.py --species all --platform all --update all --version 61
 _Build specific databases for select arrays and species_
 
 ```javascript
-AltAnalyze.py --update Ensembl --update UniProt --update Probeset --update Domain
-  --update miRBs --species Mm --arraytype exon --arraytype gene --arraytype junction
-  --version 61
+python AltAnalyze.py --update Ensembl --update UniProt --update Probeset
+  --update Domain --update miRBs --species Mm --arraytype exon --arraytype gene
+  --arraytype junction --version 61
 ```
 
 _Build specific databases for RNASeq and species_
 
 ```javascript
-AltAnalyze.py --update Ensembl --update UniProt --update ExonAnnotations
+python AltAnalyze.py --update Ensembl --update UniProt --update ExonAnnotations
   --update Domain --update miRBs --species Mm --platform RNASeq --version 61
 ```
 
