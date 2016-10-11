@@ -11,7 +11,7 @@ While junction-level input files can be directly produced by several junction fi
 We will illustrate this pipeline for use with TopHat.
   * Install and run TopHat using the appropriate parameters as described [here](TopHat).
   * Once finished, rename the TopHat junction BED files (e.g., sample1) and move all sample files to a single directory.
-  * Download and extract the latest version of AltAnalyze (http://www.altanalyze.org). If using by [command-line](RNASeqCommandLine), download the source-code version and ensure Python is installed (from command-line, type "python").
+  * Download and extract the latest version of [AltAnalyze](http://www.altanalyze.org). If using by [command-line](RNASeqCommandLine), download the source-code version and ensure Python is installed (from command-line, type "python").
   * Download and install BEDTools as described [here](BEDTools).
   * At this point you can choose to use AltAnalyze via the graphical user interface or command-line.
 
@@ -49,6 +49,6 @@ Once BEDTools is installed, the "bamToBed" utility should be callable from the c
 |`Wt_s1__noncanonical-junction.bed` |
 |`Wt_s1__exon.bed`                  |
 
-  * Multiple junction or exon files for a sample can be included as AltAnalyze will combine these. AltAnalye will differentiate between exon and junction BED files based on the number of columns automatically present (see ExonBED and JunctionBED).
+  * Multiple junction or exon files for a sample can be included as AltAnalyze will combine these. AltAnalyze will differentiate between exon and junction BED files based on the number of columns automatically present (see example [Exon BED](ExonBED) and [Junction BED](JunctionBED) formats).
   * Run AltAnalyze again, as shown above, without the BAMtoBED option to obtain gene expression, alternative exon and over-representation statistics.
   * Additional instructions and tips can be found [here](Tutorial_AltExpression_RNASeq).

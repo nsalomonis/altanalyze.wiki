@@ -5,7 +5,7 @@ BEDTools is a suite of open-source utilities for analyzing genomic sequence and 
 
 ## Details ##
 
-See the [BEDTools website](http://code.google.com/p/bedtools/) for more information.
+See the [BEDTools documentation](http://bedtools.readthedocs.io/en/latest/) for more information.
 
 ### Usage with AltAnalyze ###
 
@@ -16,13 +16,14 @@ In the below example, "hESC\_differentiation\_exons.bed" is produced by AltAnaly
 _Build Exon BED file from BAM_
 
 **For a Single BAM File**
-```
+
+```shell
 bamToBed -i accepted_hits.bam -split| coverageBed -a stdin -b /home/user/BAMtoBED/Hs_cancer_exons.bed > /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
 ```
 
 **For Many BAM Files (one per folder)**
 
-```
+```shell
 for f in */accepted_hits.bam; do parentdir=`dirname $f`;   parentdirname=`basename $parentdir`; bamToBed -i $f -split| coverageBed -a stdin -b Hs_cancer_exons.bed > ${parentdirname}__exon.bed; done
 ```
 
