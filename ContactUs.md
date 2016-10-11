@@ -1,6 +1,6 @@
 ## AltAnalyze Contact Information ##
 
-AltAnalyze is developed at the [Gladstone Institutes](http://www.gladstone.ucsf.edu/gladstone/site/gweb1/) and the University of California at San Francisco.
+AltAnalyze is developed at the [Gladstone Institutes](http://gladstone.org/) and the University of California at San Francisco.
 
 We greatly appreciate your input. If you have questions, comments, or suggestions regarding AltAnalyze, our online materials, or affiliated projects, please feel free to contact us at:
 e-mail: [alt\_predictions@googlegroups.com](mailto:alt_predictions@googlegroups.com) or [nsalomonis@gmail.com](mailto:nsalomonis@gmail.com)
