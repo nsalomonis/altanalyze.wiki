@@ -19,7 +19,8 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 _**Downloading and installing a species specific database (mouse)**_
 
 ```javascript
-python AltAnalyze.py --species Mm --update Official --version EnsMart65 --additional all
+python AltAnalyze.py --species Mm --update Official --version EnsMart65
+  --additional all
 ```
 
 _**Analyzing RNA-Seq files – BED format exons and junction results using default options and GO-Elite**_
