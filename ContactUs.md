@@ -11,7 +11,7 @@ We encourage you to report program bugs to our above e-mail address.
 
 ## Reporting Bugs ##
 
-While we try to be diligent about fixing bugs as they arise, some problems may still not be addressed. To search for existing issues, please check our [user forum](http://groups.google.com/group/alt_predictions) and our [issue tracking system](http://code.google.com/p/altanalyze/issues/list). Many questions can also addressed by searching our [Wiki](http://code.google.com/p/altanalyze/w/list).
+While we try to be diligent about fixing bugs as they arise, some problems may still not be addressed. To search for existing issues, please check our [user forum](http://groups.google.com/group/alt_predictions) and our [issue tracking system](http://code.google.com/p/altanalyze/issues/list). Many questions can also addressed by searching our [documentation](http://altanalyze.readthedocs.io/en/latest/).
 
 For new issues, in your report please include:
 
