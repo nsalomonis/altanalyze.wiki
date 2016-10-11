@@ -220,7 +220,7 @@ python AltAnalyze.py --species Mm --platform RNASeq --bedDir "C:/BEDFiles"
 
 ### Analyzing CEL files - Exon 1.0 array using default options
 
-```bash
+```shell
 python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
   --compdir "C:/CELFiles/comps.CancerCompendium.txt" --output "C:/CELFiles"
@@ -237,7 +237,7 @@ python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
 
 ### Analyzing CEL files - Exon 1.0 array using custom options
 
-```javascript
+```shell
 python AltAnalyze.py --species Hs --arraytype exon --celdir "C:/CELFiles"
   --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite no --dabgp 0.01
   --rawexp 100 --avgallss yes --noxhyb yes --analyzeAllGroups "all groups"
