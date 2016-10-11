@@ -18,20 +18,26 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 
 _**Downloading and installing a species specific database (mouse)**_
 
-```
+```javascript
 python AltAnalyze.py --species Mm --update Official --version EnsMart65 --additional all
 ```
 
 _**Analyzing RNA-Seq files – BED format exons and junction results using default options and GO-Elite**_
 
-```
-python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles" --groupdir "C:/BEDFiles/groups.YourExperiment.txt" --compdir "C:/BEDFiles/comps.YourExperiment.txt" --output "C:/BEDFiles" --expname "YourExperiment --runGOElite yes" --returnPathways all
+```javascript
+python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
+  --groupdir "C:/BEDFiles/groups.YourExperiment.txt"
+  --compdir "C:/BEDFiles/comps.YourExperiment.txt" --output "C:/BEDFiles"
+  --expname "YourExperiment --runGOElite yes" --returnPathways all
 ```
 
 _**Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite**_
 
-```
-python AltAnalyze.py --species Mm --platform "3'array" --celdir "C:/CELFiles" --groupdir "C:/CELFiles/groups.YourExperiment.txt" --compdir "C:/CELFiles/comps.YourExperiment.txt" --output "C:/CELFiles" --expname "YourExperiment" --runGOElite yes --returnPathways all
+```javascript
+python AltAnalyze.py --species Mm --platform "3'array" --celdir "C:/CELFiles"
+  --groupdir "C:/CELFiles/groups.YourExperiment.txt"
+  --compdir "C:/CELFiles/comps.YourExperiment.txt" --output "C:/CELFiles"
+  --expname "YourExperiment" --runGOElite yes --returnPathways all
 ```
 
 ### Details ###
