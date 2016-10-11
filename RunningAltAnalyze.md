@@ -211,7 +211,7 @@ python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles"
 
 ### Analyzing RNA-Seq (RNASeq) data - BED files using default options
 
-```javascript
+```shell
 python AltAnalyze.py --species Mm --platform RNASeq --bedDir "C:/BEDFiles"
   --groupdir "C:/BEDFiles/groups.CancerCompendium.txt"
   --compdir "C:/BEDFiles/comps.CancerCompendium.txt" --output "C:/BEDFiles"
@@ -220,7 +220,7 @@ python AltAnalyze.py --species Mm --platform RNASeq --bedDir "C:/BEDFiles"
 
 ### Analyzing CEL files - Exon 1.0 array using default options
 
-```javascript
+```bash
 python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
   --compdir "C:/CELFiles/comps.CancerCompendium.txt" --output "C:/CELFiles"
