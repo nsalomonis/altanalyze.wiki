@@ -23,10 +23,4 @@ When analyzing several array and [RNASeq](RNASeq) platforms, alternative exon de
   1. Over-representation of alternative exons for: A) pathways, B) alternative domains and C) alternative microRNA binding sites.
   1. Protein/exon/transcript/domain/pathway visualization in DomainGraph.
 
-For more information, see the full documentation at:
-
-http://www.altanalyze.org/help_main.htm
-
-or
-
-http://code.google.com/p/altanalyze/w/list
+For more information, see the [full documentation](http://altanalyze.readthedocs.io/en/latest/).
