@@ -1,4 +1,4 @@
-### _How can I remove probesets with sequence that aligns to multiple genomic loci from my analysis?_ ###
+### _How can I remove probesets with sequences that aligns to multiple genomic loci from my analysis?_ ###
 
 
 _**Answer**_: Whether you are using the graphical user interface or [command-line mode](CommandLineMode), you can choose to remove genomic cross-hybridizing probesets.
