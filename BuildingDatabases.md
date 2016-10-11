@@ -5,6 +5,7 @@ Although most users will wish to wait for the official AltAnalyze database relea
 ### Adding Support for a New Ensembl Build ###
 
 New AltAnalyze databases can be built in a semi-automated fashion using builtin [command-line](CommandLineMode) arguments. Below is the exact method that AltAnalyze developers use to build each new version of the AltAnalyze database (excluding code updates). For microarray specific databases (e.g., Affymetrix Exon 1.0, Gene 1.0 and Junction JAY arrays), users will need to download two files for each array type and species before running the update. Files can be found [here](http://www.affymetrix.com/support/technical/byproduct.affx?).
+
   1. Probeset annotation file
   1. Probeset sequence file (Affymetrix Exon arrays only)
 
@@ -19,27 +20,29 @@ Default files to download are specified for UniProt, Ensembl, miRbase, TargetSca
 **Build Commands**
 
 _Build all databases for all platforms (RNASeq and arrays) and all species_
-```
+```javascript
 python AltAnalyze.py --species all --platform all --update all --version 61
 ```
 
 _Build specific databases for select arrays and species_
 
-```
-AltAnalyze.py --update Ensembl --update UniProt --update Probeset --update Domain --update miRBs --species Mm --arraytype exon --arraytype gene --arraytype junction --version 61
+```javascript
+AltAnalyze.py --update Ensembl --update UniProt --update Probeset --update Domain
+  --update miRBs --species Mm --arraytype exon --arraytype gene --arraytype junction --version 61
 ```
 
 _Build specific databases for RNASeq and species_
 
-```
-AltAnalyze.py --update Ensembl --update UniProt --update ExonAnnotations --update Domain --update miRBs --species Mm --platform RNASeq --version 61
+```javascript
+AltAnalyze.py --update Ensembl --update UniProt --update ExonAnnotations --update Domain
+  --update miRBs --species Mm --platform RNASeq --version 61
 ```
 
-_Note_: --arraytype and --platform are interchangeable as is Probeset and ExonAnnotations.
+_Note_: `--arraytype` and `--platform` are interchangeable as is Probeset and ExonAnnotations.
 
 The machine these arguments are run on must have Python installed (recommended is version 2.7.1) and BioPython. To ensure BioPython is installed correctly, [follow these steps](setBioPython). These build commands, when run on a server will produce a complete AltAnalyze database with additional build files. To create a downloadable distribution archive for users, you can enter the below command to write species database zip files to the folder 'ArchiveDBs' in the AltAnalyze program directory.
 
-```
+```javascript
 python AltAnalyze.py --update package --version 61
 ```
 
