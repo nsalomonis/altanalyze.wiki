@@ -17,14 +17,19 @@ _Build Exon BED file from BAM_
 
 **For a Single BAM File**
 
-```shell
-bamToBed -i accepted_hits.bam -split| coverageBed -a stdin -b /home/user/BAMtoBED/Hs_cancer_exons.bed > /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
+```javascript
+bamToBed -i accepted_hits.bam -split| coverageBed -a stdin
+  -b /home/user/BAMtoBED/Hs_cancer_exons.bed > /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
 ```
 
 **For Many BAM Files (one per folder)**
 
-```shell
-for f in */accepted_hits.bam; do parentdir=`dirname $f`;   parentdirname=`basename $parentdir`; bamToBed -i $f -split| coverageBed -a stdin -b Hs_cancer_exons.bed > ${parentdirname}__exon.bed; done
+```javascript
+for f in */accepted_hits.bam;
+do parentdir=`dirname $f`;
+  parentdirname=`basename $parentdir`;
+  bamToBed -i $f -split| coverageBed -a stdin -b Hs_cancer_exons.bed > ${parentdirname}__exon.bed;
+done
 ```
 
 This will loop through every folder in the current directory, find the accepted\_hits.bam file and name the resulting exon.bed file as "folder\_name"exon.bed. Thus, you can obtain all exon.bed files with this single command.
