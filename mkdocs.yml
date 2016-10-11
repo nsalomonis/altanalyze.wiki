@@ -61,7 +61,6 @@ pages:
     - 'DGIntronMapping.md'
     - 'DeviationValue.md'
     - 'DistalExonRegion.md'
-    - 'Documentation.md'
     - 'DomainAnalysis.md'
     - 'DomainGraph.md'
     - 'DomainGraphNonExon.md'
