@@ -79,10 +79,10 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
     ```bash
-    apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf
-      -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc
-      -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene
-      --cel-files celfiles.txt
+apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf  
+  -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc  
+  -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene  
+  --cel-files celfiles.txt
     ```
 
 **3' Arrays**
