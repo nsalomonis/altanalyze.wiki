@@ -7,6 +7,7 @@ A comprehensive documentation page is available on [Read The Docs](http://altana
 # Alternative Exon Analyses #
 
 With AltAnalyze and the integrated software DomainGraph (Cytoscape), users have access to a wide spectrum of predictions on the impact of alternative exon inclusion on protein sequence, domain sequence and microRNA binding site inclusion. Specific features include:
+
   * _Identification and visualization of associated protein isoforms_
   * _Identification and visualization of affected protein domains/motifs_
   * _Pathway over-representation and visualization_
