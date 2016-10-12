@@ -4,6 +4,6 @@ The AltAnalyze Interactive Results Viewer is a standalone program distributed wi
 
 ![](images/ResultsViewer.png)
 
-[https://www.youtube.com/watch?v=JNA087qBZsc](https://www.youtube.com/watch?v=JNA087qBZsc)
+[![https://www.youtube.com/watch?v=JNA087qBZsc](https://img.youtube.com/vi/JNA087qBZsc/0.jpg)](https://www.youtube.com/watch?v=JNA087qBZsc)
 
 For more details, see the [AltAnalyze Documentation](http://altanalyze.readthedocs.io/en/latest/).
