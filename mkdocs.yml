@@ -19,6 +19,7 @@ pages:
 - Evaluation of AltAnalyze Predictions: 'PredictionEvaluation.md'
 - Analysis of AltAnalyze Results DomainGraph: 'ResultsAnalysis.md'
 - References: 'References.md'
+- FAQ: 'FAQ.md'
 - Wiki Pages:
     - 'APT.md'
     - 'ASAnnotations.md'
@@ -76,7 +77,6 @@ pages:
     - 'ExonVsGene.md'
     - 'ExpressionInput.md'
     - 'ExpressionOutput.md'
-    - 'FAQ.md'
     - 'FIRMA.md'
     - 'FeatureRequests.md'
     - 'FeaturesToImplement.md'
