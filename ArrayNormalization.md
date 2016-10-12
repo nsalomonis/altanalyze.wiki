@@ -63,14 +63,13 @@ Go to the Affymetrix website and download the corresponding Library files for yo
 * Open APT Command Prompt. On a PC, this can be found from your Start menu under All Programs>Affymetrix Power Tools>apt-"version">APT Command Prompt.
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression and detection p-value files, in this example, for the human exon array:
-<ul>
+
 ```bash
 apt-probeset-summarize -p HuEx-1_0-st-v2.r2.pgf -c HuEx-1_0-st-v2.r2.clf
   -b HuEx-1_0-st-v2.r2.antigenomic.bgp --qc-probesets HuEx-1_0-st-v2.r2.qcc
   -s HuEx-1_0-st-v2.r2.dt1.hg18.full.ps -a rma-sketch -a dabg -o output-gene
   --cel-files celfiles.txt
 ```
-</ul>
 
 **Gene Arrays**
 
@@ -81,12 +80,12 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
-    ```bash
-    apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf  
-      -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc  
-      -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene  
-      --cel-files celfiles.txt
-    ```
+```bash
+apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf  
+  -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc  
+  -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene  
+  --cel-files celfiles.txt
+```
 
 **3' Arrays**
 
@@ -97,9 +96,9 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
-    ```bash
-    apt-probeset-summarize -d MOE430A.CDF -a rma -o output-dir cel-files celfiles.txt
-    ```
+```bash
+apt-probeset-summarize -d MOE430A.CDF -a rma -o output-dir cel-files celfiles.txt
+```
 
 In the folder named “output-gene”, there will be an expression file (e.g., rma-sketch.summary.txt) and optionally, a detection p-value file (e.g., dabg.summary.txt). Re-name these two files from " rma-sketch.summary.txt” to "exp.hESC\_differentiation.txt" and from “dabg.summary.txt” to "stats.hESC\_differentiation.txt" or whatever you would like to call your experiment.
 
