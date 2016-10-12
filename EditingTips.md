@@ -14,6 +14,19 @@ This is a bare URL: http://www.this-page-intentionally-left-blank.org/
 ... but this will render properly at RTD: [http://www.this-page-intentionally-left-blank.org/](http://www.this-page-intentionally-left-blank.org/)  
 ... although better text is better: [Let's get meta!](http://www.this-page-intentionally-left-blank.org/)
 
+## Lists
+
+To render properly on RTD, lists must have a space before them:
+
+    This won't render correctly:
+    - Point 1
+    - Point 2
+    
+    ...but this will:
+    
+    - Point 1
+    - Point 2
+
 ## Code Blocks
 
 Code-coloring for blocks of command-line code seems to look best when specifying `javascript`:
