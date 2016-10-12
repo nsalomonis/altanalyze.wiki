@@ -22,7 +22,7 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Advanced methods for splicing functional inference prediction
   * Cell and tissue-type sample prediction analysis [LineageProfiler](LineageProfiler)
   * Basic and advanced expression clustering and visualization
-  * Basic and advanced gene-set enrichment analysis [GOElite](GOElite)
+  * Basic and advanced gene-set enrichment analysis [GO-Elite](GOElite)
   * Protein, metabolite and gene-regulatory network analysis [NetPerspective](NetPerspective)
   * Group specific marker identification analysis and visualization [MarkerFinder](MarkerFinder)
   * Sample classification and feature selection (LineageProfilerIterate)
@@ -68,9 +68,9 @@ The below items are a current list of available features in AltAnalyze as of ver
   * Calculation of fold and comparison statistics. Non-adjusted pair-wise group p-values calculated using multiple available options and adjusted p-values using Benjamini-Hochberg or q-values. ANOVA group statistics calculated comparing all annotated groups.
   * Expression filtering options at the gene or exon-level.
   * Gene annotations using multiple databases (ExpressionOutput/DATASET file).
-  * Single-cell transcriptome filtering, clustering, guide-gene selection and visualization with the novel algorithm [ICGS]. Integrated automated cell-type prediction analyses. Sample-group and pattern discovery from non-single cell data also supported.
-  * Single-cell transcriptome prediction analysis from the AltAnalyze [Heatmaps] interface.
-  * Single-cell transcriptome and loading gene prediction analysis from the AltAnalyze [PCA] interface.
+  * Single-cell transcriptome filtering, clustering, guide-gene selection and visualization with the novel algorithm [ICGS](ICGS). Integrated automated cell-type prediction analyses. Sample-group and pattern discovery from non-single cell data also supported.
+  * Single-cell transcriptome prediction analysis from the AltAnalyze [Heatmaps](Heatmaps) interface.
+  * Single-cell transcriptome and loading gene prediction analysis from the AltAnalyze [PCA](PCA) interface.
   * Gene-set, pathway and Ontology enrichment analyses using GO-Elite (automated and manual run options).
   * Marker prediction for individual all genes and annotated groups and associated heatmap visualization using the novel algorithm MarkerFinder.
   * Gene-level expression graphs using the [InteractiveResultsViewer](InteractiveResultsViewer).
