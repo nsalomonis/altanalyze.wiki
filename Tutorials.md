@@ -17,6 +17,7 @@ Proceed through the following tutorials to analyze data for the indicated platfo
 # AltAnalyze Independent Tools (GUI) #
 
 Simple and fast single use research tools available via the **Additional Analyses** menu:
+
   * [Expression Clustering](Heatmaps)
   * [Principal Component Analysis](PCA)
   * [Gene-Set Enrichment Analysis](GOElite)
