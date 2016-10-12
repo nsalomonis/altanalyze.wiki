@@ -62,8 +62,8 @@ Go to the Affymetrix website and download the corresponding Library files for yo
 
 * Open APT Command Prompt. On a PC, this can be found from your Start menu under All Programs>Affymetrix Power Tools>apt-"version">APT Command Prompt.
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
-* Type in the following APT command to have APT create an expression and detection p-value files, in this example, for the human exon array:
-    ```javascript
+* Type in the following APT command to have APT create an expression and detection p-value files, in this example, for the human exon array:  
+    ```bash
     apt-probeset-summarize -p HuEx-1_0-st-v2.r2.pgf -c HuEx-1_0-st-v2.r2.clf
       -b HuEx-1_0-st-v2.r2.antigenomic.bgp --qc-probesets HuEx-1_0-st-v2.r2.qcc
       -s HuEx-1_0-st-v2.r2.dt1.hg18.full.ps -a rma-sketch -a dabg -o output-gene
@@ -79,7 +79,7 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
-    ```javascript
+    ```bash
     apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf
       -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc
       -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene
@@ -95,7 +95,7 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
-    ```javascript
+    ```bash
     apt-probeset-summarize -d MOE430A.CDF -a rma -o output-dir cel-files celfiles.txt
     ```
 
