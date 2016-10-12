@@ -78,12 +78,12 @@ Go to the Affymetrix website and download the Library files for your array. For 
 * Change directories to the one containing your CEL files. For example, if the files are saved in a folder named “Affy” in your root C drive, type in: “cd C:\” and then “cd Affy”.
 * Type in the following APT command to have APT create an expression file, in this example, for the human exon array:
 
-    ```bash
-apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf  
-  -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc  
-  -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene  
-  --cel-files celfiles.txt
-    ```
+        ```bash
+        apt-probeset-summarize -p HuGene-1_0-st-v1.r3.pgf -c HuGene-1_0-st-v1.r3.clf  
+          -b HuGene-1_0-st-v1.r3.bgp --qc-probesets HuGene-1_0-st-v1.r3.qcc  
+          -m HuGene-1_0-st-v1.r3.mps -a rma-sketch -o output-gene  
+          --cel-files celfiles.txt
+        ```
 
 **3' Arrays**
 
