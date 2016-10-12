@@ -77,7 +77,7 @@ pages:
     - 'ExonVsGene.md'
     - 'ExpressionInput.md'
     - 'ExpressionOutput.md'
-    - 'FeatureOverview.m'
+    - 'FeatureOverview.md'
     - 'FeatureRequests.md'
     - 'FeaturesToImplement.md'
     - 'FilteringData.md'
