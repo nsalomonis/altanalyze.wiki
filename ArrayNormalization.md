@@ -66,9 +66,9 @@ Go to the Affymetrix website and download the corresponding Library files for yo
 
  ```bash
  apt-probeset-summarize -p HuEx-1_0-st-v2.r2.pgf -c HuEx-1_0-st-v2.r2.clf
-   -b HuEx-1_0-st-v2.r2.antigenomic.bgp --qc-probesets HuEx-1_0-st-v2.r2.qcc
-   -s HuEx-1_0-st-v2.r2.dt1.hg18.full.ps -a rma-sketch -a dabg -o output-gene
-   --cel-files celfiles.txt
+    -b HuEx-1_0-st-v2.r2.antigenomic.bgp --qc-probesets HuEx-1_0-st-v2.r2.qcc
+    -s HuEx-1_0-st-v2.r2.dt1.hg18.full.ps -a rma-sketch -a dabg -o output-gene
+    --cel-files celfiles.txt
  ```
 
 **Gene Arrays**
