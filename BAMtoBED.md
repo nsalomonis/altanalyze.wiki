@@ -1,6 +1,7 @@
 # Building a Dataset Exon Database for BEDTools #
 
 While junction-level input files can be directly produced by several junction finding algorithms (e.g., TopHat, HMMSplicer, SpliceMap) for AltAnalyze, exon-level input files must currently be produced through an intermediate set of steps. These steps are:
+
   1. Obtain a BAM alignment file (e.g., TopHat)
   1. Output known and novel exons from junction.bed files with AltAnalyze
   1. Produce exon-level bed read counts with BEDTools
@@ -9,6 +10,7 @@ While junction-level input files can be directly produced by several junction fi
 ## Instructions ##
 
 We will illustrate this pipeline for use with TopHat.
+
   * Install and run TopHat using the appropriate parameters as described [here](TopHat).
   * Once finished, rename the TopHat junction BED files (e.g., sample1) and move all sample files to a single directory.
   * Download and extract the latest version of [AltAnalyze](http://www.altanalyze.org). If using by [command-line](RNASeqCommandLine), download the source-code version and ensure Python is installed (from command-line, type "python").
