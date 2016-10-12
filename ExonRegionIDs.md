@@ -4,7 +4,7 @@ _**Answer**_: Along with a probeset identifier, alternative exon results include
 
 These exon identifiers are defined for each new build of Ensembl, based on the overlap of exons from all Ensembl transcript in addition to mRNAs from the UCSC genome database. Based on the relative positions of known exons, exon block IDs and region IDs are defined. Below is a graphical representation of this process:
 
-![http://www.altanalyze.org/help_files/image059.jpg](http://www.altanalyze.org/help_files/image059.jpg)
+![](images/exonCompositionComparison.jpg)
 
 For example, if either an exon region ID or exon ID points to E2-3, the probeset is in the second exon within that gene and three indicates some sub-region within that exon.
 
