@@ -5,6 +5,7 @@
 ### Supported Gene Expression Analyses ###
 
 Several useful methods are available for analysis of both conventional and splicing-sensitive platforms in AltAnalyze. These include:
+
   1. Expression normalization of CEL files using the RMA algorithm through [APT](APT) (_Affymetrix Only_).
   1. Automated array type identification and download of associated library and annotation files (_Affymetrix Only_).
   1. Annotation of probeset-level results with gene annotations (symbol, description), Ensembl IDs, Gene Ontology, WikiPathways, genomic coordinates, microRNA binding site predictions and AltAnalyze custom cellular location (e.g., membrane/extracellular/nuclear) and function (e.g., GPCR subtype, transcript factor) annotations.
@@ -13,6 +14,7 @@ Several useful methods are available for analysis of both conventional and splic
 
 ### Supported Alternative Exon Analyses ###
 When analyzing several array and [RNASeq](RNASeq) platforms, alternative exon detection, annotation and over-representation methods are available. These include:
+
   1. Filtering of exon or junction features using either expression or detection p-values (DABG from [APT](APT) AltAnalyze output). For RNASeq, this includes specific cut-offs for exons and junctions, based on number of read-counts and exon/junction/gene-level RPKMs.
   1. Alternative exon differential expression using several optional [scoring methods](ScoringMethod).
   1. Splicing-event, alternative promoter and alternative polyadenylation predictions (available species only) and associated p-value calculation (t-test, f-test, permutation and FDR p-values).

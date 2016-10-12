@@ -1,6 +1,7 @@
 # Introduction #
 
 This is the folder which contains all AltAnalyze relationship files used to:
+
   * perform microarray normalization (library files, [APT](APT))
   * Annotate gene expression results
   * Identify which probesets align to which exons and annotations
@@ -12,6 +13,7 @@ Nearly all AltAnalyze annotations are pre-built as opposed to extracted directly
 # Details #
 
 Most users will not need to ever open this directory unless they need to do the following:
+
   * Look up array annotations in batch (e.g., AltDatabase/EnsMart55/Hs/exon/Hs\_Ensembl\_probesets.text).
   * Customize database files (developers and advanced users only)
   * Copy Affymetrix library and annotation files for other purposes

@@ -1,6 +1,7 @@
 # Building a Dataset Exon Database for BEDTools #
 
 While junction-level input files can be directly produced by several junction finding algorithms (e.g., TopHat, HMMSplicer, SpliceMap) for AltAnalyze, exon-level input files must currently be produced through an intermediate set of steps. These steps are:
+
   1. Obtain a BAM alignment file (e.g., TopHat)
   1. Output known and novel exons from junction.bed files with AltAnalyze
   1. Produce exon-level bed read counts with BEDTools
@@ -9,6 +10,7 @@ While junction-level input files can be directly produced by several junction fi
 ## Instructions ##
 
 We will illustrate this pipeline for use with TopHat.
+
   * Install and run TopHat using the appropriate parameters as described [here](TopHat).
   * Once finished, rename the TopHat junction BED files (e.g., sample1) and move all sample files to a single directory.
   * Download and extract the latest version of [AltAnalyze](http://www.altanalyze.org). If using by [command-line](RNASeqCommandLine), download the source-code version and ensure Python is installed (from command-line, type "python").
@@ -41,13 +43,14 @@ Once BEDTools is installed, the "bamToBed" utility should be callable from the c
 
   * Once the exon-level BED files have been produced, save these to the same folder as your junction.bed files. The junction and exon files will need to have the same beginning name, separated from a unique name by a double underscore. For example:
 
-|`Cancer_s1__canonical-junction.bed`|
-|:----------------------------------|
-|`Cancer_s1__noncanonical-junction.bed`|
-|`Cancer_s1__exon.bed`              |
-|`Wt_s1__canonical-junction.bed`    |
-|`Wt_s1__noncanonical-junction.bed` |
-|`Wt_s1__exon.bed`                  |
+    | |
+    |:--------------------------------------- |
+    | Cancer\_s1\_\_canonical-junction.bed    |
+    | Cancer\_s1\_\_noncanonical-junction.bed |
+    | Cancer\_s1\_\_exon.bed                  |
+    | Wt\_s1\_\_canonical-junction.bed        |
+    | Wt\_s1\_\_noncanonical-junction.bed     |
+    | Wt\_s1\_\_exon.bed                      |
 
   * Multiple junction or exon files for a sample can be included as AltAnalyze will combine these. AltAnalyze will differentiate between exon and junction BED files based on the number of columns automatically present (see example [Exon BED](ExonBED) and [Junction BED](JunctionBED) formats).
   * Run AltAnalyze again, as shown above, without the BAMtoBED option to obtain gene expression, alternative exon and over-representation statistics.

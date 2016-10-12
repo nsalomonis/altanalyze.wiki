@@ -8,6 +8,7 @@ As input to AltAnalyze, you can currently upload exon and/or junction coordinate
 _**Note: SRA is in the process of being discontinued, hence, FASTQ files may be unavailable.**_
 
 These studies contain multiple replicates for multiple in vivo/in vitro conditions. To obtain FASTQ sequence:
+
   1. Search for the above accession numbers at SRA.
   1. For each sample, select the experiment accession number on the right side of the page (under Total:).
   1. Select the button "Download" half way down the page.

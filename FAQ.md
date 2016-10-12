@@ -15,6 +15,7 @@
   * [Why Does AltAnalyze crash when trying to download the database when first run?](DBaseInstallationError)
 
 ### Data Analysis and Import ###
+
   * [What files do I need when analyzing Affymetrix arrays?](RequiredFiles)
   * [When I have dozens of samples in my study, how can I more easily assign the samples to groups than one by one?](ManualGroupsCompsCreation)
   * [What is the recommended cutoff for expressed genes with RNA-Seq?](RNASeqExpressionCutoffs)
@@ -26,6 +27,7 @@
   * [Why does AltAnalyze download the Gene 1.0 transcript annotation file for Exon 1.0 array analyses?](GeneArrayCSVForExon)
   * [How can I remove probesets with sequence that aligns to multiple genomic loci from my analysis?](CrossHybProbesets)
   * [Can AltAnalyze return transcript cluster results instead of Ensembl for the Gene 1.0 array?](TranscriptClusterCenteredResults)
+
 ### Probeset Alignments and DomainGraph ###
 
   * [How do AltAnalyze probeset-to-gene and probeset-to-exon mappings differ from those in the Affymetrix annotation files?](ExonMappings)
@@ -33,6 +35,7 @@
   * [How do I start DomainGraph and what can I do in DomainGraph?](StartingDG)
 
 ### Interpreting Alternative Exon Results ###
+
   * [Why don't the folds and expression values from my RNA-seq experiment don't seem to match correctly?](RNASeqFoldsAndExpression)
   * [What is a constitutive exon/junction?](GeneExpCalculation)
   * [Which results should I validate?](ResultsVerification)
@@ -48,4 +51,5 @@
   * [When viewing AltAnalyze results in DomainGraph, why don't the identifiers match to my array/RNA-seq platform?](DomainGraphNonExon)
 
 ### Other ###
+
   * [Who are you and what's your deal?](AboutUs)
