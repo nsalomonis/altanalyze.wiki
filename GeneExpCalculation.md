@@ -11,7 +11,7 @@ The user can select which method they want AltAnalyze to use, however, in some c
 
 ## AltAnalyze Constitutive Probesets ##
 
-Constitutive exons are those exons which are common to all or nearly all mRNA transcripts for a given gene. This is illustrated in [Figure 1](GeneExpCalculations#figure-1), where the black filled boxes are exons or exon regions common to all mRNA transcripts for the same gene.
+Constitutive exons are those exons which are common to all or nearly all mRNA transcripts for a given gene. This is illustrated in [Figure 1](GeneExpCalculation#figure-1), where the black filled boxes are exons or exon regions common to all mRNA transcripts for the same gene.
 
 ### Figure 1
 ![](images/exon-types.jpg)
