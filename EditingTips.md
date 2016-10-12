@@ -109,7 +109,7 @@ While you can't embed a video in a GitHub page, you can add a YouTube link to an
 
     [![https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 
-[![You've got to see this coming...](onlyATest.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[![You've got to see this coming...](images/onlyATest.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ## Extra HTML Elements
 
