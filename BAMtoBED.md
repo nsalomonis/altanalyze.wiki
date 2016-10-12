@@ -50,7 +50,7 @@ Once BEDTools is installed, the "bamToBed" utility should be callable from the c
     | Cancer\_s1\_\_exon.bed                  |
     | Wt\_s1\_\_canonical-junction.bed        |
     | Wt\_s1\_\_noncanonical-junction.bed     |
-    | Wt\_s1\_\_exon.bed`                     |
+    | Wt\_s1\_\_exon.bed                      |
 
   * Multiple junction or exon files for a sample can be included as AltAnalyze will combine these. AltAnalyze will differentiate between exon and junction BED files based on the number of columns automatically present (see example [Exon BED](ExonBED) and [Junction BED](JunctionBED) formats).
   * Run AltAnalyze again, as shown above, without the BAMtoBED option to obtain gene expression, alternative exon and over-representation statistics.
