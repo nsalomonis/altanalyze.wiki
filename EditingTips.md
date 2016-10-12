@@ -103,6 +103,14 @@ After adding a new citation there, a pretty link in the text can be made as foll
 
 You think you have problems?<sup>[\[Doe2016\]](EditingTips#Doe2016)</sup>
 
+## YouTube Links
+
+While you can't embed a video in a GitHub page, you can get a thumbnail image of the video from YouTube and display that image with a link to the video. For a generic video ID:
+
+    [![https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+[![You've got to see this coming...](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 ## Extra HTML Elements
 
 Some extra HTML elements that I know of so far that work fine both on the GitHub wiki pages and on RTD:
