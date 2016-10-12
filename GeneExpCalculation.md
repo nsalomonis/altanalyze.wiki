@@ -2,7 +2,7 @@
 
 ## How Does AltAnalyze Determine Gene Expression Levels from Exon Arrays? ##
 
-While exon arrays probe multiple genomic features (exons, introns, UTRs) often, it is necessary to differentiate transcriptional activity of the gene (gene expression) from alternative modes of transcript expression. Given that many genomic features in or around a gene may not be informative to assess the transcriptional activity of a gene, AltAnalyze employees two strategies to assess gene expression:
+While exon arrays probe multiple genomic features (exons, introns, UTRs) often, it is necessary to differentiate transcriptional activity of the gene (gene expression) from alternative modes of transcript expression. Given that many genomic features in or around a gene may not be informative to assess the transcriptional activity of a gene, AltAnalyze employs two strategies to assess gene expression:
 
   * Average the expression of only constitutive probesets (using known transcript annotations - see below)
   * Average the expression of all core probesets for a gene
