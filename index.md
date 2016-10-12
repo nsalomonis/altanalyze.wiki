@@ -69,3 +69,5 @@ AltAnalyze is an extremely user-friendly and open-source analysis tool that can 
 [8 Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)
 
 [References](References)
+
+[FAQ](FAQ)
