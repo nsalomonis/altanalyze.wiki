@@ -5,4 +5,4 @@ Compared to previous versions of the AltAnalyze database, EnsMart62 features:
   1. Nonsense mediated decay and alternative polyadenlyation annotations
   1. Protein coding capacity notations for all genes in the ExpressionOutput result files.
 
-More information can be found in [Section 3](http://www.altanalyze.org/help.htm#algorithms) and [Section 6](http://www.altanalyze.org/help.htm#building_annotation) of the AltAnalyze ReadMe.
+More information can be found in [Section 3](Algorithms) and [Section 6](BuildingAnnotationFiles) of the [AltAnalyze Documentation](http://altanalyze.readthedocs.io/en/latest/).
