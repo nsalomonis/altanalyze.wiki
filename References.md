@@ -37,3 +37,5 @@
 1. <a name="Salomonis2010"></a>Salomonis N, *et al.* (2010) [Alternative splicing regulates mouse embryonic stem cell pluripotency and differentiation.](http://www.pnas.org/content/107/23/10514) *PNAS* 107(23):10514–10519.
 
 1. <a name="Yamashita2012"></a>Yamashita Y, *et al.* (2012) [Four parameters increase the sensitivity and specificity of the exon array analysis and disclose 25 novel aberrantly spliced exons in myotonic dystrophy.](http://www.nature.com/jhg/journal/v57/n6/full/jhg201237a.html#bib23) *J Hum Genet* 57:368-374.
+
+1. <a name="Xu2011"></a>Xu W, *et al.* (2011) [Human transcriptome array for high-throughput clinical studies.](http://www.pnas.org/content/108/9/3707.full?sid=39868761-b5e0-42e8-a5d7-9cf113fad5ac) *PNAS* 108(9):3707-3712.
