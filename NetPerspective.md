@@ -2,20 +2,23 @@
 
 NetPerspective is a new tool in AltAnalyze designed to visualize biological interactions between gene, proteins, RNAs, metabolites and drugs in a coherent and easy way.
 
-![http://altanalyze.org/image/NetPerspective.jpg](http://altanalyze.org/image/NetPerspective.jpg)
+![](images/NetPerspective.jpg)
 
 Interactions can be based on:
+
   1. Highly validated protein and metabolite interactions from annotated pathways (WikiPathways, KEGG, HMDB).
   1. Experimentally derived protein-protein or protein-DNA interactions (BioGRID, Amadeus, Pazar).
   1. Drug interactions (DrugBank).
   1. Sequence predicted miRNA interactions.
 
 Networks can be built from various sources including:
+
   1. User supplied gene/metabolite ID files (e.g., AltAnalyze/[GO-Elite](GOElite) produced).
   1. Selected pathways/ontologies/gene-sets.
   1. Existing interaction tables (e.g., SIF format).
 
 Multiple interaction algorithms can be used to identify:
+
   1. Direct interacting nodes.
   1. Nodes indirectly connecting through other genes/metabolites.
   1. The shortest possible path between two or more genes/metabolites.
