@@ -1,6 +1,7 @@
 # Multithreaded Analysis in AltAnalyze #
 
 AltAnalyze (version 2.0.8 and greater) has the built-in ability to use multiple cores for certain analyses. If multiple processors are not present, only a single process will be used. The places were this is currently implemented include:
+
   1. RNA-Seq genomic coordinate exon/junction annotation/assignment (NPU = NPA\*2)
   1. GO-Elite standard enrichment analysis (NPU = 4)
   1. GO-Elite parallel enrichment analysis (NPU = NPA\*2)
