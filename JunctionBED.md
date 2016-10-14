@@ -4,7 +4,7 @@ Below is the column format used in the junction-level BED file recognized by Alt
 
 | chr | position1 | position2 | notes | expression | strand |
 |:---|:--------|:--------|:----|:---------|:-----|
-| chr19 | 3266448 | 3267268 | JUNC00000001 | 2 | - |
+| chr19 | 3266448 | 3267268 | JUNC00000001 | 2 | - | ...
 
 | start | stop | null | null | exon lengths | null |
 |:----|:---|:---|:---|:-----------|:---|
