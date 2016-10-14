@@ -1,9 +1,10 @@
 # **Lineage Profiler Analysis Program** #
 
-![http://altanalyze.org/image/cardiac_differentiation_LineageProfiler.jpg](http://altanalyze.org/image/cardiac_differentiation_LineageProfiler.jpg)
+![](images/cardiac_differentiation_LineageProfiler.jpg)
+
 ## Overview ##
 
-LineageProfiler is a program used to identify the most likely cell types and tissues represented in a given RNA sample. These results are then visualized as association scores at the level of hierarchically clustered cell types and curated lineage networks. This software can be applied to microarray and RNA-Seq profiling data. While this tool is integrated with the full AltAnalyze analysis workflows, it can also be run independently on data processed outside of AltAnalyze (see [documentation](http://www.altanalyze.org/help_main.htm)).
+LineageProfiler is a program used to identify the most likely cell types and tissues represented in a given RNA sample. These results are then visualized as association scores at the level of hierarchically clustered cell types and curated lineage networks. This software can be applied to microarray and RNA-Seq profiling data. While this tool is integrated with the full AltAnalyze analysis workflows, it can also be run independently on data processed outside of AltAnalyze (see [documentation](http://altanalyze.readthedocs.io/en/latest/)).
 
 ### Analysis Method ###
 
@@ -14,6 +15,7 @@ Lineage differences between conditions is specifically evaluated via [GO-Elite](
 ### Input Data ###
 
 LineageProfiler is compatible with four types of input data:
+
   1. Gene expression values (probe intensity or read-counts)
   1. Exon expression values (probe intensity or read-counts)
   1. Gene expression p-values or calls
@@ -26,6 +28,7 @@ Results from LineageProfiler are automatically viewed upon a Hierarchically clus
 ### Databases ###
 
 Expression compendium database are currently derived using the following platforms:
+
   1. Affymetrix Exon 1.0 arrays **(Human and Mouse)**
   1. Affymetrix Gene 1.0 arrays **(Human and Mouse)**
   1. Affymetrix 3' arrays **(Human Only)**
@@ -36,7 +39,7 @@ _Note: In the initial release of this software (AltAnalyze version 2.0.7), only 
 
 ## Example Results ##
 
-under construction
+_under construction_
 
 ## Software and Database Design ##
 
@@ -54,6 +57,6 @@ Rather than representing all genes in the final LineageProfiler correlation data
   * **Level 3** atria
   * **Level 4** cardiac progenitor
 
-When identifying the top-predictive markers for each cell type or tissue, the compendium samples are compared to an idealized lineage-specific profile (no expression in any samples except in the lineage of interest) via Pearson correlation. First, **Level 1** lineages are examined to derive final ranked correlations for each tissue or cell-type. Next, **Level 2** lineage values are combined with **Leve1 1** and analyzed to obtain final ranked correlations for all **Level 2** lineages. This is repeated, with each group of cells and tissues compared to **Level 1**, which is typically composed of a more heterogenous population of cells. In this way, lower level lineages are required to have more specific expression profiles than the higher the first level. The top 60 markers are obtained for each lineage and stored. The final database is composed of all top markers. When correlated unknown samples to this database, all common genes in the user and lineage database are compared via direct Pearson correlation to obtain a correlation coefficient. In this way, the original lineage marker associations can not bias any unknown sample correlations since all genes are considered.
+When identifying the top-predictive markers for each cell type or tissue, the compendium samples are compared to an idealized lineage-specific profile (no expression in any samples except in the lineage of interest) via Pearson correlation. First, **Level 1** lineages are examined to derive final ranked correlations for each tissue or cell-type. Next, **Level 2** lineage values are combined with **Leve1 1** and analyzed to obtain final ranked correlations for all **Level 2** lineages. This is repeated, with each group of cells and tissues compared to **Level 1**, which is typically composed of a more heterogeneous population of cells. In this way, lower level lineages are required to have more specific expression profiles than the higher the first level. The top 60 markers are obtained for each lineage and stored. The final database is composed of all top markers. When correlated unknown samples to this database, all common genes in the user and lineage database are compared via direct Pearson correlation to obtain a correlation coefficient. In this way, the original lineage marker associations can not bias any unknown sample correlations since all genes are considered.
 
 The lineage-specific markers obtained during the build process, conform to well described cell and tissue markers as well as including previously un-implicated markers. The specific marker genes for each lineage are currently used only for GO-Elite analysis, to identify enriched lineages for given comparisons.
