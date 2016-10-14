@@ -1,10 +1,12 @@
 ## Metabolomics Analysis in AltAnalyze ##
 
 Metabolomics experiments typically produce quantitative values associated with chemical identifiers (PubChem, KEGGcompound, HMDB, ChEBI, CAS). AltAnalyze supports import and analysis of metabolomics data assuming:
+
   * IDs correspond to one of the above chemical ID systems
-  * Quantitative values are non-zero (ideally log2)
+  * Quantitative values are non-zero (ideally log<sub>2</sub>)
 
 Input IDs do not have to correspond to one of the above, but will if annotations and enrichment analyses are desired in AltAnalyze. Supported analyses include:
+
   1. Differential metabolite expression statistics (e.g., moderated t-test)
   1. Metabolite annotation (e.g., name, KEGG, WikiPathways)
   1. Sample classification (LineageProfiler)
