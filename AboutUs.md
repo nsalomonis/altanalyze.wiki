@@ -11,12 +11,12 @@ If you would like to contribute to AltAnalyze development or to the documentatio
 The following citations are most relevant:
 
 [AltAnalyze and DomainGraph: analyzing and visualizing exon expression data](http://www.ncbi.nlm.nih.gov/pubmed/20513647). Emig D*, Salomonis N*, Baumbach J, Lengauer T, Conklin BR, Albrecht M.
-Nucleic Acids Res. 2010 Jul 1;38 Suppl:W755-62. Epub 2010 May 31. ***co-first author**
+Nucleic Acids Res. 2010 Jul 1;38 Suppl:W755-62. Epub 2010 May 31. *co-first author
 
 [Alternative splicing regulates mouse embryonic stem cell pluripotency and differentiation](http://www.ncbi.nlm.nih.gov/pubmed/20498046). Salomonis N, Schlieve CR, Pereira L, Wahlquist C, Colas A, Zambon AC, Vranizan K, Spindler MJ, Pico AR, Cline MS, Clark TA, Williams A, Blume JE, Samal E, Mercola M, Merrill BJ, Conklin BR.
 Proc Natl Acad Sci U S A. 2010 Jun 8;107(23):10514-9. Epub 2010 May 24.
 
-[Single-cell analysis of mixed-lineage states leading to a binary cell fate choice](http://www.nature.com/nature/journal/v537/n7622/full/nature19348.html). Olsson A, Venkatasubramanian M, Chaudhri VK, Aronow BJ, Salomonis N*, Singh H*, Grimes HL*. Nature. 2016 Aug 31;537(7622):698-702. ***co-corresponding**
+[Single-cell analysis of mixed-lineage states leading to a binary cell fate choice](http://www.nature.com/nature/journal/v537/n7622/full/nature19348.html). Olsson A, Venkatasubramanian M, Chaudhri VK, Aronow BJ, Salomonis N*, Singh H*, Grimes HL*. Nature. 2016 Aug 31;537(7622):698-702. *co-corresponding*
 
 ### Other Articles ###
 [Articles Citing AltAnalyze](CitingArticles)
