@@ -43,3 +43,5 @@
 1. <a name="Shen2010"></a>Shen S, *et al.* (2010) [MADS+: discovery of differential splicing events from Affymetrix exon junction array data.](http://bioinformatics.oxfordjournals.org/content/26/2/268.abstract) *Bioinformatics* 26(2):268-269.
 
 1. <a name="Salomonis2009"></a>Salomonis N, *et al.* (2009) [Alternative Splicing in the Differentiation of Human Embryonic Stem Cells into Cardiac Precursors.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000553) *PLoS Comput Biol* 5(11):e1000553.
+
+1. <a name="Irizarry2003"></a>Irizarry RA, *et al.* (2003) [Exploration, normalization, and summaries of high density oligonucleotide array probe level data.](https://www.ncbi.nlm.nih.gov/pubmed/12925520) *Biostatistics* 4(2):249-64.
