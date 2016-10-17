@@ -41,3 +41,5 @@
 1. <a name="Xu2011"></a>Xu W, *et al.* (2011) [Human transcriptome array for high-throughput clinical studies.](http://www.pnas.org/content/108/9/3707.full?sid=39868761-b5e0-42e8-a5d7-9cf113fad5ac) *PNAS* 108(9):3707-3712.
 
 1. <a name="Shen2010"></a>Shen S, *et al.* (2010) [MADS+: discovery of differential splicing events from Affymetrix exon junction array data.](http://bioinformatics.oxfordjournals.org/content/26/2/268.abstract) *Bioinformatics* 26(2):268-269.
+
+1. <a name="Salomonis2009"></a>Salomonis N, *et al.* (2009) [Alternative Splicing in the Differentiation of Human Embryonic Stem Cells into Cardiac Precursors.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000553) *PLoS Comput Biol* 5(11):e1000553.
