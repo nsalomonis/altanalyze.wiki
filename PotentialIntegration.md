@@ -63,5 +63,5 @@ Saw on [Stack Overflow](http://stackoverflow.com/questions/5639049/setting-graph
 ### iGraph (directed networks with arrows) ###
 
 1. Depends on Cairo for non-SVG based visualization (PNG, PDF).
-2. amd64bit installer from: <a href='http://www.lfd.uci.edu/~gohlke/pythonlibs/'>http://www.lfd.uci.edu/~gohlke/pythonlibs/</a>
-3. cairo dependencies from <a href='http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/'>http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/</a> as described here: <a href='http://www.cs.rhul.ac.uk/home/tamas/development/igraph/tutorial/install.html#installing-igraph'>http://www.cs.rhul.ac.uk/home/tamas/development/igraph/tutorial/install.html#installing-igraph</a>
+2. amd64bit installer from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/).
+3. cairo dependencies from [here](http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/) as described [here](http://www.cs.rhul.ac.uk/home/tamas/development/igraph/tutorial/install.html#installing-igraph).
