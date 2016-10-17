@@ -1,10 +1,12 @@
 ## Proteomics Analysis in AltAnalyze ##
 
 Proteomics experiments typically produce quantitative values associated with protein, peptide or gene identifiers. AltAnalyze supports import and analysis of proteomics data assuming:
+
   * IDs correspond to any of the many supported input ID systems
-  * Quantitative values are non-zero (ideally log2)
+  * Quantitative values are non-zero (ideally log<sub>2</sub>)
 
 Input IDs do not have to correspond to one of the above, but will if annotations and enrichment analyses are desired in AltAnalyze. Supported analyses include:
+
   1. Differential protein expression statistics (e.g., moderated t-test)
   1. Protein/gene annotation (e.g., name, Pathways, Ontologies)
   1. Sample classification (LineageProfiler)
