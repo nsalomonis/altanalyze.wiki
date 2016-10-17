@@ -1,6 +1,7 @@
 # Sample Junction BED files #
 
 Junction.bed and exon.bed files produced from RNA-seq alignment of Illumina sequence reads for four biological samples are provided below using TopHat with known and novel discovery allowed (version 1.2.0). These samples correspond to:
+
   1. Human embryonic stem cells
   1. Derived neural precursors
 
@@ -11,4 +12,4 @@ Sample data was obtained from NCBI's now discontinued Sequence Read Archive (htt
 
 For each of these samples, multiple sequence read files were downloaded and concatenated in FASTQ format. TopHat was run allowing for novel junction discovery and default settings as described [here](TopHat). Junction results were obtained directly from TopHat, while exon read counts were obtained using BEDTools as described [here](BEDTools). An overview of how to build AltAnalyze RNA-seq input files can be found [here](ObtainingRNASeqInputs).
 
-To load in AltAnalyze, download [version 2.0](http://code.google.com/p/altanalyze/downloads/list?can=2&q=version+2.02), extract and start the software, select the species database for "Homo sapiens" and proceed to "Process Junction Files".
+To load in AltAnalyze, download [version 2.0](http://www.altanalyze.org/), extract and start the software, select the species database for "Homo sapiens" and proceed to "Process Junction Files".
