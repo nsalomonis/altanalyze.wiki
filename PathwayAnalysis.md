@@ -4,7 +4,7 @@ After running AltAnalyze to identify differentially or alternatively expressed g
 
 ### GenMAPP-CS ###
 
-GenMAPP-CS can be downloaded from http://www.genmapp.org/beta/genmappcs/. Compatibility and installation information can be found **[here](http://code.google.com/p/go-elite/wiki/Installation)**.
+GenMAPP-CS can be downloaded from [http://www.genmapp.org/beta/genmappcs/](http://www.genmapp.org/beta/genmappcs/). Compatibility and installation information can be found **[here](http://code.google.com/p/go-elite/wiki/Installation)**.
 
 To load the GenMAPP input text file produced by AltAnalyze (ExpressionOutput directory), see the [following tutorials](http://opentutorials.cgl.ucsf.edu/index.php/Portal:GenMAPP-CS).
 
