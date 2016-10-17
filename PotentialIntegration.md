@@ -30,7 +30,7 @@
   * [SplicingCompass in R](http://www.ichip.de/software/SplicingCompass.html) (BAD LINK!)
   * [Pycogent for probabilist genomics](http://pycogent.org)
 
-note: Win32 and Win64 unofficial installers can be found [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+Note: Win32 and Win64 unofficial installers can be found [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 # Visualization Software Installation Notes #
 
@@ -55,10 +55,10 @@ Saw on [Stack Overflow](http://stackoverflow.com/questions/5639049/setting-graph
 2. `easy_install matplotlib`... encountered several errors, but installed. As an alternative can install from [here](http://matplotlib.sourceforge.net) (installs numpy).
 3. Tried [this](http://www.thetechrepo.com/main-articles/465-how-to-create-a-graph-in-python) - worked great!
 4. Tried the animation examples on the website and encountered a common error:
-    * File "/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/matplotlib-1.1.0-py2.7-macosx-10.6-intel.egg/matplotlib/animation.py", line 248, in <i>blit_clear </i> a.figure.canvas.restore_region(bg_cache<a href='a.md'>a</a>)
-    * AttributeError: 'FigureCanvasMac' object has no attribute 'restore_region'
-    * No function restore_region in the class FigureCanvasMac in the module “backend_macosx.py” (only one that contains FigureCanvasMac).
-    * After contacting the MatPlotLib community, discovered that setting blit=False will fix this problem.
+    * File "/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/matplotlib-1.1.0-py2.7-macosx-10.6-intel.egg/matplotlib/animation.py", line 248, in \_blit\_clear a.figure.canvas.restore_region(bg\_cache\[a\])
+    * AttributeError: 'FigureCanvasMac' object has no attribute 'restore\_region'
+    * No function restore\_region in the class FigureCanvasMac in the module “backend\_macosx.py” (only one that contains FigureCanvasMac).
+    * After contacting the MatPlotLib community, discovered that setting `blit=False` will fix this problem.
 
 ### iGraph (directed networks with arrows) ###
 
