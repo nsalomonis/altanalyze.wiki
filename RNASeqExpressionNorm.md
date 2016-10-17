@@ -1,8 +1,6 @@
 ### _How is RNA-Seq data normalized in AltAnalyze?_ ###
 
-_**Answer:**_ Typically, RNA-seq data imported into AltAnalyze will be in one of two formats:
-# junction coordinates and read counts
-# exon coordinate read counts
+_**Answer:**_ Typically, RNA-seq data imported into AltAnalyze will be in one of two formats: 1) junction coordinates and read counts or 2) exon coordinate read counts.
 
 In both cases, the number of read counts is summarized at either the level of an annotated/novel exon junction, rather than importing the genomic position of each individual read ([details](RNASeq)). In AltAnalyze, these summarized features can be analyzed directly as read counts or normalized using a basic quantile normalization approach or RPKM (Reads Per Kilobase of sequence per Million mapped reads). For junctions, sequence length in this equation is set to 60nt. For exons, this length is the length of the full annotated exon (Ensembl/UCSC).
 
