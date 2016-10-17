@@ -1,6 +1,6 @@
 # Running AltAnalyze from Source Code #
 
-AltAnalyze is provided with binary distributions for the Mac and Windows operating systems. If you are using AltAnalyze in Linux or are having problems with these binaries (un-expected program crashes due to specific OS incompatibilities), you have the option of running AltAnalyze directly from the distributed source code in the AltAnalyze main program directory.
+AltAnalyze is provided with binary distributions for the Mac and Windows operating systems. If you are using AltAnalyze in Linux or are having problems with these binaries (unexpected program crashes due to specific OS incompatibilities), you have the option of running AltAnalyze directly from the distributed source code in the AltAnalyze main program directory.
 
   * **PC** – Installation of python is required, since it is not distributed by default on PCs. To download the Python 2.6 installer for Windows (recommended), [click here](http://www.python.org). Once installed, you will need to add the Python PATH to the system environmental variables. [Click here](SetPythonPATH) for more information. Once set, you open a Command Prompt from the Windows Start Menu, (All Programs>Accessories>Command Prompt), change directories to AltAnalyze\_v1release (main program directory extracted by the user). Once in this directory typing “python AltAnalyze.py” in the terminal window will begin to run AltAnalyze (you should see the AltAnalyze main menu within a matter of seconds).
 
