@@ -35,20 +35,18 @@ note: Win32 and Win64 unofficial installers can be found [here](http://www.lfd.u
 # Visualization Software Installation Notes #
 
 ### python-graph (build Cytoscape like networks) ###
-<ol>
-<blockquote><li> easy_install python-graph-core </li>
-<li> easy_install python-graph-dot (possible dependency) </li>
-<li> install graphviz (dependency for dot and graphviz) </li>
-<ul>
-<li> install MacPorts (easy install for mac apps – from dmg) </li>
-<li> sudo install graphviz </li>
-</ul>
-<li> ran example python-graph file and received a warning about trying to import the module gv. The module gv appears to be local to python graph and is called when graphviz is found in the indicated path (path is manually specified in the test code.) No graphviz folder containing a folder named python found. No solution on the Wiki for mac. </li>
-<li> Tried to install pygraphviz (not sure if this is related) using easy_install, does not appear to be related. </li>
-<li> stopped here… failed </li>
-</ol></blockquote>
+
+1. easy_install python-graph-core
+2. easy_install python-graph-dot (possible dependency)
+3. install graphviz (dependency for dot and graphviz)
+    * install MacPorts (easy install for mac apps – from dmg)
+    * sudo install graphviz
+4. Ran example python-graph file and received a warning about trying to import the module gv. The module gv appears to be local to python graph and is called when graphviz is found in the indicated path (path is manually specified in the test code). No graphviz folder containing a folder named python found. No solution on the Wiki for mac.
+5. Tried to install pygraphviz (not sure if this is related) using easy_install, does not appear to be related.
+6. Stopped here... failed.
 
 ### pyGraphViz ###
+
 <ol>
 <blockquote><li> Saw at <a href='http://stackoverflow.com/questions/5639049/setting-graph-attributes-in-pygraph'>http://stackoverflow.com/questions/5639049/setting-graph-attributes-in-pygraph</a> that pyGraphViz can run virtually the same example and work without using the above python-graph… this worked! Use this instead (only dependency is graphviz and possibly dot – not sure). Need to test on PC and Linux. </li>
 </ol></blockquote>
