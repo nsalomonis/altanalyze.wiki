@@ -6,30 +6,37 @@ Examples:
 
 _**Downloading and installing a species specific database (human)**_
 
-```
+```javascript
 python AltAnalyze.py --species Hs --update Official --version EnsMart65
 ```
 
 
 _**Exporting a Exon BED reference file for BedTools**_
 
-```
-python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles" --output "C:/BEDFiles" --expname "hESC_differentiation" --buildExonExportFile yes
+```javascript
+python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
+  --output "C:/BEDFiles" --expname "hESC_differentiation" --buildExonExportFile yes
 ```
 
 
 _**Analyzing  BED files – RNASeq Junction Bed files using default options**_
 
-```
-python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles" --groupdir "C:/BEDFiles/groups.hESC_differentiation.txt" --compdir "C:/BEDFiles/comps.hESC_differentiation.txt" --output "C:/BEDFiles" --expname "hESC_differentiation"
+```javascript
+python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
+  --groupdir "C:/BEDFiles/groups.hESC_differentiation.txt"
+  --compdir "C:/BEDFiles/comps.hESC_differentiation.txt" --output "C:/BEDFiles"
+  --expname "hESC_differentiation"
 ```
 
 _**Analyzing  BED files – RNASeq Junction Bed files using custom options**_
 
 _Note: before running the below command, you will need to have created and saved the groups and comps files to the ExpressionInput directory. See [here](ManualGroupsCompsCreation) for instructions._
 
-```
-python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles" --groupdir "C:/BEDFiles/ExpressionInput/groups.hESC_differentiation.txt" --compdir "C:/BEDFiles/ExpressionInput/comps.hESC_differentiation.txt" --output "C:/BEDFiles" --expname "hESC_differentiation"
+```javascript
+python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
+  --groupdir "C:/BEDFiles/ExpressionInput/groups.hESC_differentiation.txt"
+  --compdir "C:/BEDFiles/ExpressionInput/comps.hESC_differentiation.txt"
+  --output "C:/BEDFiles" --expname "hESC_differentiation"
 ```
 
 For details on how to format generate and format the input text files, go [here](ObtainingRNASeqInputs).
