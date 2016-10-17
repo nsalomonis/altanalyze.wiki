@@ -1,6 +1,7 @@
 ## Network Analysis and Visualization in AltAnalyze ##
 
 In AltAnalyze version 2.0.8 and above, users can obtain automatically produced network visualization outputs from their analyses as well as perform custom network analyses using a variety of biological annotation resources. These network analyses consist of two functions:
+
   1. GO-Elite Enriched Gene-Term Associations
   1. NetPerspective hypothetical network generation
 
