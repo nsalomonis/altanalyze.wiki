@@ -1,34 +1,36 @@
 # Useful Extensions to Consider #
 
 ### Visualization ###
-  * RNA-Seq analysis: https://rnaseqlib.readthedocs.org/en/latest/
-  * Network visualization: http://code.google.com/p/python-graph/w/list
-  * Python graph-tool: http://projects.skewed.de/graph-tool/
-  * RNA-Seq isoform visualization (requires Matplotlib and PyML) : http://splicegrapher.sourceforge.net/
-  * Other: http://vermeulen.ca/python-graphics.html
-  * Advanced table viewer: http://www.nemethi.de/tablelist/tablelist.html
-  * Interactive heatmap, network and other in Orange: http://www.biolab.si/supp/bi-visprog/dicty/Heat%20Map.htm
-  * Methylation-sequencing visualization: https://github.com/simonvh/fluff/blob/master/README.md
-  * Interactive visualization: http://bokeh.pydata.org/
-  * Biclustering: http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html
-  * Sircah: http://www.bork.embl.de/Sircah/gallery.html
-  * Sub-pathway based python GSEA DiffPath: https://github.com/aditi9783/DiffPath
+
+  * [RNA-Seq analysis](http://rnaseqlib.readthedocs.io/en/clip/)
+  * [Network visualization](https://github.com/pmatiello/python-graph)
+  * [Python graph-tool](https://graph-tool.skewed.de/)
+  * [RNA-Seq isoform visualization](http://splicegrapher.sourceforge.net/) (requires Matplotlib and PyML)
+  * [2D and 3D Graphics in Python](http://vermeulen.ca/python-graphics.html)
+  * [Advanced table viewer](http://www.nemethi.de/tablelist/tablelist.html)
+  * [Interactive heatmap, network and other in Orange](http://www.biolab.si/supp/bi-visprog/dicty/Heat%20Map.htm)
+  * [Methylation-sequencing visualization](https://github.com/simonvh/fluff)
+  * [Interactive visualization](http://bokeh.pydata.org/en/latest/)
+  * [Biclustering](http://scikit-learn.org/stable/auto_examples/bicluster/plot_spectral_biclustering.html)
+  * [Sircah](http://www.bork.embl.de/Sircah/index.html)
+  * [Sub-pathway based python GSEA DiffPath](https://github.com/aditi9783/DiffPath)
 
 ### Data Analysis ###
-  * HTSeq: http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html
-  * Exon expression extraction: http://code.google.com/p/bedtools/
-  * PCA and clustering: http://pyrorobotics.org/?page=PyroModuleAnalysis
-  * RNA-Seq QC and visualization: http://code.google.com/p/rseqc/
-  * RNA-Seq QC and visualization: https://confluence.broadinstitute.org/display/CGATools/RNA-SeQC/
-  * Evaluate [ICA](http://en.m.wikipedia.org/wiki/Independent_component_analysis#section_2) for LineageProfiler
-  * Genomic evaluation of qPCR primers: http://quwubin.cn/MFEprimer/
-  * Databases for probe-level splicing anlayses: http://affymetrix2.bioinf.fbb.msu.ru/files.html
-  * GEO data import: http://bcbio.wordpress.com/2010/01/02/automated-retrieval-of-expression-data-with-python-and-r/
-  * Sweave for python: http://stackoverflow.com/questions/2161152/sweave-for-python
-  * SplicingCompass in R: http://www.ichip.de/software/SplicingCompass.html
-  * Pycogent for probabilist genomics: http://pycogent.org
 
-note: Win32 and Win64 unofficial installers can be found here: http://www.lfd.uci.edu/~gohlke/pythonlibs/
+  * [HTSeq](http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html)
+  * [Exon expression extraction](https://github.com/arq5x/bedtools2)
+  * [PCA and clustering](http://emergent.brynmawr.edu/eprg/?page=PyroModuleAnalysis)
+  * [RNA-Seq QC and visualization](http://rseqc.sourceforge.net/)
+  * [RNA-Seq QC and visualization](http://archive.broadinstitute.org/cancer/cga/rna-seqc)
+  * Evaluate [ICA](http://en.m.wikipedia.org/wiki/Independent_component_analysis#section_2) for LineageProfiler
+  * [Genomic evaluation of qPCR primers](http://quwubin.cn/MFEprimer/)
+  * [Databases for probe-level splicing analyses](http://affymetrix2.bioinf.fbb.msu.ru/files.html)
+  * [GEO data import](http://bcbio.wordpress.com/2010/01/02/automated-retrieval-of-expression-data-with-python-and-r/)
+  * [Sweave for python](http://stackoverflow.com/questions/2161152/sweave-for-python)
+  * [SplicingCompass in R](http://www.ichip.de/software/SplicingCompass.html) (BAD LINK!)
+  * [Pycogent for probabilist genomics](http://pycogent.org)
+
+note: Win32 and Win64 unofficial installers can be found [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 # Visualization Software Installation Notes #
 
