@@ -4,7 +4,7 @@ If a user wishes to either export all interim normalized intensities, without fi
 
 Both options apply the following parameters:
 
-```
+```javascript
 --dabgp 1 --rawexp 1 --altp 1 --probetype full --altscore 1 --GEcutoff 10000
 ```
 
