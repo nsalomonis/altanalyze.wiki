@@ -25,12 +25,10 @@ The Affymetrix Gene 1.0 array contains multiple probesets per transcript cluster
 ### _Analysis: Starting Already Summarized Transcript Cluster Data_ ###
 
   1. Save your Excel spreadsheet as a tab-delimited text (.txt) file with the following fields:
-
     * Transcript cluster probeset ID
     * Expression values
     * Fold changes (log and non-long) **_(OPTIONAL)_**
     * P-values **_(OPTIONAL)_**
-
   1. Start AltAnalyze.
   1. Select Affymetrix from platform, your species and array type as Affymetrix expression array (not Gene Array).
   1. Select “Process Expression files” rather than “Process CEL files”.
