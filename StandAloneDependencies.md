@@ -23,17 +23,17 @@ By default, Mac OS X has Python installed along with Tkiner. Python version 2X s
 
 **Windows**
 
-Install Python 2.7 from http://www.python.org. Tkinter is installed by default.
+Install Python 2.7 from [http://www.python.org](http://www.python.org). Tkinter is installed by default.
 
 **Linux** (see Ubuntu below)
 
-If python or tkinter is not installed, install Python 2.7 from http://www.python.org. Tkinter is installed by default. Test by typing `python` at the terminal and then `import tkinter`.
+If python or tkinter is not installed, install Python 2.7 from [http://www.python.org](http://www.python.org). Tkinter is installed by default. Test by typing `python` at the terminal and then `import tkinter`.
 
 **Cross-Platform Installation Options**
 
 Python and Tkinter are all that are needed for AltAnalyze to run, but other dependencies are required if you wish to visualize WikiPathways (suds, PIL), cluster or QC plots (Matplotlib, Numpy, Scipy) or speed up the Fisher Exact Test analysis (scipy). To install these, see the below instructions.
 
-  1. **Install setuptools**: http://pypi.python.org/pypi/setuptools/
+  1. **Install setuptools**: [http://pypi.python.org/pypi/setuptools/](http://pypi.python.org/pypi/setuptools/)
   1. **Install suds**: `sudo easy_install suds`
   1. **Install matplotlib**: `sudo easy_install matplotlib`
   1. **Install numpy**: `sudo easy_install numpy`
@@ -43,8 +43,8 @@ Python and Tkinter are all that are needed for AltAnalyze to run, but other depe
   1. **Install pandas**: `sudo easy_install pandas`
   1. **Install fastcluster**: recommend install from source
   1. **Install igraph**: recommend installer
-  1. **Install cairo**: recommend install from source (see INSTALL file or [here](http://code.google.com/p/altanalyze/wiki/PotentialIntegration#iGraph_(directed_networks_with_arrows)) for Windows users)
-  1. **Install ordereddict (Python 2.6 or below) :** easy\_install ordereddict
+  1. **Install cairo**: recommend install from source (see INSTALL file or [here](PotentialIntegration#igraph-directed-networks-with-arrows) for Windows users)
+  1. **Install ordereddict (Python 2.6 or below) :** `easy_install ordereddict`
 
 ### Instructions for Ubuntu ###
 
@@ -62,33 +62,36 @@ Adding support for python applications call Tk is particularly challenging on Ub
   1. **Install pandas**: `sudo easy_install pandas`
   1. **Install fastcluster**: `sudo easy_install fastcluster`
 
-Note: Installing from source is necessary when apt-get or easy\_install does not properly obtain all dependent libraries. To install from source use these commands:
-  * python setup.py build
-  * sudo python setup.py install
+Note: Installing from source is necessary when `apt-get` or `easy_install` does not properly obtain all dependent libraries. To install from source use these commands:
+
+  * `python setup.py build`
+  * `sudo python setup.py install`
 
 For igraph, install as described [here](http://igraph.wikidot.com/installing-python-igraph-on-linux)
-  * This will install to the default system python (default or python installed by apt-get). If installed via other means (e.g., from source to /usr/local/bin), you will need to sym link the igraph folder from the equivalent system python version to your local installed and use the command: export LD\_LIBRARY\_PATH=/usr/lib/ or export LD\_LIBRARY\_PATH=/usr/local/lib/ if igraph gives an ImportError.
+
+  * This will install to the default system python (default or python installed by `apt-get`). If installed via other means (e.g., from source to /usr/local/bin), you will need to sym link the igraph folder from the equivalent system python version to your local installed and use the command `export LD_LIBRARY_PATH=/usr/lib/` or `export LD_LIBRARY_PATH=/usr/local/lib/` if igraph gives an ImportError.
 
 _**Developers Only**_
 
 Both PyInstaller and cx\_Freeze have been used to build AltAnalyze binary distributions. In general, PyInstaller works the best with the described patch for Ubuntu, whereas cx\_Freeze will work for some but not all Ubuntu releases and configurations (e.g., compatible with 10.04).
 
-  * Install cx\_Freeze from source (problems with apt-get) _**(may require libssl-dev be installed)**_
-  * OR download and extract PyInstaller 1.6 (requires this [patch](http://www.pyinstaller.org/ticket/339))
-  * In the AltAnalyze main program directory (ensure .py files are in this root and not just Source\_code), run: python setup.py build
-  * Paste the files in the 'build/exe.linux directory into the AltAnalyze main program folder.
+  * Install cx\_Freeze from source (problems with `apt-get`) _**(may require libssl-dev be installed)**_
+  * OR download and extract PyInstaller 1.6 (requires this [patch](http://www.pyinstaller.org/ticket/339) (BAD LINK!))
+  * In the AltAnalyze main program directory (ensure .py files are in this root and not just Source\_code), run: `python setup.py build`
+  * Paste the files in the build/exe.linux directory into the AltAnalyze main program folder.
   * Test the "AltAnalyze" executable file in a copy of the AltAnalyze directory prior to distribution.
 
 ## Creating Compilers (advanced) ##
 
 If you wish to create your own compiled version of AltAnalyze for distribution to your users (e.g., custom versions or unsupported operating systems), install the above and be mindful of the following:
 
-  1. Customization of the setup.py file may be required for inclusion or exclusion of OS specific libraries (dll files).
-  1. See the setup.py script for run instructions on different operating systems.
+  1. Customization of the `setup.py` file may be required for inclusion or exclusion of OS specific libraries (dll files).
+  1. See the `setup.py` script for run instructions on different operating systems.
   1. The suds package folder must exist in the Python site-packages folder (not just the egg - zip must be extracted).
-  1. Issues with matplotlib external dependencies may occur (see existing setup.py files for details).
+  1. Issues with matplotlib external dependencies may occur (see existing `setup.py` files for details).
   1. Issues with conflicting dependencies may occur on some OSs resulting in strange errors during binary creations. These include: the python library six may need to be called as site-packages/six/six.py rather than the egg file.
 
 ## Potential Issues ##
+
   1. Pandas installs it's own dateutil which may cause errors to be displayed in the console and possibly other issues.
-  1. Eggs are not well supported by py2exe: http://www.py2exe.org/index.cgi/ExeWithEggs
+  1. [Eggs are not well supported by py2exe](http://www.py2exe.org/index.cgi/ExeWithEggs)

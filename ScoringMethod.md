@@ -6,4 +6,4 @@ The methods splicing-index, FIRMA and MiDAS are used to compare the expression o
 
 Negative scores for these methods actually indicate that the experimental group expression is higher than the control. For example, a splicing-index score of -1 indicates that the probeset is upregulated in experimental versus control. This is the opposite of what most people would assume, but is the standard convention for these algorithms. If an exon is called "upregulated" it indicates that there is increased exon inclusion of the indicated exon in one or several alternative isoforms in the experimental versus control samples. The same is true for the "upregulation" call for reciprocal splicing algorithms (ASPIRE, Linear Regression) in that the inclusion junction (aka column exons1) is increased in the experimental conditions relative to the control and the exclusion junction is decreased.
 
-For details on these methods, see the associated [online documentation](http://www.altanalyze.org/help.htm#algorithm_description).
+For details on these methods, see the [associated documentation](Algorithms#algorithm-descriptions).
