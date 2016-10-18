@@ -24,5 +24,5 @@ GO-Elite is a program for determining pathway and Gene Ontology over-representat
 
 - **GO-Elite Results:** Once finished, pathway statistics for the last set of files analyzed (these will be the gene expression when analyzing alternative exon data) will be displayed. The analysis at this point is complete.
 
-    ![](images/GE_SummaryResullts.jpg)
+    ![](images/GE_SummaryResults.jpg)
     ***
