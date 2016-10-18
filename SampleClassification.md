@@ -8,7 +8,7 @@ Prior to performing sample classification, the user must generate at least two f
   1. [Reference file](SampleClassification#reference-file)
   1. [Model file](SampleClassification#model-file) (optional)
 
-Once created, the user is ready to run LineageProfiler from either the AltAnalyze graphical user interface or the command-line [LineageProfilerIterate](SampleClassification#command-line-lineageprofileriterate_script) script. The results will be a tab-delimited text file that assigns a prediction score for samples the input models and reference classes.
+Once created, the user is ready to run LineageProfiler from either the AltAnalyze graphical user interface or the command-line [LineageProfilerIterate](SampleClassification#command-line-lineageprofileriterate-script) script. The results will be a tab-delimited text file that assigns a prediction score for samples the input models and reference classes.
 
 ### AltAnalyze Graphical User Interface ###
 
