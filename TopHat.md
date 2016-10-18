@@ -14,20 +14,20 @@ AltAnalyze can import junction alignment data from TopHat junction BED files and
 
 _Illumina single read_
 
-```javascript
+```bash
 tophat --GTF /work/Common/Data/Reference_RNASeq_Assembly_GTF/Homo_sapiens.GRCh37.56.chr.gtf
   --keep-tmp --output-dir /home/user/tophat_data/NP902 hg19 /home/user/hESC-NP/SRS011902-NP.fq
 ```
 
 _Additional options: Paired-end data_
 
-```javascript
+```bash
 --mate-inner-dist 104 --mate-std-dev 17 --solexa1.3-quals --segment-length 18
 ```
 
 _Additional options: Exclude novel junctions_
 
-```javascript
+```bash
 --no-novel-juncs
 ```
 
