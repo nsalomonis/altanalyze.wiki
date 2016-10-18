@@ -1,6 +1,6 @@
 ## Sample Classification and Model Evaluation in LineageProfiler ##
 
-In addition to predicting the cell or tissue-type of a given sample, LineageProfiler can be used to classify samples as belonging to a particular disease or treatment category. This is done by supplying an optional custom reference file and one or more gene models to test (see below sections). More advanced gene model discovery options can also be performed when running the command-line version of this code ([see below](SampleClassification#command-line-lineageprofileriterate_script)).
+In addition to predicting the cell or tissue-type of a given sample, LineageProfiler can be used to classify samples as belonging to a particular disease or treatment category. This is done by supplying an optional custom reference file and one or more gene models to test (see below sections). More advanced gene model discovery options can also be performed when running the command-line version of this code ([see below](SampleClassification#command-line-lineageprofileriterate-script)).
 
 Prior to performing sample classification, the user must generate at least two files and an optional 3rd file:
 
