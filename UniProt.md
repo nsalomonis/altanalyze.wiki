@@ -5,4 +5,4 @@ UniProt provides structured annotations for related proteins across species, inc
 
 ## Details ##
 
-http://www.uniprot.org/
+[http://www.uniprot.org/](http://www.uniprot.org/)
