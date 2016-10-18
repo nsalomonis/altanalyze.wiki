@@ -12,7 +12,7 @@ Proceed through the following tutorials to analyze data for the indicated platfo
 
 [Tutorial 3 - Analyzing RNA-Seq Exons and Junctions](Tutorial_AltExpression_RNASeq)
 
-[Tutorial 4 - De Novo Identification of Sample Groups](Tutorial_De_Novo_SampleAnalysis)
+[Tutorial 4 - *De Novo* Identification of Sample Groups](Tutorial_De_Novo_SampleAnalysis)
 
 # AltAnalyze Independent Tools (GUI) #
 
