@@ -39,7 +39,7 @@ In the below example, "hESC\_differentiation\_exons.bed" is produced by AltAnaly
 
 _Build Exon BED file from BAM_
 
-```javascript
+```bash
 bamToBed -i accepted_hits.bam -split| coverageBed -a stdin
   -b /home/user/BAMtoBED/hESC_differentiation_exons.bed >
   /home/user/RNASeqStudy/Sample1/day0_s1__exons.bed
