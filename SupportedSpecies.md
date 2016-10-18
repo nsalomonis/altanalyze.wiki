@@ -68,8 +68,8 @@ _(As of Ensembl version 60)_
   * Vicugna pacos
   * Xenopus tropicalis
 
-
 ### Affymetrix Conventional (3'array) ###
+
   * Anolis carolinensis
   * Anopheles gambiae
   * Arabidopsis thaliana
