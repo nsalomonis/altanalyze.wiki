@@ -29,7 +29,7 @@ To render properly on RTD, lists must have a space before them:
 
 ## Code Blocks
 
-Code-coloring for blocks of command-line code seems to look best when specifying `javascript`:
+To get correct rendering and decent syntax highlighting on RTD for blocks of command-line code, `javascript` (or sometimes `bash`) seems to work best:
 
     ```javascript
     python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
@@ -107,7 +107,7 @@ You think you have problems?<sup>[\[Doe2016\]](EditingTips#Doe2016)</sup>
 
 While you can't embed a video in a GitHub page, you can add a YouTube link to an image. Using the YouTube video ID in the URL, you can get a thumbnail image of the video from YouTube and display that image with a link to the video like so:
 
-    [![https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
+    [![](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
 
 [![You've got to see this coming...](images/onlyATest.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
