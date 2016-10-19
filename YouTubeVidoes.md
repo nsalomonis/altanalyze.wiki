@@ -2,9 +2,7 @@
 
 Using the new integrated Kallisto pseudoalignment and TPM quantification method, AltAnalyze completely automates gene expression analysis from beginning to end. 
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=Jylu-V7FmpY' target='_blank'><img src='http://img.youtube.com/vi/Jylu-V7FmpY/0.jpg' width='425' height=344 /></a>
-
-[![https://www.youtube.com/watch?v=Jylu-V7FmpY](https://img.youtube.com/vi/Jylu-V7FmpY/0.jpg)](https://www.youtube.com/watch?v=Jylu-V7FmpY)
+[![](https://img.youtube.com/vi/Jylu-V7FmpY/0.jpg)](https://www.youtube.com/watch?v=Jylu-V7FmpY)
 
 # Bulk and Single-Cell RNA-Seq Analysis #
 
