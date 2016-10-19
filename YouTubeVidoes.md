@@ -10,16 +10,16 @@ Video illustrating how easy it is to analyze transcriptome datasets in AltAnalyz
 
 ## Part 1 ##
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=npz34x0oILE' target='_blank'><img src='http://img.youtube.com/vi/npz34x0oILE/0.jpg' width='425' height=344 /></a>
+[![](https://img.youtube.com/vi/npz34x0oILE/0.jpg)](https://www.youtube.com/watch?v=npz34x0oILE)
 
 ## Part 2 ##
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=WySm7cQ13mw' target='_blank'><img src='http://img.youtube.com/vi/WySm7cQ13mw/0.jpg' width='425' height=344 /></a>
+[![](https://img.youtube.com/vi/WySm7cQ13mw/0.jpg)](https://www.youtube.com/watch?v=WySm7cQ13mw)
 
 # The AltAnalyze Interactive Results Viewer #
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=JNA087qBZsc' target='_blank'><img src='http://img.youtube.com/vi/JNA087qBZsc/0.jpg' width='425' height=344 /></a>
+[![](https://img.youtube.com/vi/JNA087qBZsc/0.jpg)](https://www.youtube.com/watch?v=JNA087qBZsc)
 
 # How to Create a Pathway for WikiPathways in PathVisio #
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=GRtaLihkTGM' target='_blank'><img src='http://img.youtube.com/vi/GRtaLihkTGM/0.jpg' width='425' height=344 /></a>
+[![](https://img.youtube.com/vi/GRtaLihkTGM/0.jpg)](https://www.youtube.com/watch?v=GRtaLihkTGM)
