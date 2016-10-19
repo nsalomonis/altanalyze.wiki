@@ -29,7 +29,7 @@ To render properly on RTD, lists must have a space before them:
 
 ## Code Blocks
 
-To get correct rendering and decent code-coloring on RTD for blocks of command-line code, `javascript` (or sometimes `bash`) seems to work best:
+To get correct rendering and decent syntax highlighting on RTD for blocks of command-line code, `javascript` (or sometimes `bash`) seems to work best:
 
     ```javascript
     python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
