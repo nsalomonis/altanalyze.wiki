@@ -65,60 +65,60 @@ More information about these files can be found in the [AltAnalyze documentation
 
 After you run AltAnalyze, the following directory tree and set of files will be generated in the folder that you specified for output. For this example, the species is "species," and we assume there were two comparisons made, between groups A and B, and between groups B and C.
 
-  * AltAnalyze\_report.log
-  * AltExpression/
+* AltAnalyze\_report.log
+* AltExpression/
     * FullDatasets/
-      * GeneArray/
-        * species/
-          * YourExperiment.txt
+        * GeneArray/
+            * species/
+                * YourExperiment.txt
     * GeneArray/
-      * species/
-        * A\_vs\_B.txt
-        * B\_vs\_C.txt
+        * species/
+            * A\_vs\_B.txt
+            * B\_vs\_C.txt
     * pre-filtered/
-      * dabg/
-        * A\_vs\_B.txt
-        * B\_vs\_C.txt
-      * expression/
-        * A\_vs\_B.txt
-        * B\_vs\_C.txt
-  * AltResults/
+        * dabg/
+            * A\_vs\_B.txt
+            * B\_vs\_C.txt
+        * expression/
+            * A\_vs\_B.txt
+            * B\_vs\_C.txt
+* AltResults/
     * AlternativeOutput/
-      * ...
+        * ...
     * DomainGraph/
-      * ...
+        * ...
     * RawSpliceData/
-      * species/
-        * splicing-index/
-          * A\_vs\_B.txt
-          * B\_vs\_C.txt
-  * ExpressionInput/
+        * species/
+            * splicing-index/
+                * A\_vs\_B.txt
+                * B\_vs\_C.txt
+* ExpressionInput/
     * APT-output/
-      * apt-probeset-summarize.log
-      * dabg.report.txt
-      * rma-sketch.report.txt
+        * apt-probeset-summarize.log
+        * dabg.report.txt
+        * rma-sketch.report.txt
     * comps.YourExperiment.txt
     * exp.YourExperiment-steady-state.txt
     * exp.YourExperiment.txt
     * groups.YourExperiment.txt
     * stats.YourExperiment.txt
-  * ExpressionOutput/
+* ExpressionOutput/
     * DATASET-YourExperiment.txt
     * GenMAPP-YourExperiment.txt
-  * GO-Elite/
+* GO-Elite/
     * denominator/
-      * ...
+        * ...
     * GO-Elite\_report.log
     * GO-Elite\_results/
-      * CompleteResults/
-        * ORA/
-          * ...
-        * ORA\_pruned/
-          * ...
-      * pruned-gene-associations.txt
-      * pruned-results\_z-score\_elite.txt
+        * CompleteResults/
+            * ORA/
+                * ...
+            * ORA\_pruned/
+                * ...
+        * pruned-gene-associations.txt
+        * pruned-results\_z-score\_elite.txt
     * input/
-      * ...
+        * ...
 
 ## Visualizing AltAnalyze Results in DomainGraph ##
 
