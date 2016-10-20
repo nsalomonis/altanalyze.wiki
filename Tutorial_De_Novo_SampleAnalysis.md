@@ -43,16 +43,18 @@ _**Note**_: For HOPACH clustering analyses, you must have the R programming envi
 
 ```javascript
 python AltAnalyze.py --runICGS yes --expdir "/Users/SingleCell/Myoblast/myoblast.txt"
-  --platform RNASeq --species Hs --column_method hopach --rho 0.4 --ExpressionCutoff 4
-  --FoldDiff 4 --SamplesDiffering 3 --excludeCellCycle conservative
+  --platform RNASeq --species Hs --column_method hopach --rho 0.4
+  --ExpressionCutoff 4 --FoldDiff 4 --SamplesDiffering 3
+  --excludeCellCycle conservative
 ```
 
 **Supervised ICGS from FPKM/TPM/RPKM tab-delimited text file**
 
 ```javascript
 python AltAnalyze.py --runICGS yes --expdir "/Users/SingleCell/Myoblast/myoblast.txt"
-  --platform RNASeq --species Hs --GeneSetSelection BioMarkers --PathwaySelection Myotube
-  --PathwaySelection "Mesenchymal Stem Cells" --column_method hopach --rho 0.4
-  --ExpressionCutoff 4 --justShowTheseIDs "NKX2-5 T TBX5 NANOG SOX9" --FoldDiff 4
-  --SamplesDiffering 3 --excludeCellCycle conservative
+  --platform RNASeq --species Hs --GeneSetSelection BioMarkers
+  --PathwaySelection Myotube --PathwaySelection "Mesenchymal Stem Cells"
+  --column_method hopach --rho 0.4 --ExpressionCutoff 4
+  --justShowTheseIDs "NKX2-5 T TBX5 NANOG SOX9" --FoldDiff 4 --SamplesDiffering 3
+  --excludeCellCycle conservative
 ```
