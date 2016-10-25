@@ -1,6 +1,6 @@
 # Editing TBD
 
-Wherein I list the outstanding wiki issues I haven't completed yet...
+Wherein I list the outstanding documentation issues I haven't completed yet...
 
 ## Read The Docs related:
 
