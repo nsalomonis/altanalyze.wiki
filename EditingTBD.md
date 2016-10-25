@@ -10,3 +10,4 @@ Wherein I list the outstanding wiki issues I haven't completed yet...
 - The end of the paragraph [here](RunningAltAnalyze#additional-à-la-carte-analyses) has a link to section 2.4, but 2.3 is the section that deals with command-line options.
 - [This section](RunningAltAnalyze#principal-component-analysis-pca) has a link to section 2.5, but it's unclear if this is the right section to link to.
 - [This section](RunningAltAnalyze#venn-identifier-comparison-analyses) has a link to an open-source code called "venn.py", but that link is no longer valid.
+- [This section](Algorithms#linear-regression) mentions a paper in preparation, which I assume has been completed and submitted. What should it be?
