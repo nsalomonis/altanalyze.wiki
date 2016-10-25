@@ -39,4 +39,15 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 - [ContactUs](ContactUs): Needs updating, and the issue tracking link is broken.
 - [CrossHybProbesets](CrossHybProbesets): Link for MADS software is broken.
 - [GeneExpCalculation](GeneExpCalculation): Link for MADS software is broken. Also, last section appears unfinished.
+- [GOElite](GOElite): 2 broken links.
+- [Heatmaps](Heatmaps): First link is broken.
+- [News](News): There are bad links for 9/10/10 and 6/5/10. I guess we can just ignore them since they're so old?
+- [PathwayVisualizaton](PathwayVisualizaton): Broken link.
+- [PotentialIntegration](PotentialIntegration): The links for "PCA and clustering" and "SplicingCompass in R" might not be right.
 - [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically?
+- [StandAloneDependencies](StandAloneDependencies): Bad link for PyInstaller patch.
+- [Tutorial_AltExpression_RNASeq](Tutorial_AltExpression_RNASeq): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place).
+- [Tutorial_AltExpressionAnalysis](Tutorial_AltExpressionAnalysis): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place).
+- [Tutorial_GeneExpressionAnalysis](Tutorial_GeneExpressionAnalysis): Broken link to sample data file "ExpressionOutput.zip".
+- [UpdateHistory](UpdateHistory): Just leave old broken links alone?
+- [VennAnalysis](VennAnalysis): There's a link to an open-source code called "venn.py", but that link is no longer valid.
