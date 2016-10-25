@@ -135,15 +135,15 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
 
     Github-flavored Markdown starts lists at 1 by default. If you ever need to break a list up (i.e. have the start of the list, some interrupting text, then the rest of the list), you can use HTML like so:
 
-    >1. Item 1
-    >2. Item 2
-    >
-    >May I interrupt for a brief moment...
-    >
-    ><ol start="3">
-    ><li>Item 3</li>
-    ><li>Item 4</li>
-    ></ol>
+        1. Item 1
+        2. Item 2
+        
+        May I interrupt for a brief moment...
+        
+        <ol start="3">
+        <li>Item 3</li>
+        <li>Item 4</li>
+        </ol>
 
     1. Item 1
     2. Item 2
