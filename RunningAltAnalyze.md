@@ -641,7 +641,7 @@ These results are produced from all features (RNA-Seq reads or probe sets) that 
 
 <li>miRNA binding sites - Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.</li>
 
-<li>DomainGraph input file - Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see [Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)).</li>
+<li>DomainGraph input file - Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID </li>(see [Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)).
 
 <li>All processed splicing scores - Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).</li>
 
@@ -650,8 +650,6 @@ These results are produced from all features (RNA-Seq reads or probe sets) that 
 <li>Summary statistics file - Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).</li>
 
 </ol>
-
-1. Test item!
 
 Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “**AltResults/AlternativeOutput**”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
 
