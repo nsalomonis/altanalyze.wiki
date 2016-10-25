@@ -28,4 +28,4 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 
 ## Individual wiki pages:
 
-- [References](References): Citation 10 is never used in the original help docs.
+- [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically?
