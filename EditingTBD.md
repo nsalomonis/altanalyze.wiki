@@ -28,4 +28,10 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 
 ## Individual wiki pages:
 
+- [AboutUs](AboutUs): Bios and links need to be updated.
+- [AltAnalyze](AltAnalyze): The CodeLink link just defaults to Applied Microarrays homepage. Another link like this is in [CompatibleArrays](CompatibleArrays).
+- [AnalyzingASResults](AnalyzingASResults): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place).
+- [AnalyzingGEResults](AnalyzingGEResults): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place).
+- [ArrayNormalization](ArrayNormalization): Indenting code to be under the bullets is buggy on RTD. Just have to leave it un-indented for now.
+- [BEDTools](BEDTools): Bad link for directions to install on Windows.
 - [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically?
