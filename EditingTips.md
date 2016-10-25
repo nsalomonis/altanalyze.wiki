@@ -131,6 +131,12 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
 
     Been a while since I used L<sup>A</sup>T<sub>E</sub>X.
 
+- Links:
+
+        <a href="EditingTips#extra-html-elements">You are here.</a>
+
+    <a href="EditingTips#extra-html-elements">You are here.</a>
+
 - Ordered lists with arbitrary starting numbers:
 
     Github-flavored Markdown starts lists at 1 by default. If you ever need to break a list up (i.e. have the start of the list, some interrupting text, then the rest of the list), you can use HTML like so:
@@ -154,6 +160,8 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
     <li>Item 3</li>
     <li>Item 4</li>
     </ol>
+
+    **NOTE:** Any Markdown formatting in the list items may be lost when using HTML ordered lists, so you will have to use the HTML equivalent, like `<code>...</code>` instead of `\`...\`` for code or `<a href="...">...</a>` instead of `[...](...)` for links.
 
 - HTML image syntax:
 
