@@ -161,7 +161,7 @@ Some extra HTML elements that I know of so far that work fine both on the GitHub
     <li>Item 4</li>
     </ol>
 
-    **NOTE:** Any Markdown formatting in the list items may be lost when using HTML ordered lists, so you will have to use the HTML equivalent, like `<code>...</code>` for inline code or `<a href="...">...</a>` for links.
+    **NOTE:** Any Markdown formatting in the list items may be lost when using HTML ordered lists, so you will have to use the HTML equivalent, like `<code>...</code>` for inline code or `<a href="...">...</a>` for links (unfortunately, it appears that relative links like this will not link properly on RTD)).
 
 - HTML image syntax:
 
