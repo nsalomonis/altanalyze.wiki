@@ -34,4 +34,9 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 - [AnalyzingGEResults](AnalyzingGEResults): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place).
 - [ArrayNormalization](ArrayNormalization): Indenting code to be under the bullets is buggy on RTD. Just have to leave it un-indented for now.
 - [BEDTools](BEDTools): Bad link for directions to install on Windows.
+- [CommandLineMode](CommandLineMode): The last 4 links go to wiki pages that don't exist.
+- [CommandLinesWorkflows](CommandLinesWorkflows): This is an (almost) verbatim copy of section 2.3 of the help docs. Should it be deleted altogether (and maybe merge small differences into the existing section)?
+- [ContactUs](ContactUs): Needs updating, and the issue tracking link is broken.
+- [CrossHybProbesets](CrossHybProbesets): Link for MADS software is broken.
+- [GeneExpCalculation](GeneExpCalculation): Link for MADS software is broken. Also, last section appears unfinished.
 - [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically?
