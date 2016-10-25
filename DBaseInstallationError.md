@@ -15,6 +15,11 @@ _Note: the following steps are for human exon array analysis. If this is not the
 #### _OPTIONAL_ ####
 
 #### Download and extract Affymetrix library files to "AltAnalyze\_v1release/affymetrix/LibraryFiles": ####
-1) Download the .pgf, .clf and .bgp zip gzip files for your array from [here](http://altanalyze.org/archiveDBs/LibraryFiles). Human arrays have the prefix "Hu", mouse "Mo" and rat "Ra". Exon arrays .contain "Ex" in the filename, whereas gene arrays have "Gene".
 
-Once completed, you should be ready to run AltAnalyze and will not be prompted to download any files. For assistance, ContactUs.
+<ol start="5">
+
+<li>Download the .pgf, .clf and .bgp zip gzip files for your array from <a href="http://altanalyze.org/archiveDBs/LibraryFiles">[here]</a>. Human arrays have the prefix "Hu", mouse "Mo" and rat "Ra". Exon arrays .contain "Ex" in the filename, whereas gene arrays have "Gene".</li>
+
+</ol>
+
+Once completed, you should be ready to run AltAnalyze and will not be prompted to download any files. For assistance, [contact us](ContactUs).
