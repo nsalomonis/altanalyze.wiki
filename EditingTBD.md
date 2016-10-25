@@ -6,3 +6,7 @@ Wherein I list the outstanding wiki issues I haven't completed yet...
 - [This section](RunningAltAnalyze#analysis-specific-required-variables) has a broken link, so I'm unsure what wiki page it should be redirected to.
 - [This section](RunningAltAnalyze#cel-file-summarization) has a bad link for the MADS application. I couldn't find an alternative site to link to.
 - [This section](RunningAltAnalyze#gene-expression-summary-data) says "...(see “Select expression analysis parameters”, in Section 2.3...", but section 2.3 deals with running from the command line. Should this link to [Figure 2.6](RunningAltAnalyze#figure-26) instead?
+- [This section](RunningAltAnalyze#alternative-exon-summary-data) says "Four sets of results files are produced in the end:", but then has **8** bullet points following it? Also, the link in bullet 10 doesn't resolve properly on RTD, probably since HTML has to be used instead of Markdown to render the list with a different starting number.
+- The end of the paragraph [here](RunningAltAnalyze#additional-à-la-carte-analyses) has a link to section 2.4, but 2.3 is the section that deals with command-line options.
+- [This section](RunningAltAnalyze#principal-component-analysis-pca) has a link to section 2.5, but it's unclear if this is the right section to link to.
+- [This section](RunningAltAnalyze#venn-identifier-comparison-analyses) has a link to an open-source code called "venn.py", but that link is no longer valid.
