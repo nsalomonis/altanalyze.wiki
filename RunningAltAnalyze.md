@@ -647,7 +647,9 @@ These results are produced from all features (RNA-Seq reads or probe sets) that 
 
 <li>All feature-normalized intensities - (optional) Feature-level normalized intensities (see file #4) used to calculate splicing-index statistics or FIRMA fold changes for each sample. To obtain this file “Export all normalized intensities” option.</li>
 
-<li>Summary statistics file - Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).</li></ol>hello
+<li>Summary statistics file - Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).</li>
+
+</ol>
 
 Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “**AltResults/AlternativeOutput**”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
 
