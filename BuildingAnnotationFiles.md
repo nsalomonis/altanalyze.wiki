@@ -22,7 +22,7 @@ These annotation files are necessary for all exon and junction analyses. Junctio
 
 <ol start="9">
 
-<li>Matching reciprocal junctions to annotated exons or introns (`JunctionArray.py`, `EnsemblImport.py` and `JunctionArrayEnsemblRules.py`), creating a file analogous to (4) above.</li>
+<li>Matching reciprocal junctions to annotated exons or introns (<code>JunctionArray.py</code>, `EnsemblImport.py` and `JunctionArrayEnsemblRules.py`), creating a file analogous to (4) above.</li>
 
 <li>Matching reciprocal junction sequence to microRNA binding sites (`JunctionSeqSearch.py`), creating a file analogous to (6) above.</li>
 
