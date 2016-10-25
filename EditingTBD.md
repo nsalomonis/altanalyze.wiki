@@ -13,4 +13,8 @@ Wherein I list the outstanding wiki issues I haven't completed yet...
 - [This section](Algorithms#linear-regression) mentions a paper in preparation, which I assume has been completed and submitted. What should it be?
 - In [this section](Algorithms#exhaustive-protein-domainmotif-analysis), should the link to figure 3.2 actually be a link to figure 3.4?
 - There's a typo in [Figure 5.1](SoftwareInfrastructure#figure-51): "AltAnalzye...".
-- In [this section](BuildingAnnotationFiles#exon-and-gene-arrays), bullet 2 lists "Text S1 Figure 1", but it's unclear which figure that should link to (perhaps figure 3.1 that's linked in bullet 4, but it's not certain that that one is correct either). Also, is there a a link for SubgeneViewer in bullet 3?
+- In [this section](BuildingAnnotationFiles#exon-and-gene-arrays), bullet 2 lists "Text S1 Figure 1", but it's unclear which figure that should link to (perhaps figure 3.1 that's linked in bullet 4, but it's not certain that that one is correct either). Also, is there a link to use for SubgeneViewer in bullet 3?
+- [This section](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview) has a bad link to an Ensembl gene.
+- [This section](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview) has a bad link in the third bullet point.
+- In the first paragraph [here](PredictionEvaluation), is Sugnet (2006) or Boutz (2007) supposed to be cited for the supplemental tables (Boutz was in the original help document, but Sugnet is the one with 4 tables)?
+- [This section](PredictionEvaluation#conclusions) says "see Materials and Methods for description", but doesn't have a source cited.
