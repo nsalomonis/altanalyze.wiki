@@ -651,22 +651,6 @@ These results are produced from all features (RNA-Seq reads or probe sets) that 
 
 </ol>
 
-6. RNA-Seq or probe set-level - Feature-level statistics, exon annotations, AS/APS annotations, and functional predictions (protein, domain and miRNA binding site).
-
-7. Gene-level - Gene-level summary of data in feature-level file.
-
-8. Domain-level - Over-representation analysis of gene-level domain changes due alternative exon regulation.
-
-9. miRNA binding sites - Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.
-
-10. DomainGraph input file - Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see [Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)).
-
-11. All processed splicing scores - Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).
-
-12. All feature-normalized intensities - (optional) Feature-level normalized intensities (see file #4) used to calculate splicing-index statistics or FIRMA fold changes for each sample. To obtain this file “Export all normalized intensities” option.
-
-13. Summary statistics file - Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).
-
 Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “**AltResults/AlternativeOutput**”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
 
 ### Feature- and Gene-Level Alternative Exon Result Files
