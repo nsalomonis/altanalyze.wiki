@@ -2,6 +2,13 @@
 
 Wherein I list the outstanding wiki issues I haven't completed yet...
 
+## Read The Docs related:
+
+- Add favicon?
+- Adjust theme to allow more depth in the table of contents sidebar.
+
+## Help documentation:
+
 - [This section](RunningAltAnalyze/#altanalyze-viewer) originally made a reference to Section 2.2, but it's in Section 2.2 already. Where should it refer to?
 - [This section](RunningAltAnalyze#analysis-specific-required-variables) has a broken link, so I'm unsure what wiki page it should be redirected to.
 - [This section](RunningAltAnalyze#cel-file-summarization) has a bad link for the MADS application. I couldn't find an alternative site to link to.
@@ -18,3 +25,7 @@ Wherein I list the outstanding wiki issues I haven't completed yet...
 - [This section](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview) has a bad link in the third bullet point.
 - In the first paragraph [here](PredictionEvaluation), is Sugnet (2006) or Boutz (2007) supposed to be cited for the supplemental tables (Boutz was in the original help document, but Sugnet is the one with 4 tables)?
 - [This section](PredictionEvaluation#conclusions) says "see Materials and Methods for description", but doesn't have a source cited.
+
+## Individual wiki pages:
+
+- [References](References): Citation 10 is never used in the original help docs.
