@@ -642,7 +642,7 @@ These results are produced from all features (RNA-Seq reads or probe sets) that 
 <li>miRNA binding sites - Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.</li>
 
 <li>DomainGraph input file - Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see 
-<a href="./ResultsAnalysis">Analysis of AltAnalyze Results DomainGraph</a>).</li>
+<a href="../ResultsAnalysis">Analysis of AltAnalyze Results DomainGraph</a>).</li>
 
 <li>All processed splicing scores - Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).</li>
 
