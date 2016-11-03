@@ -110,7 +110,7 @@ There are many options in AltAnalyze, which allow the user to customize their ou
 
 ## AltAnalyze Viewer
 
-AltAnalyze is now distributed with an integrated application called the AltAnalyze Viewer which allows users to immediately and interactively navigate the results from an AltAnalyze workflow analysis (Section 2.2 (LINK?)). This viewer allows the user to navigate all heatmap images, networks, colored pathways, quality control plots and result tables. In addition, various interactive plots can be called from this viewer using built-in AltAnalyze functions, including heatmaps, PCA, SashimiPlots, Domain and exon expression plots ([Figure 2.12](RunningAltAnalyze#figure-212)). Tables themselves can be interactively searched for genes and expression data plotted. An example use of the viewer is shown [here](https://www.youtube.com/watch?v=JNA087qBZsc).
+AltAnalyze is now distributed with an integrated application called the AltAnalyze Viewer which allows users to immediately and interactively navigate the results from an AltAnalyze workflow analysis (see above). This viewer allows the user to navigate all heatmap images, networks, colored pathways, quality control plots and result tables. In addition, various interactive plots can be called from this viewer using built-in AltAnalyze functions, including heatmaps, PCA, SashimiPlots, Domain and exon expression plots ([Figure 2.12](RunningAltAnalyze#figure-212)). Tables themselves can be interactively searched for genes and expression data plotted. An example use of the viewer is shown [here](https://www.youtube.com/watch?v=JNA087qBZsc).
 
 ### Figure 2.12
 ![](images/AltAnalyzeViewerGUI.png)
