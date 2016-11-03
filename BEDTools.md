@@ -1,6 +1,6 @@
 ## Introduction ##
 
-BEDTools is a suite of open-source utilities for analyzing genomic sequence and coverage from various file types, including BED, SAM and BAM files. BEDTools can be easily compiled on Unix, Linux and Mac OS X operating systems. Directions for installation on Windows can be found [here](http://bcc.bx.psu.edu/course/install-bedtools.html).
+BEDTools is a suite of open-source utilities for analyzing genomic sequence and coverage from various file types, including BED, SAM and BAM files. Although AltAnalyze can now directly process BAM files to produce BED files, the use of BEDTools may be more efficient when processing dozens to hundreds of BAM files. BEDTools can be easily compiled on Unix, Linux and Mac OS X operating systems. 
 
 ## Details ##
 
