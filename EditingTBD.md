@@ -10,11 +10,6 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 ## Help documentation:
 
 - [In this section,](RunningAltAnalyze#alternative-exon-summary-data) the link in bullet 10 doesn't resolve properly on RTD, probably since HTML has to be used instead of Markdown to render the list with a different starting number.
-- The end of the paragraph [here](RunningAltAnalyze#additional-à-la-carte-analyses) has a link to section 2.4, but 2.3 is the section that deals with command-line options. (link to 2.3)
-- [This section](RunningAltAnalyze#principal-component-analysis-pca) has a link to section 2.5, but it's unclear if this is the right section to link to. (remove)
-- [This section](RunningAltAnalyze#venn-identifier-comparison-analyses) has a link to an open-source code called "venn.py", but that link is no longer valid. (repository no longer maintained)
-- [This section](Algorithms#linear-regression) mentions a paper in preparation, which I assume has been completed and submitted. What should it be? (nuke paragraph)
-- In [this section](Algorithms#exhaustive-protein-domainmotif-analysis), should the link to figure 3.2 actually be a link to figure 3.4? (yes, 3.4)
 - There's a typo in [Figure 5.1](SoftwareInfrastructure#figure-51): "AltAnalzye...". (crop image)
 - In [this section](BuildingAnnotationFiles#exon-and-gene-arrays), bullet 2 lists "Text S1 Figure 1", but it's unclear which figure that should link to (perhaps figure 3.1 that's linked in bullet 4, but it's not certain that that one is correct either). Also, is there a link to use for SubgeneViewer in bullet 3? (link to 3.3 for both, change Cytoscape to AltAnalyze, link to figure 2.12)
 - [This section](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview) has a bad link to an Ensembl gene. (new link)
