@@ -1,9 +1,9 @@
 ## AltAnalyze Contact Information ##
 
-AltAnalyze is developed at the [Gladstone Institutes](http://gladstone.org/) and the University of California at San Francisco.
+AltAnalyze is developed at Cincinnati Children's Hospital in the laboratory of Dr. Nathan Salomonis.
 
 We greatly appreciate your input. If you have questions, comments, or suggestions regarding AltAnalyze, our online materials, or affiliated projects, please feel free to contact us at:
-e-mail: [alt\_predictions@googlegroups.com](mailto:alt_predictions@googlegroups.com) or [nsalomonis@gmail.com](mailto:nsalomonis@gmail.com)
+e-mail: [alt\_predictions@googlegroups.com](mailto:alt_predictions@googlegroups.com) or [altanalyze@gmail.com](mailto:altanalyze@gmail.com)
 
 For answers to frequently asked questions, [click here](FAQ) or see our [user forum](http://groups.google.com/group/alt_predictions).
 
@@ -11,7 +11,7 @@ We encourage you to report program bugs to our above e-mail address.
 
 ## Reporting Bugs ##
 
-While we try to be diligent about fixing bugs as they arise, some problems may still not be addressed. To search for existing issues, please check our [user forum](http://groups.google.com/group/alt_predictions) and our [issue tracking system](http://code.google.com/p/altanalyze/issues/list). Many questions can also addressed by searching our [documentation](http://altanalyze.readthedocs.io/en/latest/).
+While we try to be diligent about fixing bugs as they arise, some problems may still not be addressed. To search for existing issues, please check our [user forum](http://groups.google.com/group/alt_predictions) and our [issue tracking system](https://github.com/nsalomonis/altanalyze/issues). Many questions can also addressed by searching our [documentation](http://altanalyze.readthedocs.io/en/latest/).
 
 For new issues, in your report please include:
 

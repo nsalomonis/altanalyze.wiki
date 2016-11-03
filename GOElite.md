@@ -6,7 +6,7 @@ These analyses are available through the default AltAnalyze workflows as well as
 
 ## Preparing Your ID List ##
 
-If you are not using pre-built criterion lists from AltAnalyze (see the folder GO-Elite/regulated), you must create these files. This file should be created as a tab-delimited text file with the IDs of interest (column 1), the GO-Elite system-code (column 2) and an optional log<sub>2</sub> fold change (column 3). If not fold change data is present, the nodes in any visualized pathways or networks will be colored yellow, otherwise, positive values will be colored red and the negative blue as shown above. The system code is a two letter code which indicates the ID system being applied. These codes are listed [here](http://www.genmapp.org/go_elite/help.htm#systemcodes). AltAnalyze can try to guess the system code if not present but this often does not work. Once finished, your file should look like this [example](http://www.altanalyze.org/help_files/image/GE.CP_vs_wt-fold2.0_rawp0.05.txt) (BAD LINK!).
+If you are not using pre-built criterion lists from AltAnalyze (see the folder GO-Elite/regulated), you must create these files. This file should be created as a tab-delimited text file with the IDs of interest (column 1), the GO-Elite system-code (column 2) and an optional log<sub>2</sub> fold change (column 3). If not fold change data is present, the nodes in any visualized pathways or networks will be colored yellow, otherwise, positive values will be colored red and the negative blue as shown above. The system code is a two letter code which indicates the ID system being applied. These codes are listed [here](http://www.genmapp.org/go_elite/help.htm#systemcodes). AltAnalyze can try to guess the system code if not present but this often does not work. Once finished, your file should look like this [example](http://www.altanalyze.org/image/GE.CP_vs_wt-fold2.0_rawp0.05.txt).
 
 | Source Identifier (REQUIRED) | SystemCode (RECOMMENDED) | Fold (OPTIONAL) |
 |:-----------------------------|:-------------------------|:----------------|
@@ -58,6 +58,6 @@ GO-Elite is a software tool designed to identify a minimal non-redundant set of 
 
 ### Additional Options for Running GO-Elite ###
 
-GO-Elite is also available as a [stand-alone tool](http://www.genmapp.org/go_elite) with additional options for customization, including addition of unsupported species and a [web service](http://webservices.rbvi.ucsf.edu/opal/CreateSubmissionForm.do?serviceURL=http%3A%2F%2Flocalhost%3A8080%2Fopal%2Fservices%2FGOEliteService) (BAD LINK!) and as a [Cytoscape plugin](http://www.cytoscape.org).
+GO-Elite is also available as a [stand-alone tool](http://www.genmapp.org/go_elite) with additional options for customization, including addition of unsupported species.
 
-GO-Elite tutorials can be found [here](http://code.google.com/p/go-elite/wiki/Tutorials).
+GO-Elite tutorials can be found [here](http://genmapp.org/go_elite/).
