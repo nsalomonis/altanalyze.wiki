@@ -357,7 +357,7 @@ No default value for these variables is given and must be supplied by the user i
 
 `--statdir`: long variable name “input_stats_file”. No default value for this variable. Optional when analyzing a processed expression file. This provides the path of the DABG p-value file for the designated expression file to analyze (see `-expdir`).
 
-`--filterdir`: long variable name “input_filtered_dir”. No default value for this variable. Required when aalyzing an AltAnalyze filtered expression file. This provides the path of the AltAnalyze filtered expression file to analyze.
+`--filterdir`: long variable name “input_filtered_dir”. No default value for this variable. Required when analyzing an AltAnalyze filtered expression file. This provides the path of the AltAnalyze filtered expression file to analyze.
 
 `--cdfdir`: long variable name “input_cdf_file”. No default value for this variable. Required when directly processing *some* CEL file types. This variable corresponds to the location of the Affymetrix CDF or PGF annotation file for the analyzed array. If you are analyzing an exon, gene, junction, AltMouse or 3’arrays, AltAnalyze has default internet locations for which to download these files automatically, otherwise, you must download the compressed CDF file from the Affymetrix website (support), decompress it (e.g., WinZip) and reference it’s location on your hard-drive using this flag. If you are unsure whether AltAnalyze can automatically download this file, you can try to exclude this variable and see if annotations are included in your gene expression results file.
 
@@ -371,7 +371,7 @@ No default value for these variables is given and must be supplied by the user i
 
 ## Optional Analysis Variables
 
-These variables are set as to default values when not selected. The default values are provided in the configurations text file in the Config directory of AltAnalyze (default-**.txt) and can be changed by editing in a spreadsheet program.
+These variables are set as to default values when not selected. The default values are provided in the configurations text file in the Config directory of AltAnalyze (default-\*\*\*.txt) and can be changed by editing in a spreadsheet program.
 
 ## GO-Elite Analysis Variables
 
@@ -395,15 +395,17 @@ AltAnalyze can optionally subject differentially or alternatively expressed gene
 
 `--GEelitepval`: long variable name “ge_pvalue_cutoffs”, default value for this variable: **0.05**. The minimum t-test p-value threshold for differentially expressed genes required for analysis by GO-Elite.
 
+`--GEeliteptype`: default is **rawp**. Indicates whether to run **rawp** or **adjp** (Benjamini-Hochberg) p-value for filtering.
+
 `--GEelitefold`: long variable name “ge_fold_cutoffs”, default value for this variable: **2**. The minimum fold change threshold for differentially expressed genes required for analysis by GO-Elite. Applied to any group comparisons designated by the user.
 
 `--ORAstat`: long variable name “ORA_algorithm”, default for this variable: **Fisher Exact Test**. When the value is set to “Permute p-value”, a permutation p-value will be calculated using the default of provided number of permutations (`--elitepermut`). The adjusted p-value will be calculated from the selected type of ORAstat.
 
 `--additional`: long variable name “additional_resources”, default for this variable: **None**. When the value is set to one of a valid resource or “all”, GO-Elite will download and incorporate that resource along with the default downloaded (WikiPathways and Gene Ontology). Additional resources currently include the options: “miRNA Targets”, ”GOSlim”, ”Disease Ontology”, ”Phenotype Ontology”, ”KEGG”, “Latest WikiPathways”, ”PathwayCommons”, ”Transcription Factor Targets”, ”Domains” and ”BioMarkers” (include quotes).
 
-`--denom`: long variable name “denom_file_dir”, default for this variable: **None**. This is the folder location containing denominator IDs for corresponding input ID list(s). This variable is only supplied to AltAnalyze when independently using the GO-Elite function to analyze a directory of input IDs (--input) and a corresponding denominator ID list.
+`--denom`: long variable name “denom_file_dir”, default for this variable: **None**. This is the folder location containing denominator IDs for corresponding input ID list(s). This variable is only supplied to AltAnalyze when independently using the GO-Elite function to analyze a directory of input IDs (`--input`) and a corresponding denominator ID list.
 
-`--returnPathways`: long variable name “returnPathways”, default for this variable: **None**. When set equal to “yes” or “all”, will return all WikiPathways as colored PNG or PDF files (by default both) based on the input ID file data and over-representation results. Default value is “None”. When equal to “top5”, GO-Elite will only produce the top 5 (or other user entered number - e.g., top10) ranking WikiPathways.
+`--returnPathways`: long variable name “returnPathways”, default for this variable: **None**. When set equal to “yes” or “all”, will return all WikiPathways as colored PNG or PDF files (by default both) based on the input ID file data and over-representation results. Default value is “None”. When equal to “top5”, GO-Elite will only produce the top 5 (or other user entered number - e.g., "top10") ranking WikiPathways.
 
 ## AltAnalyze Expression Filtering and Summarization
 
@@ -411,9 +413,11 @@ These variables are used to determine the format of the expression data being re
 
 ### Universal Array Analysis Variables
 
-`--logexp`: long variable name “expression_data_format”, default value for this variable: **log** for arrays and **non-log** for RNA-Seq. This is the format of the input expression data. If analyzing CEL files in AltAnalyze or in running RMA or GCRMA from another application, the output format of the expression data is log 2 intensity values. If analyzing MAS5 expression data, this is non-log.
+`--logexp`: long variable name “expression_data_format”, default value for this variable: **log** for arrays and **non-log** for RNA-Seq. This is the format of the input expression data. If analyzing CEL files in AltAnalyze or in running RMA or GCRMA from another application, the output format of the expression data is log<sub>2</sub> intensity values. If analyzing MAS5 expression data, this is non-log.
 
 `--inclraw`: long variable name “include_raw_data”, default value for this variable: **yes**. When the value of this variable is **no**, all columns that contain the expression intensities for individual arrays are excluded from the results file. The remaining columns are calculated statistics (groups and comparison) and annotations.
+
+`--vendor`: default is "Affymetrix". This variable can be set to "Other ID" when analyzing data from proteomics, metabolomics or other data not explicitly listed in the vendor/data-type menu. When entering "Other ID", also include the `--platform` as the specific ID system (e.g., PubChem).
 
 ### RNASeq, Exon, Gene, Junction or AltMouse Platform Specific Variables
 
@@ -424,6 +428,8 @@ These variables are used to determine the format of the expression data being re
 `--avgallss`: long variable name “avg_all_for_ss”, default value for this variable: **no**. For RNA-Seq analyses, default is **yes**. Indicating **yes**, will force AltAnalyze to use all exon aligning probe sets or RNA-Seq reads rather than only features that align to predicted constitutive exons for gene expression determination. This option applies to both the gene expression export file and to the alternative exon analyses.
 
 `--runalt`: long variable name “perform_alt_analysis”, default value for this variable: **yes**. Designating **no** for this variable will instruct AltAnalyze to only run the gene expression analysis portion of the program, but not the alternative exon analysis portion.
+
+`--groupStat`: default is "moderated t-test". To designate an alternate statistic, this variable can be set to one of the following options: "paired t-test", "Kolmogorov Smirnov", "Mann Whitney U", "Rank Sums".
 
 ## AltAnalyze Alternative Exon Statistics, Filtering and Summarization
 
@@ -455,47 +461,61 @@ These variables are used to determine the format of the expression data being re
 
 `--ASfilter`: long variable name “filter_for_AS”, default value for this variable: **no**. This option directs AltAnalyze to only analyze probe sets or RNA-Seq reads for alternative expression that have an alternative-splicing annotation (e.g., mutually-exclusive, trans-splicing, cassette-exon, alt-5’, alt-3’, intron-retention), when set equal to **yes**.
 
-`--returnAll`: long variable name “return_all”, default value for this variable is **no**. When set to **yes**, returns all un-filtered alternative exon results by setting all associated filtering parameters to the lowest stringency values. This is equivalent to providing the following flags: `--dabgp 1 --rawexp 1 --altp 1 --probetype full --altscore 1 --GEcutoff 10000`. Since this option will output all alternative exon scores for all Ensembl annotated junctions or probe sets, the results file will be exceptionally large (>500,000 lines), unless the user has saved previously run alternative exon results (e.g., MADS) to the directory “AltDatabase/filtering” in the AltAnalyze program directory, with a name that matches the analyzed comparison. For example, if the user has a list of 2,000 MADS regulated probe sets for cortex versus cerebellum, then the MADS results should be saved to “AltDatabase/filtering” with the name “Cortex_vs_Cerebellum.txt” and in AltAnalyze the CEL file groups should be named Cortex and Cerebellum and the comparison should be Cortex versus Cerebellum. When the filename for a file in the “filtering” directory is contained within the comparison filename (ignoring “.txt”), only these AltAnalyze IDs or probe sets will be selected when exporting the results. This analysis will produce a results file with all AltAnalyze statistics (default or custom) for just the selected features, independent of the value of each statistic.
+`--returnAll`: long variable name “return_all”, default value for this variable is **no**. When set to **yes**, returns all un-filtered alternative exon results by setting all associated filtering parameters to the lowest stringency values. This is equivalent to providing the following flags: `--dabgp 1 --rawexp 1 --altp 1 --probetype full --altscore 1 --GEcutoff 10000`. Since this option will output all alternative exon scores for all Ensembl annotated junctions or probe sets, the results file will be exceptionally large (>500,000 lines), unless the user has saved previously run alternative exon results (e.g., MADS) to the directory “AltDatabase/filtering” in the AltAnalyze program directory, with a name that matches the analyzed comparison. For example, if the user has a list of 2,000 MADS regulated probe sets for cortex versus cerebellum, then the MADS results should be saved to “AltDatabase/filtering” with the name “Cortex\_vs\_Cerebellum.txt” and in AltAnalyze the CEL file groups should be named Cortex and Cerebellum and the comparison should be Cortex versus Cerebellum. When the filename for a file in the “filtering” directory is contained within the comparison filename (ignoring “.txt”), only these AltAnalyze IDs or probe sets will be selected when exporting the results. This analysis will produce a results file with all AltAnalyze statistics (default or custom) for just the selected features, independent of the value of each statistic.
 
-`--additionalAlgorithm`: long variable name “additional_algorithms”, default value for this variable: **‘splicing-index’**. For Affymetrix arrays, setting this flag equal to **FIRMA** changes the individual probe set analysis algorithm from splicing-index to FIRMA for junction arrays. This method is applied to RNA-Seq data and junction arrays following reciprocal-junction analysis (e.g., ASPIRE) in a second run. To exclude this feature, set variable equal to **none**.
+`--additionalAlgorithm`: long variable name “additional\_algorithms”, default value for this variable: **"splicing-index"**. For Affymetrix arrays, setting this flag equal to **FIRMA** changes the individual probe set analysis algorithm from splicing-index to FIRMA for junction arrays. This method is applied to RNA-Seq data and junction arrays following reciprocal-junction analysis (e.g., ASPIRE) in a second run. To exclude this feature, set variable equal to **none**.
 
-`--additionalScore`: long variable name “additional_score”, default value for this variable: **2**. Setting this flag equal to another numeric value (range 1 to infinity) changes the non-log fold change for the addition_algorithm.
+`--additionalScore`: long variable name “additional_score”, default value for this variable: **2**. Setting this flag equal to another numeric value (range 1 to infinity) changes the non-log fold change for the additional\_algorithms.
 
-`--removeIntronOnlyJunctions`: long variable name “remove_intronic_junctions”, default value for this variable: **no**. Indicates whether to remove junctions where both splice sites align to outside of annotated exons. Setting this value to **yes** will remove these putative junctions prior to analysis.
+`--removeIntronOnlyJunctions`: long variable name “remove\_intronic\_junctions”, default value for this variable: **no**. Indicates whether to remove junctions where both splice sites align to outside of annotated exons. Setting this value to **yes** will remove these putative junctions prior to analysis.
 
-`--normCounts`: long variable name “normalize_feature_expression”, default value for this variable: **none**. Indicates whether to normalize exon and/or junctions counts using the methods RPKM or quantile normalization. Setting this value to **none** will use the original counts for gene expression and alternative exon analyses.
+`--normCounts`: long variable name “normalize\_feature\_expression”, default value for this variable: **none**. Indicates whether to normalize exon and/or junctions counts using the methods RPKM or quantile normalization. Setting this value to **none** will use the original counts for gene expression and alternative exon analyses.
+
+`--buildExonExportFile`: default is **no**. Indicates whether to halt an RNA-Seq analysis after reading in the junction.bed files and export a new file with the suffix exon.bed in the folder BAMtoBED. This file is used as described [here](BAMtoBED) to obtain exon.bed files for all experimental BAM files. Setting this value to **yes** will use the original counts for gene expression and alternative exon analyses.
+
+`--groupStat`: default is “moderated t-test”. Indicates the algorithm to employ for all pairwise group comparisons in AltAnalyze. Other options include: “paired t-test”, “Kolmogorov Smirnov”, “Mann Whitney U” and “Rank Sums”.
+
+`--exonRPKM`: default is **0.5**. Numerical filter used to threshold exons as expressed when using RPKM normalization for mean RPKM values for each biological group. At least one biological group for a pairwise comparison must meet this threshold to be included in further analyses. Increasing values of this filter will increase the stringency of exon/gene expression.
+
+`--geneRPKM`: default is **1**. Numerical filter used to threshold exons as expressed when using RPKM normalization for mean RPKM values for each biological group. At least one biological group for a pairwise comparison must meet this threshold to be included in further analyses. Increasing values of this filter will increase the stringency of exon/gene expression.
+
+`--exonExp`: default is **10**. Numerical filter used to threshold genes or exons as expressed based on the mean read counts values for each biological group. At least one biological group for a pairwise comparison must meet this threshold to be included in further analyses. Increasing values of this filter will increase the stringency of exon/gene expression.
 
 ## AltAnalyze Database Updates
 
 ### Universal Array Analysis Variables
 
-`--update`: long variable name “update_method”, default value for this variable: **empty**. Setting this flag equal to **Official**, without specifying a version, will download the most up-to-date database for that species. Other options here are used internally by AltAnalyze.org for building each new database. See the method “commandLineRun” in AltAnalyze.py for more details.
+`--update`: long variable name “update\_method”, default value for this variable: **empty**. Setting this flag equal to **Official**, without specifying a version, will download the most up-to-date database for that species. Other options here are used internally by AltAnalyze.org for building each new database. See the method “commandLineRun” in AltAnalyze.py for more details.
 
-`--version`: long variable name “ensembl_version”, default value for this variable: **current**. Setting this flag equal to a specific Ensembl version name (e.g. **EnsMart49**) supported by AltAnalyze will download that specific version for the selected species, while setting this to current will download the current version.
+`--version`: long variable name “ensembl\_version”, default value for this variable: **current**. Setting this flag equal to a specific Ensembl version name (e.g. **EnsMart49**) supported by AltAnalyze will download that specific version for the selected species, while setting this to current will download the current version.
+
+`--specificArray`: default is **none**. Indicates a sub-type of a particular array platform (e.g., junction - HJAY or hGlue) when building the database. This variable only needs to be set when currently building the hGlue junction database (see [here](BuildingDatabases)).
+
+`--ignoreBuiltSpecies`: default is **no**. Indicating **yes** will only build species databases for species without already built species directories. This is used during internal database release building to simultaneously build multiple species databases.
 
 ## Additional Analysis, Quality Control and Visualization Options
 
 In addition to the core AltAnalyze workflows (e.g., normalization, gene expression summarization, evaluation of alternative splicing), additional options are available to evaluate the quality of the input data (quality control or QC), evaluate associated cell types and tissues present in each biological sample (Lineage Profiler), cluster samples or genes based on overall similarity (expression clustering) and view regulation data on biological pathways (WikiPathways). These options can be run as apart of the above workflows or often independently using existing AltAnalyze results or input from other programs.
 
-`--outputQCPlots`: long variable name “visualize_qc_results”, default value for this variable: **yes**. Instructs AltAnalyze to calculate various QC measures specific to the data type analyzed (e.g., exon array, RNASeq) when a core workflow is run. This will include hierarchical clustering and PCA plots for genes considered to be differentially expressed (see `--GEelitefold` and `--GEelitepval`). Outputs various QC output plots (PNG and PDF) to the folder “DataPlots” in the user defined output directory. If run from python source code, requires installation of Scipy, Numpy and Matplotlib.
+`--outputQCPlots`: long variable name “visualize\_qc\_results”, default value for this variable: **yes**. Instructs AltAnalyze to calculate various QC measures specific to the data type analyzed (e.g., exon array, RNASeq) when a core workflow is run. This will include hierarchical clustering and PCA plots for genes considered to be differentially expressed (see `--GEelitefold` and `--GEelitepval`). Outputs various QC output plots (PNG and PDF) to the folder “DataPlots” in the user defined output directory. If run from python source code, requires installation of Scipy, Numpy and Matplotlib.
 
-`--runLineageProfiler`: long variable name “run_lineage_profiler”, default value for this variable: **yes**. Instructs AltAnalyze to calculate Pearson correlation coefficients for each analyzed user sample relative to all cell types and tissues in the BioMarker database. Resulting z-scores for calculated from the coefficients are automatically visualized on a WikiPathways Lineage network and are hierarchically clustered. Outputs various tables to the folder ExpressionOutput and plots (PNG and PDF) to the folder “DataPlots” in the user defined output directory. Can be run as apart of an existing workflow or independently with the option `--input`. If run from python source code, requires installation of suds, Scipy, Numpy and Matplotlib.
+`--runLineageProfiler`: long variable name “run\_lineage\_profiler”, default value for this variable: **yes**. Instructs AltAnalyze to calculate Pearson correlation coefficients for each analyzed user sample relative to all cell types and tissues in the BioMarker database. Resulting z-scores for calculated from the coefficients are automatically visualized on a WikiPathways Lineage network and are hierarchically clustered. Outputs various tables to the folder ExpressionOutput and plots (PNG and PDF) to the folder “DataPlots” in the user defined output directory. Can be run as apart of an existing workflow or independently with the option `--input`. If run from python source code, requires installation of suds, Scipy, Numpy and Matplotlib.
 
-`--input`: long variable name “input_file_dir”, default value for this variable: **None**. Including this option indicates that the user is referencing an expression file location that is supplied outside of a normal AltAnalyze workflow. Example analyses include only performing hierarchical clustering, PCA or GO-Elite.
+`--input`: long variable name “input\_file\_dir”, default value for this variable: **None**. Including this option indicates that the user is referencing an expression file location that is supplied outside of a normal AltAnalyze workflow. Example analyses include only performing hierarchical clustering, PCA or GO-Elite.
 
-`--image`: long variable name “image_export”, default value for this variable: **None**. Including this option with any of the variables: **WikiPathways**, **hierarchical**, **PCA**, along with an input expression file location (`--input`), will prompt creation and export of the associated visualization files. These analyses are outside of the typical AltAnalyze workflows, only requiring the designated input file. If run from python source code, requires installation of suds, Scipy, Numpy and Matplotlib.
+`--image`: long variable name “image\_export”, default value for this variable: **None**. Including this option with any of the variables: **WikiPathways**, **hierarchical**, **PCA**, along with an input expression file location (`--input`), will prompt creation and export of the associated visualization files. These analyses are outside of the typical AltAnalyze workflows, only requiring the designated input file. If run from python source code, requires installation of suds, Scipy, Numpy and Matplotlib.
 
 ### Hierarchical Clustering Variables
 
-`--row_method`: long variable name “row_method”, default value for this variable: **average**. Indicates the cluster metric to be applied to rows. Other options include: **average**, **single**, **complete**, **weighted** and **None**. **None** will result in no row clustering.
+`--row_method`: long variable name “row\_method”, default value for this variable: **average**. Indicates the cluster metric to be applied to rows. Other options include: **average**, **single**, **complete**, **weighted** and **None**. **None** will result in no row clustering.
 
-`--column_method`: long variable name “column_method”, default value for this variable: **single**. Indicates the cluster metric to be applied to columns. These options are the same as `--row_method`.
+`--column_method`: long variable name “column\_method”, default value for this variable: **single**. Indicates the cluster metric to be applied to columns. These options are the same as `--row_method`.
 
-`--row_metric`: long variable name “row_metric”, default value for this variable: **cosine**. Indicates the cluster distance metric to be applied to rows. Other options include: **braycurtis**, **canberra**, **chebyshev**, **cityblock**, **correlation**, **cosine**, **dice**, **euclidean**, **hamming**, **jaccard**, **kulsinski**, **mahalanobis**, **matching**, **minkowski**, **rogerstanimoto**, **russellrao**, **seuclidean**, **sokalmichener**, **sokalsneath**, **sqeuclidean** and **yule** (not all may work). If the input metric fails during the analysis (unknown issue with Numpy), **euclidean** will be used instead.
+`--row_metric`: long variable name “row\_metric”, default value for this variable: **cosine**. Indicates the cluster distance metric to be applied to rows. Other options include: **braycurtis**, **canberra**, **chebyshev**, **cityblock**, **correlation**, **cosine**, **dice**, **euclidean**, **hamming**, **jaccard**, **kulsinski**, **mahalanobis**, **matching**, **minkowski**, **rogerstanimoto**, **russellrao**, **seuclidean**, **sokalmichener**, **sokalsneath**, **sqeuclidean** and **yule** (not all may work). If the input metric fails during the analysis (unknown issue with Numpy), **euclidean** will be used instead.
 
-`--column_metric`: long variable name “column_metric”, default value for this variable: **euclidean**. Indicates the cluster distance metric to be applied to rows. These options are the same as `--row_metric`.
+`--column_metric`: long variable name “column\_metric”, default value for this variable: **euclidean**. Indicates the cluster distance metric to be applied to rows. These options are the same as `--row_metric`.
 
-`--color_gradient`: long variable name “image_export”, default value for this variable: **red_white_blue**. Indicates the color gradient to be used for visualization as up-null-down. Other options include **red_black_sky**, **red_black_blue**, **red_black_green**, **yellow_black_blue**, **green_white_purple**, **coolwarm** and **seismic**.
+`--color_gradient`: long variable name “image\_export”, default value for this variable: **red\_white\_blue**. Indicates the color gradient to be used for visualization as up-null-down. Other options include **red\_black\_sky**, **red\_black\_blue**, **red\_black\_green**, **yellow\_black\_blue**, **green\_white\_purple**, **coolwarm** and **seismic**.
 
 `--transpose`: long variable name “transpose”, default value for this variable: **False**. Will transpose the matrix of columns and rows prior to clustering, when set to **True**.
 
