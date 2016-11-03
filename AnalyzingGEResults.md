@@ -11,7 +11,7 @@ Both files can be found in your results folder under "ExpressionOutput". You can
 
 The gene-expression summary file reports gene expression values for each sample in your input expression file. Along with the raw gene expression values, statistics for each indicated comparison (mean expression, folds, t-test p-values) will be included along with gene annotations for that array, including Ensembl and EntrezGene associations and Gene Ontology annotations.
 
-More information about these files can be found in the [AltAnalyze Documentation](http://altanalyze.readthedocs.io/en/latest/) (section 2.3).
+More information about these files can be found in [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results).
 
 ## Downstream Analyses ##
 At this point you have many options but some of the most common are:
