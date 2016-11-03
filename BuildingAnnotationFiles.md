@@ -98,7 +98,7 @@ To examine the potential gain or loss of microRNA bindings sites as the direct r
 
 - [TargetScan conserved predicted targets](http://www.targetscan.org/cgi-bin/targetscan/data_download.cgi?db=vert_50). UTR sequences (UTR_Sequences.txt) are matched to corresponding miRNA target coordinates (Predicted_Targets_Info.txt) for each species based on the taxonomic identifer. The primary gene ID, gene-symbol, is linked to Ensembl based on gene-symbol to Ensembl gene annotations (from several Ensembl builds – outdated symbols are often used).
 
-- miRanda human centric with multi-species alignment information was obtained from target predictions organized by Ensembl gene ID (http://cbio.mskcc.org/microrna_data/manual.html). A larger set of associations was also pulled from [species-specific files](http://www.microrna.org/microrna/getDownloads.do), where gene symbol was related to Ensembl gene. Both files provided target microRNA sequence.
+- [miRanda](http://cbio.mskcc.org/microrna_data/manual.html) human centric with multi-species alignment information was obtained from target predictions organized by Ensembl gene ID. A larger set of associations was also pulled from [species-specific files](http://www.microrna.org/microrna/getDownloads.do), where gene symbol was related to Ensembl gene. Both files provided target microRNA sequence.
 
 - Sanger center (miRBase) sequence was provided as a custom (requested) dump of their [version 5 target predictions](http://www.ebi.ac.uk/enright-srv/microcosm/htdocs/targets/v5/), containing Ensembl gene IDs, microRNA names, and putative target sequences, specific for either mouse or human. Currently, rat has not been obtained.
 
