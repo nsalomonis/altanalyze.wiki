@@ -24,7 +24,7 @@ Proc Natl Acad Sci U S A. 2010 Jun 8;107(23):10514-9. Epub 2010 May 24.
 ## Development Team ##
 |_**Name**_|_**Role**_|_**Affiliation**_|
 |:---------|:---------|:----------------|
-|Nathan Salomonis|Principle Investigator|CCHMC  
+|Nathan Salomonis|Principle Investigator|CCHMC|  
 |Kenneth Eaton|Senior Application Developer|CCHMC|
 |Stuart Hey|Application Developer|CCHMC|
 |Meenakshi Venkatasubramanian|PhD Candidate|University of Cincinnati|
@@ -33,5 +33,7 @@ Proc Natl Acad Sci U S A. 2010 Jun 8;107(23):10514-9. Epub 2010 May 24.
 |Mario Albrecht|Software Design|Max Planck Institute|
 |Jared Churko|Software Design|Stanford University|
 |Kristina Hanspers|Software Design|Gladstone Institutes|
-|Alex Pico|Software Design|Gladstone Institutes|
-|Bruce Conklin|Advisor   |Gladstone Institutes|
+|Lee Grimes|Advisory Board|CCHMC|
+|Harinder Singh|Advisory Board|CCHMC|
+|Alex Pico|Advisory Board|Gladstone Institutes|
+|Bruce Conklin|Advisory Board|Gladstone Institutes|
