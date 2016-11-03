@@ -17,10 +17,7 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 - [CommandLinesClassification](CommandLinesClassification), [CommandLinesClustering](CommandLinesClustering), [CommandLinesFileComps](CommandLinesFileComps), and [CommandLinesGOElite](CommandLinesGOElite) have to be written!
 - [CommandLinesWorkflows](CommandLinesWorkflows): Merge small differences into section 2.3 and add link.
 - [Heatmaps](Heatmaps): First link is broken.
-- [PathwayVisualizaton](PathwayVisualizaton): Broken link. (fixed)
-- [PotentialIntegration](PotentialIntegration): The links for "PCA and clustering" and "SplicingCompass in R" might not be right. (don't worry)
-- [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically? (remove)
-- [StandAloneDependencies](StandAloneDependencies): Bad link for PyInstaller patch. (leave?)
+- [References](References): Sort alphabetically.
 - [Tutorial_AltExpression_RNASeq](Tutorial_AltExpression_RNASeq): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place). (yes)
 - [Tutorial_AltExpressionAnalysis](Tutorial_AltExpressionAnalysis): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place). (yes)
 - [Tutorial_GeneExpressionAnalysis](Tutorial_GeneExpressionAnalysis): Broken link to sample data file "ExpressionOutput.zip". (remove)
