@@ -60,4 +60,4 @@ GO-Elite is a software tool designed to identify a minimal non-redundant set of 
 
 GO-Elite is also available as a [stand-alone tool](http://www.genmapp.org/go_elite) with additional options for customization, including addition of unsupported species.
 
-GO-Elite tutorials can be found [here](http://code.google.com/p/go-elite/wiki/Tutorials).
+GO-Elite tutorials can be found [here](Tutorials).
