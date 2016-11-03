@@ -59,7 +59,7 @@ Results from **files #2-5** are produced from all probe sets that may suggest al
 
 **Files #4 and #5** report over-representation results for protein domains (or other protein features) and microRNA-binding sites, predicted to be regulated by AltAnalyze. These files include over-representation statistics and genes associated with the different domains or features predicted to be regulated.
 
-More information about these files can be found in the [AltAnalyze documentation](http://altanalyze.readthedocs.io/en/latest/) (section 2.3).
+More information about these files can be found in [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results).
 
 ## Full Directory Tree of Output Files ##
 

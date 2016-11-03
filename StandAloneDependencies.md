@@ -76,7 +76,7 @@ _**Developers Only**_
 Both PyInstaller and cx\_Freeze have been used to build AltAnalyze binary distributions. In general, PyInstaller works the best with the described patch for Ubuntu, whereas cx\_Freeze will work for some but not all Ubuntu releases and configurations (e.g., compatible with 10.04).
 
   * Install cx\_Freeze from source (problems with `apt-get`) _**(may require libssl-dev be installed)**_
-  * OR download and extract PyInstaller 1.6 (requires this [patch](http://www.pyinstaller.org/ticket/339) (BAD LINK!))
+  * OR download and extract PyInstaller 1.6 (requires this [patch](http://www.pyinstaller.org/ticket/339))
   * In the AltAnalyze main program directory (ensure .py files are in this root and not just Source\_code), run: `python setup.py build`
   * Paste the files in the build/exe.linux directory into the AltAnalyze main program folder.
   * Test the "AltAnalyze" executable file in a copy of the AltAnalyze directory prior to distribution.

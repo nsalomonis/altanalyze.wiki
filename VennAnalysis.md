@@ -14,4 +14,4 @@ For this analysis, species and platform selection are not important. Select the 
 
 ### Method Details ###
 
-This open-source code for this library can be found [here](https://github.com/icetime/pyinfor/blob/master/venn.py) (BAD LINK!). The ID membership weighted Venn was also obtained from another open-source project, [matplotlib-venn](http://pypi.python.org/pypi/matplotlib-venn). This output will weight the circles in the Venn based on the relative overlap of IDs in each file (max of 3 files). Both of these outputs are automatically produced and saved to the indicated output directory with a time-stamp in the filename.
+The repository for the standard Venn diagram open-source code is [no longer maintained](https://github.com/icetime/pyinfor/blob/master/venn.py), while the ID membership weighted Venn was obtained from the open-source project [matplotlib-venn](http://pypi.python.org/pypi/matplotlib-venn). This output will weight the circles in the Venn based on the relative overlap of IDs in each file (max of 3 files). Both of these outputs are automatically produced and saved to the indicated output directory with a time-stamp in the filename.

@@ -111,7 +111,7 @@ Results from **files #2-5** are produced from all junctions that may suggest alt
 
 **File #6** compares the reciprocal-junction (e.g., ASPIRE) and exon-level results (splicing-index) to determine which splicing-events are indicated by multiple and independent lines of evidence. The direction of the fold change and algorithm detected by are indicated for each row.
 
-More information about these files can be found in the [AltAnalyze documentation](http://altanalyze.readthedocs.io/en/latest/) (section 2.3 (LINK SECTION 2.5?)).
+More information about these files can be found in [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results).
 
 ## Navigating AltAnalyze Results ##
 

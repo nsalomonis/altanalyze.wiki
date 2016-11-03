@@ -27,7 +27,7 @@
   * [Databases for probe-level splicing analyses](http://affymetrix2.bioinf.fbb.msu.ru/files.html)
   * [GEO data import](http://bcbio.wordpress.com/2010/01/02/automated-retrieval-of-expression-data-with-python-and-r/)
   * [Sweave for python](http://stackoverflow.com/questions/2161152/sweave-for-python)
-  * [SplicingCompass in R](http://www.ichip.de/software/SplicingCompass.html) (BAD LINK!)
+  * [SplicingCompass in R](http://www.ichip.de/software/SplicingCompass.html)
   * [Pycogent for probabilist genomics](http://pycogent.org)
 
 Note: Win32 and Win64 unofficial installers can be found [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
