@@ -773,7 +773,7 @@ AltAnalyze can perform hierarchical clustering using default options (see [Expre
 
 ## Principal Component Analysis (PCA)
 
-In addition to the default pipeline output of two-dimension PCA plots (first two components - see Section 2.5 (LINK?)), PCA can be run on its own using multiple customized options. These include optionally displaying sample labels and viewing a PCA plot interactively in three-dimensions as shown in [Figure 2.20 B](RunningAltAnalyze#figure-220). The percentage of variance explained for each component is annotated in the component label. The top correlated and anti-correlated genes associated with the top four principal components are stored in the folder DataPlots/PCA.txt and can optionally be stored as an available gene set for other downstream analyses by entering a name for the analysis in the GUI.
+In addition to the default pipeline output of two-dimension PCA plots (first two components), PCA can be run on its own using multiple customized options. These include optionally displaying sample labels and viewing a PCA plot interactively in three-dimensions as shown in [Figure 2.20 B](RunningAltAnalyze#figure-220). The percentage of variance explained for each component is annotated in the component label. The top correlated and anti-correlated genes associated with the top four principal components are stored in the folder DataPlots/PCA.txt and can optionally be stored as an available gene set for other downstream analyses by entering a name for the analysis in the GUI.
 
 ## Lineage Analysis and Sample Classification
 
