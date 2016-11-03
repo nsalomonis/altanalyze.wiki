@@ -10,10 +10,6 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 ## Help documentation:
 
 - [In this section,](RunningAltAnalyze#alternative-exon-summary-data) the link in bullet 10 doesn't resolve properly on RTD, probably since HTML has to be used instead of Markdown to render the list with a different starting number.
-- [This section](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview) has a bad link to an Ensembl gene. (new link)
-- [This section](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview) has a bad link in the third bullet point. (fix new link)
-- In the first paragraph [here](PredictionEvaluation), is Sugnet (2006) or Boutz (2007) supposed to be cited for the supplemental tables (Boutz was in the original help document, but Sugnet is the one with 4 tables)? (use Boutz)
-- [This section](PredictionEvaluation#conclusions) says "see Materials and Methods for description", but doesn't have a source cited. (remove)
 
 ## Individual wiki pages:
 
