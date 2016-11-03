@@ -755,7 +755,7 @@ In addition to the streamlined AltAnalyze pipeline analyses, a number of individ
 9. Venn Diagram Analysis
 10. File Merging Functionality
 
-These functions provide a wide array of solutions for genomics analysis that are easily accessible to bioinformaticians and experimental biologists alike. These functions can be accessed through the Additional Analyses menu after selecting a species and platform type in the main menu. Alternatively, the functions can be run from the command-line for batch customized analytical and batch pipelines (see Section 2.4 (LINK?)).
+These functions provide a wide array of solutions for genomics analysis that are easily accessible to bioinformaticians and experimental biologists alike. These functions can be accessed through the Additional Analyses menu after selecting a species and platform type in the main menu. Alternatively, the functions can be run from the command-line for batch customized analytical and batch pipelines (see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)).
 
 ## Pathway Analysis and Visualization
 
