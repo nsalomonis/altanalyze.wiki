@@ -17,4 +17,3 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 - [CommandLinesClassification](CommandLinesClassification), [CommandLinesClustering](CommandLinesClustering), [CommandLinesFileComps](CommandLinesFileComps), and [CommandLinesGOElite](CommandLinesGOElite) have to be written!
 - [CommandLinesWorkflows](CommandLinesWorkflows): Merge small differences into section 2.3 and add link.
 - [Heatmaps](Heatmaps): First link is broken.
-- [References](References): Sort alphabetically.
