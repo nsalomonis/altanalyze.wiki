@@ -58,6 +58,6 @@ GO-Elite is a software tool designed to identify a minimal non-redundant set of 
 
 ### Additional Options for Running GO-Elite ###
 
-GO-Elite is also available as a [stand-alone tool](http://www.genmapp.org/go_elite) with additional options for customization, including addition of unsupported species and a [web service](http://webservices.rbvi.ucsf.edu/opal/CreateSubmissionForm.do?serviceURL=http%3A%2F%2Flocalhost%3A8080%2Fopal%2Fservices%2FGOEliteService) (BAD LINK!) and as a [Cytoscape plugin](http://www.cytoscape.org).
+GO-Elite is also available as a [stand-alone tool](http://www.genmapp.org/go_elite) with additional options for customization, including addition of unsupported species.
 
 GO-Elite tutorials can be found [here](http://code.google.com/p/go-elite/wiki/Tutorials).
