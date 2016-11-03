@@ -72,6 +72,6 @@ See [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanal
 
 
 ```javascript
-python AltAnalyze.py --expdir /MyExperiment/ExpressionInput/exp.tumors.txt
+python AltAnalyze.py --expdir "/MyExperiment/ExpressionInput/exp.tumors.txt"
   --update markers --species Hs --platform RNASeq --genesToReport 200
 ```
