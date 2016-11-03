@@ -15,5 +15,5 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 
 - [ArrayNormalization](ArrayNormalization): Indenting code to be under the bullets is buggy on RTD. Just have to leave it un-indented for now.
 - [CommandLinesClassification](CommandLinesClassification), [CommandLinesClustering](CommandLinesClustering), [CommandLinesFileComps](CommandLinesFileComps), and [CommandLinesGOElite](CommandLinesGOElite) have to be written!
-- [CommandLinesWorkflows](CommandLinesWorkflows): Merge small differences into section 2.3 and add link.
+- [CommandLinesWorkflows](CommandLinesWorkflows): List of flags to be added?
 - [Heatmaps](Heatmaps): First link is broken.
