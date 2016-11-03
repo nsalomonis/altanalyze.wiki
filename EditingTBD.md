@@ -13,13 +13,8 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 
 ## Individual wiki pages:
 
-- [AboutUs](AboutUs): Bios and links need to be updated. (done)
-- [AltAnalyze](AltAnalyze): The CodeLink link just defaults to Applied Microarrays homepage. Another link like this is in [CompatibleArrays](CompatibleArrays). (removed)
-- [AnalyzingASResults](AnalyzingASResults): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place). (yes)
-- [AnalyzingGEResults](AnalyzingGEResults): There's a reference to section 2.3 (command-line options) of the documentation that should probably be to 2.5 (where a discussion of output files takes place). (yes)
 - [ArrayNormalization](ArrayNormalization): Indenting code to be under the bullets is buggy on RTD. Just have to leave it un-indented for now.
-- [BEDTools](BEDTools): Bad link for directions to install on Windows. (removed)
-- [CommandLineMode](CommandLineMode): The last 4 links go to wiki pages that don't exist. (Have to be written)
+- [CommandLinesClassification](CommandLinesClassification), [CommandLinesClustering](CommandLinesClustering), [CommandLinesFileComps](CommandLinesFileComps), and [CommandLinesGOElite](CommandLinesGOElite) have to be written!
 - [CommandLinesWorkflows](CommandLinesWorkflows): This is an (almost) verbatim copy of section 2.3 of the help docs. Should it be deleted altogether (and maybe merge small differences into the existing section)? (merge and add link)
 - [ContactUs](ContactUs): Needs updating, and the issue tracking link is broken. (link to Github)
 - [CrossHybProbesets](CrossHybProbesets): Link for MADS software is broken. (link to paper)
