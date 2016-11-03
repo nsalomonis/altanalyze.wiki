@@ -15,13 +15,8 @@ Wherein I list the outstanding documentation issues I haven't completed yet...
 
 - [ArrayNormalization](ArrayNormalization): Indenting code to be under the bullets is buggy on RTD. Just have to leave it un-indented for now.
 - [CommandLinesClassification](CommandLinesClassification), [CommandLinesClustering](CommandLinesClustering), [CommandLinesFileComps](CommandLinesFileComps), and [CommandLinesGOElite](CommandLinesGOElite) have to be written!
-- [CommandLinesWorkflows](CommandLinesWorkflows): This is an (almost) verbatim copy of section 2.3 of the help docs. Should it be deleted altogether (and maybe merge small differences into the existing section)? (merge and add link)
-- [ContactUs](ContactUs): Needs updating, and the issue tracking link is broken. (link to Github)
-- [CrossHybProbesets](CrossHybProbesets): Link for MADS software is broken. (link to paper)
-- [GeneExpCalculation](GeneExpCalculation): Link for MADS software is broken. Also, last section appears unfinished. (link to paper)
-- [GOElite](GOElite): 2 broken links. (fixed)
-- [Heatmaps](Heatmaps): First link is broken. (fixed)
-- [News](News): There are bad links for 9/10/10 and 6/5/10. I guess we can just ignore them since they're so old? (leave)
+- [CommandLinesWorkflows](CommandLinesWorkflows): Merge small differences into section 2.3 and add link.
+- [Heatmaps](Heatmaps): First link is broken.
 - [PathwayVisualizaton](PathwayVisualizaton): Broken link. (fixed)
 - [PotentialIntegration](PotentialIntegration): The links for "PCA and clustering" and "SplicingCompass in R" might not be right. (don't worry)
 - [References](References): Citation 10 is never used in the original help docs. Also, sort alphabetically? (remove)
