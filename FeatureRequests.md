@@ -1,5 +1,14 @@
 # Feature Requests #
 
+
+### Documentation/Tutorials ###
+  * Dedicated Netperapective YouTube tutorial.
+  * Dedicated interactive heatmap viewer (Basic) and separated (advanced) YouTube.
+  * Dedicated Wikipathways YouTube tutorial
+  * Dedicated precisional clinal analysis YouTube for Melanoma.
+
+## Archival Below ##
+
 ### Version 1.12 (release date - June 2009) ###
 
   * Directly process CEL files and run MiDAS via APT remotely (no user command line interface required - cross-platform).
