@@ -24,6 +24,12 @@ python AltAnalyze.py --species Mm --update Official --version EnsMart65
   --additional all
 ```
 
+_**Analyzing RNA-Seq files – FASTQ file directory using ICGS Population Discovery**_
+
+```javascript
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
+```
+
 _**Analyzing RNA-Seq files – BED format exons and junction results using default options and GO-Elite**_
 
 ```javascript
