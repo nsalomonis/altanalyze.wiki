@@ -208,6 +208,15 @@ python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm
   --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
 ```
 
+### Analyzing RNA-Seq files – BAM file directory using ICGS Population Discovery
+
+```javascript
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm 
+  --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 
+  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
+  --expname "Mm_HSCs" --bedDir "C:/FASTQ_Files/"
+```
+
 ### Analyzing CEL files - Affymetrix 3’ array using default options and GO-Elite
 
 ```javascript
