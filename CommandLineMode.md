@@ -27,38 +27,10 @@ python AltAnalyze.py --species Mm --update Official --version EnsMart65
 _**Analyzing RNA-Seq files – FASTQ file directory using ICGS Population Discovery**_
 
 ```javascript
-python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
-```
-
-_**Perform Unsupervised Population Discovery with ICGS using a TPM expression text file**_
-
-```javascript
-python AltAnalyze.py --platform RNASeq --species Mm --column_method hopach --column_metric cosine
-  --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --restrictBy protein_coding
-  --excludeCellCycle conservative --removeOutliers no --row_method hopach
-  --expdir tests/demo_data/Fluidigim_TPM/input/BoneMarrow-scRNASeq.txt
-  --output tests/demo_data/Fluidigim_TPM/output/ --rho 0.4
-  --runICGS yes --expname BoneMarrow-scRNASeq
-```
-
-_**Perform Unsupervised Population Discovery with ICGS from a directory of BAM files**_
-
-```javascript
-python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
-  --column_metric cosine --rho 0.4 --removeOutliers no --row_method hopach
-  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
-  --bedDir tests/demo_data/BAM/input/ --expname test --ExpressionCutoff 1 
-  --output /tests/demo_data/BAM/input/ --runICGS yes
-```
-
-_**Perform Unsupervised Population Discovery with ICGS from a directory of FASTQ files**_
-
-```javascript
-python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
-  --column_metric cosine --rho 0.4 --removeOutliers no --row_method hopach
-  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
-  --fastq_dir tests/demo_data/FASTQ/input/ --expname test --ExpressionCutoff 1 
-  --output /tests/demo_data/BAM/input/ --runICGS yes
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm 
+  --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 
+  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
+  --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
 ```
 
 _**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
@@ -98,16 +70,6 @@ python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach
   --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
   --bedDir tests/demo_data/BAM/input/ --expname cancer --ExpressionCutoff 1 
   --output /tests/demo_data/BAM/input/ --runICGS yes
-```
-
-_**Perform Unsupervised Population Discovery with ICGS from a directory of FASTQ files**_
-
-```javascript
-python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
-  --column_metric cosine --rho 0.4 --removeOutliers no --row_method hopach
-  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
-  --fastq_dir tests/demo_data/FASTQ/input/ --expname cancer --ExpressionCutoff 1 
-  --output /tests/demo_data/FASTQ/output/ --runICGS yes
 ```
 
 _**Perform Unsupervised Population Discovery with ICGS from a 10X Genomics Sparse Matrix**_
