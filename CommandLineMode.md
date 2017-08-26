@@ -51,18 +51,18 @@ python AltAnalyze.py --species Mm --platform "3'array" --celdir "C:/CELFiles"
   --expname "YourExperiment" --runGOElite yes --returnPathways all
 ```
 
-_**Perform Unsupervised Population Discovery with ICGS using a TPM expression text file**_
+_**Analyzing RNA-Seq files – TPM text file using ICGS Population Discovery**_
 
 ```javascript
-python AltAnalyze.py --platform RNASeq --species Mm --column_method hopach --column_metric cosine
+python AltAnalyze.py --platform RNASeq --species Mm --column_method hopach
   --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --restrictBy protein_coding
   --excludeCellCycle conservative --removeOutliers no --row_method hopach
   --expdir tests/demo_data/Fluidigim_TPM/input/BoneMarrow-scRNASeq.txt
   --output tests/demo_data/Fluidigim_TPM/output/ --rho 0.4
-  --runICGS yes --expname BoneMarrow-scRNASeq
+  --runICGS yes --expname BoneMarrow-scRNASeq --column_metric cosine
 ```
 
-_**Perform Unsupervised Population Discovery with ICGS from a directory of BAM files**_
+_**Analyzing RNA-Seq files – BAM file directory using ICGS Population Discovery**_
 
 ```javascript
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
@@ -72,7 +72,7 @@ python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach
   --output /tests/demo_data/BAM/input/ --runICGS yes
 ```
 
-_**Perform Unsupervised Population Discovery with ICGS from a 10X Genomics Sparse Matrix**_
+_**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Population Discovery**_
 
 ```javascript
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
