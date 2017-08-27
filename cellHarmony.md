@@ -39,4 +39,5 @@ See the above graphical user interface description for results file and visualiz
 python AltAnalyze.py --image hierarchical --platform "RNASeq" --species Mm 
   --row_method None --column_method None --color_gradient yellow_black_blue
   --GeneSetSelection BioMarkers --display False --contrast 5 --normalization median
+  --input "/ExpressionInput/Guide3_exp.isogenic-mutation-ReOrdered.txt"
 ```
