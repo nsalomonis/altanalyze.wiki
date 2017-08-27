@@ -7,7 +7,7 @@ CellHarmony is a cell-matching algorithm to identify a cell's most similar analo
 CellHarmony produces multiple outputs from it's analysis:
   1. Heatmap of classified cells against the reference in ICGS order (cells and genes)
   2. Heatmap of all reference and query cells in ICGS order
-  3. Similarity scores derived from the [LineageProfilerIterate](LineageProfilerIterate) module of AltAnalyze.
+  3. Similarity scores derived from the [LineageProfilerIterate](https://github.com/nsalomonis/altanalyze/wiki/SampleClassification) module of AltAnalyze.
   4. Differentially expressed genes directly comparing query and reference cells for each cell population (in progress).
 
 All Results are saved to the query dataset folder (see DataPlots for heatmaps).
