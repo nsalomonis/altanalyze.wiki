@@ -33,4 +33,10 @@ python AltAnalyze.py --cellHarmony yes --platform "RNASeq" --species Mm
   --reference "/ICGS/Clustering-exp.control-Guide3 Fos Ptrf-hierarchical_cosine_correlation.txt"
 ```
 
-See the above graphical user interface description for results file and visualization. To re-generate the heatmap
+See the above graphical user interface description for results file and visualization. To re-generate the heatmaps, the user can run these commands through the command-line as such:
+
+```javascript
+python AltAnalyze.py --image hierarchical --platform "RNASeq" --species Mm 
+  --row_method None --column_method None --color_gradient yellow_black_blue
+  --GeneSetSelection BioMarkers --display false --contrast 5 --normalization median
+```
