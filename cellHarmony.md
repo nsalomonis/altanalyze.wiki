@@ -24,4 +24,13 @@ First, download the latest version of AltAnalyze from Github or http://www.altan
   7. Select Continue to run. Depending on the size of the query and reference, the analysis will takes minutes (hundreds of cells) to hours (tens of thousands of cells). When complete, the program will display a heatmap of results for the query only. After the user closes this, the results for the reference and query combined will appear. All result files will be saved to the query file output directory (heatmap images, heatmap text files, classification results).
   8. To re-visualize these results, perform embedded pathway analysis, the user can go back to the "Additional Analyses" menu, select the "Hierarchical Clustering" option, and select the text file in the query directory with the suffix "-ReOrdered.txt" or "-ReOrdered-Query.txt" for the query only data, with the "Cluster rows" and "Cluster columns" options both set to "no" (use the original clustering). We recommend the user try different color schemes, Heatmap color contrast options, GeneSet cluster enrichment options as more clearly described [here](https://github.com/nsalomonis/altanalyze/wiki/Heatmaps). 
 
-## Running ICGS Through the command-line ##
+## Running cellHarmony Through the command-line ##
+An introduction to running AltAnalyze on the commandline can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). Prior to running AltAnalyze make sure you install the latest species database (e.g., python AltAnalyze.py --update Official --species Mm --platform RNASeq --version 72). Examples of running ICGS using different single-cell platforms and options can be found in the above introductory link. Once ICGS is run, you can simply run cellHarmony with the below command:
+
+```javascript
+python AltAnalyze.py --cellHarmony yes --platform "RNASeq" --species Mm 
+  --input "/ExpressionInput/exp.isogenic-mutation.txt"
+  --reference "/ICGS/Clustering-exp.control-Guide3 Fos Ptrf-hierarchical_cosine_correlation.txt"
+```
+
+See the above graphical user interface description for results file and visualization. To re-generate the heatmap
