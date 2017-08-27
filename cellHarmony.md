@@ -30,7 +30,7 @@ An introduction to running AltAnalyze on the commandline can be found [here](htt
 ```javascript
 python AltAnalyze.py --cellHarmony yes --platform "RNASeq" --species Mm 
   --input "/ExpressionInput/exp.isogenic-mutation.txt"
-  --reference "/ICGS/Clustering-exp.control-Guide3 Fos Ptrf-hierarchical_cosine_correlation.txt"
+  --reference "/ICGS/Clustering-exp.control-Guide3 Fos-hierarchical_cosine_correlation.txt"
 ```
 
 See the above graphical user interface description for results file and visualization. To re-generate the heatmaps, the user can run these commands through the command-line as such:
