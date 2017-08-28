@@ -26,7 +26,7 @@ Proc Natl Acad Sci U S A. 2010 Jun 8;107(23):10514-9. Epub 2010 May 24.
 |:---------|:---------|:----------------|
 |Nathan Salomonis|Principle Investigator|CCHMC|  
 |Kenneth Eaton|Senior Application Developer|CCHMC|
-|Stuart Hey|Application Developer|CCHMC|
+|Stuart Hay|Application Developer|CCHMC|
 |Meenakshi Venkatasubramanian|PhD Candidate|University of Cincinnati|
 |Krithika Ramasamy Subramanian|PhD Candidate|University of Cincinnati|
 |Dorothea Emig|Software Design|Max Planck Institute|
