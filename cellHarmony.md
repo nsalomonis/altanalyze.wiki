@@ -4,6 +4,14 @@
 
 CellHarmony is a cell-matching algorithm to identify a cell's most similar analogue in a distinct single-cell RNA-Seq (scRNA-Seq) dataset. CellHarmony compares the expression profile of a given cell/sample in a query dataset to that in a reference [ICGS](ICGS) dataset, based on the relative euclidean distance of a query cell profile to all reference cells. CellHarmony uses [ICGS](ICGS) derived genes and cells as a reference for deriving lineage predictions in a new query single-cell dataset, allowing for comparisons between distinct datasets and even single-cell technologies. While CellHarmony matches each individual cell in a query dataset to a single cell in the reference, a single reference cell can be associated with many cells in the query. Although designed for scRNA-Seq, the method can be used for any dataset in which [ICGS](ICGS) was run in AltAnalyze. 
 
+ICGS Performs the following steps:
+  1. Converts ICGS result text file (Guide3 result or MarkerFinder) from median folds to raw log2 expression files (reference).
+  2. Converts input queried gene expression file (unfiltered) to log2 expression (query)
+  3. Converts and links gene IDs in the reference and query to a common ID type automatically.
+  4. Performs a k-nearest neighbor multiclass analysis comparing each cell in the query against each cell in the reference, for matching ICGS reference genes.
+  5. Each classified cell is inserted into the query heatmap and as a separate reference-classified ordered heatmap.
+  6. Differentially expressed genes are obtained for common classified ICGS cell-states, comparing query to reference cell expression values for all genes and for each cell state.
+
 CellHarmony produces multiple outputs from its analysis:
   1. Heatmap of classified cells against the reference in ICGS order (cells and genes)
   2. Heatmap of all reference and query cells in ICGS order
