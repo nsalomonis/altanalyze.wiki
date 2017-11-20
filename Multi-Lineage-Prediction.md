@@ -17,7 +17,7 @@ An introduction to running AltAnalyze on the commandline can be found [here](htt
 
 ```javascript
 python stats_scripts/multiLineagePredict.py
-  --expdir "/ExpressionInput/exp.isogenic-mutation.txt"
+  --expdir "/ExpressionInput/exp.scRNA-Seq_normalized.txt"
   --m "/ExpressionOutput/MarkerFinder/AllGenes_correlations-ReplicateBased.txt"
   --ICGS "/ICGS/Clustering-exp.control-Guide3 Fos-hierarchical_cosine_correlation.txt"
 ```
