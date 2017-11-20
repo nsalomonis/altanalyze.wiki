@@ -16,7 +16,7 @@ All Results are saved to the query dataset folder (see DataPlots for heatmaps).
 An introduction to running AltAnalyze on the commandline can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). Prior to running AltAnalyze make sure you install the latest species database (e.g., python AltAnalyze.py --update Official --species Mm --platform RNASeq --version 72). Examples of running ICGS using different single-cell platforms and options can be found in the above introductory link. Once ICGS is run, you can simply run Schrödinger with the below command:
 
 ```javascript
-python stats_scripts/multiLineagePredict.py yes
+python stats_scripts/multiLineagePredict.py
   --expdir "/ExpressionInput/exp.isogenic-mutation.txt"
   --m "/ExpressionOutput/MarkerFinder/AllGenes_correlations-ReplicateBased.txt"
   --ICGS "/ICGS/Clustering-exp.control-Guide3 Fos-hierarchical_cosine_correlation.txt"
