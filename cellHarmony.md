@@ -4,7 +4,7 @@
 
 CellHarmony is a cell-matching algorithm to identify a cell's most similar analogue in a distinct single-cell RNA-Seq (scRNA-Seq) dataset. A preprint manuscript describing cellHarmony can be found in [bioRxiv](https://www.biorxiv.org/content/early/2018/12/17/412080). An set of data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/cellHarmony folder along with instructions.
 
-[http://altanalyze.org/graphics/cellHarmony.png](cellHarmony workflow)
+![cellHarmony workflow](http://altanalyze.org/graphics/cellHarmony.png)
 
 CellHarmony compares the expression profile of a given cell/sample in a query dataset to that in a reference [ICGS](ICGS) or [MarkerFinder](MarkerFinder) dataset, based on the relative euclidean distance of a query cell profile to all reference cells. CellHarmony uses [ICGS](ICGS) or [MarkerFinder](MarkerFinder) derived genes and cells as a reference for deriving lineage predictions in a new query single-cell dataset, allowing for comparisons between distinct datasets and even single-cell technologies. While CellHarmony matches each individual cell in a query dataset to a single cell in the reference, a single reference cell can be associated with many cells in the query. Although designed for scRNA-Seq, the method can be used for any dataset in which [ICGS](ICGS) or [MarkerFinder](MarkerFinder) was run in AltAnalyze. 
 
