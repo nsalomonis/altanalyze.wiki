@@ -7,7 +7,7 @@ The latest version of AltAnalyze (version 2.1.2) includes multiple innovative ne
 
 * First, a new version of the software ICGS has been included, which supports the analysis of ultra-large scRNA-Seq datasets (>100,000 cells) on a desktop or laptop computer with improved cluster delineation (ICGS-NMF output). This includes the direct analysis of 10x Genomics matrix files produced from the software Cell Ranger. This version of ICGS performs intelligent downsampling using the Google PageRank algorithm and UMAP with louvain clustering for datasets of over 12,500 cells. 
 * Improved support for t-SNE/UMAP visualization has been included to enable easy visualization of gene expression directly within prior produced plots. 
-* This version introduces the release version of the software cellHarmony for cell matching and differential expression analysis between aligned clusters.
+* This version introduces the release version of the software cellHarmony for single-cell transcriptome matching and differential expression analysis between aligned clusters.
 * The release version of MultiPath-PSI, with improved accuracy for intron-retention detection and differential splicing analysis. 
 * Finally, we introduce the software Kallisto-Splice, which provides automated splicing analyses directly from FASTQ files on a standard desktop/laptop. 
 
