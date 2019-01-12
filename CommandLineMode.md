@@ -12,7 +12,7 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 
   * Windows OS _**` AltAnalyze.exe `**_
   * Mac OS X _**` AltAnalyze.app/Contents/MacOS/AltAnalyze `**_
-  * Ubuntu OS _**` ./AltAnalyze `**_
+  * Pip Install (PyPi) _**`altanalyze`**_
   * Python source code _**` python AltAnalyze.py `**_
 
 ### Example Options ###
@@ -20,7 +20,7 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 _**Downloading and installing a species specific database (mouse)**_
 
 ```javascript
-python AltAnalyze.py --species Mm --update Official --version EnsMart65
+python AltAnalyze.py --species Mm --update Official --version EnsMart72
   --additional all
 ```
 
