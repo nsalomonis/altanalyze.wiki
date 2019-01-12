@@ -12,7 +12,6 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 
   * Windows OS _**` AltAnalyze.exe `**_
   * Mac OS X _**` AltAnalyze.app/Contents/MacOS/AltAnalyze `**_
-  * Pip Install (PyPi) _**`altanalyze`**_
   * Python source code _**` python AltAnalyze.py `**_
 
 ### Example Options ###
