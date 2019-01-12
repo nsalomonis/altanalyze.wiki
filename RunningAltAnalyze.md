@@ -4,6 +4,7 @@ AltAnalyze accepts multiple file formats for RNA-Seq data. In addition, this sof
 * **RNA-Seq**
     * [FASTQ files](Kallisto-splice) (paired-end or single-end)
     * BAM files (STAR, TopHat or equivalent)
+    * 10x Genomics matrix (.mtx) files
     * Gene expression text files (tab-delimited .txt file)
     * Junction expression files (STAR, TopHat, TCGA, AltAnalyze)
 * **Microarray**
