@@ -1,16 +1,16 @@
 # Where to Save Input Expression Files?
 
 AltAnalyze accepts multiple file formats for RNA-Seq data. In addition, this software can process specific types of microarray, proteomics or metabolomics data. The compatible file types for each include:
-* RNA-Seq:
+* **RNA-Seq**
     * FASTQ files (paired-end or single-end)
     * BAM files (STAR, TopHat or equivalent)
     * Gene expression text files (tab-delimited .txt file)
     * Junction expression files (STAR, TopHat, TCGA, AltAnalyze)
-* Microarray:
+* **Microarray**
     * Affymetrix CEL files (various supported platforms)
     * Agilent (Feature Extraction files)
     * Gene expression text files (tab-delimited .txt file)
-* Proteomics/metabolomics:
+* **Proteomics/metabolomics**
     * tab-delimited .txt file with standard molecular identifiers
 
 When processing sample-level files in AltAnalyze, the user needs to store all of those files (e.g., FASTQ, BAM, CEL, BED) in one directory. For FASTQ files, all gene expression and splicing analyses will be obtained from only these files. This directory can be placed anywhere on your computer and will be later selected in AltAnalyze. Example files are available for [Affymetrix Exon Array Data](ftp://ftp.ncbi.nih.gov/pub/geo/DATA/supplementary/series/GSE13297/GSE13297_RAW.tar) and [BED and TAB Files](RNASeq_sample_data). Extract any downloaded TAR and/or GZIP compressed files prior to analysis.
