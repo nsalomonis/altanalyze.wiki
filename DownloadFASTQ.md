@@ -1,6 +1,6 @@
 # Download Instructions for FASTQ Data #
 
-As input to AltAnalyze, you can currently upload exon and/or junction coordinate and read count data obtained from various RNA-seq alignment tools (e.g., TopHat, BioScope, HMMSplicer, SpliceMap). If you have your own sequence data, we recommend starting with this rather than downloading demo data, however, several sample datasets are listed below. You can download one of these studies from [SRA](http://www.ncbi.nlm.nih.gov/sra):
+As input to AltAnalyze, you can supply RNA-Seq data as FASTQ, BAM  or exon and/or junction coordinate and read count data obtained from various RNA-seq alignment tools (e.g., TopHat, BioScope, HMMSplicer, SpliceMap). If you have your own sequence data, we recommend starting with this rather than downloading demo data, however, several sample datasets are listed below. You can download one of these studies from [SRA](http://www.ncbi.nlm.nih.gov/sra):
 
   * ERP000570 GSE21860 GSE27218 (Mus musculus)
   * GSE24447 (Homo sapiens)
