@@ -1,8 +1,8 @@
-## Unsupervised Single-Cell Expression Profile Identification - ICGS ##
+## ICGS: Unsupervised Single-Cell Population Identification ##
 
-### Introduction ###
+### Iterative Clustering and Guide-gene Selection (ICGS) ###
 
-A significant challenge in the analysis of single-cell RNA-Seq gene expression profiles is the unbiased identification of the most coherent, correlated gene signatures that are able to segregate distinct developmental states or cell-types without prior knowledge. As a means to do this, we development an algorithm that ultimately identifies those genes and transcription factors that correspond to the predominant expression signatures present in a sample, while excluding signatures that are likely stochastic or isolated to a single sample ([**Figure 1**](ICGS#figure-1)).
+ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. ([**Figure 1**](ICGS#figure-1)).
 
 ### Figure 1
 ![](images/ICGS.png)
