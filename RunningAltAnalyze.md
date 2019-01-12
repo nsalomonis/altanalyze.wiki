@@ -2,7 +2,7 @@
 
 AltAnalyze accepts multiple file formats for RNA-Seq data. In addition, this software can process specific types of microarray, proteomics or metabolomics data. The compatible file types for each include:
 * **RNA-Seq**
-    * FASTQ files (paired-end or single-end)
+    * [FASTQ files](Kallisto-splice) (paired-end or single-end)
     * BAM files (STAR, TopHat or equivalent)
     * Gene expression text files (tab-delimited .txt file)
     * Junction expression files (STAR, TopHat, TCGA, AltAnalyze)
@@ -13,7 +13,7 @@ AltAnalyze accepts multiple file formats for RNA-Seq data. In addition, this sof
 * **Proteomics/metabolomics**
     * tab-delimited .txt file with standard molecular identifiers
 
-When processing sample-level files in AltAnalyze, the user needs to store all of those files (e.g., FASTQ, BAM, CEL, BED) in one directory. For FASTQ files, all gene expression and splicing analyses will be obtained from only these files. This directory can be placed anywhere on your computer and will be later selected in AltAnalyze. Example files are available for [Affymetrix Exon Array Data](ftp://ftp.ncbi.nih.gov/pub/geo/DATA/supplementary/series/GSE13297/GSE13297_RAW.tar) and [BED and TAB Files](RNASeq_sample_data). Extract any downloaded TAR and/or GZIP compressed files prior to analysis.
+When processing sample-level files in AltAnalyze, the user needs to store all of those files (e.g., [FASTQ files](Kallisto-splice), BAM, CEL, BED) in one directory. For [FASTQ files](Kallisto-splice), all gene expression and splicing analyses will be obtained from only these files. This directory can be placed anywhere on your computer and will be later selected in AltAnalyze. Example files are available for [Affymetrix Exon Array Data](ftp://ftp.ncbi.nih.gov/pub/geo/DATA/supplementary/series/GSE13297/GSE13297_RAW.tar) and [BED and TAB Files](RNASeq_sample_data). Extract any downloaded TAR and/or GZIP compressed files prior to analysis.
 
 For Affymetrix array analyses, if the user has already run normalization on their CEL files outside of AltAnalyze or have downloaded already analyzed expression data from another source, you can save the expression and DABG p-value file (optional) anywhere on your computer. These files should be tab delimited text files that only consist of probe sets, expression values and headers for each column. Example files can be downloaded [here](http://AltAnalyze.org/normalized_hESC_differentiation.zip).
 
