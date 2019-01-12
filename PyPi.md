@@ -4,7 +4,7 @@
 * python 2.7 (not compatible with python 3+)
 * Tkinter (Ubuntu users may not have by default)
 * setup tools install (pip command)
-* >5GB free hard-disk space
+* 5GB free hard-disk space
 
 ### Installation
 `pip install altanalyze`
