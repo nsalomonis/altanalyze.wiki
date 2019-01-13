@@ -8,7 +8,7 @@ cellHarmony is a cell-matching algorithm designed to identify a cell's most simi
 
 CellHarmony compares the expression profile of a given cell/sample in a query dataset to that in a reference [ICGS](ICGS) or [MarkerFinder](MarkerFinder) dataset, based on the relative euclidean distance of a query cell profile to all reference cells. CellHarmony uses [ICGS](ICGS) or [MarkerFinder](MarkerFinder) derived genes and cells as a reference for deriving lineage predictions for each query single-cell dataset. This approach allows for alignment of cells between distinct datasets and even single-cell technologies. While CellHarmony matches each individual cell in a query dataset to a single cell in the reference, a single reference cell can be associated with many cells in the query. Although designed for scRNA-Seq, the method can be used for any dataset in which [ICGS](ICGS) or [MarkerFinder](MarkerFinder) was run in AltAnalyze. 
 
-cellHarmony Performs the following steps:
+**cellHarmony Performs the following steps**:
   1. Converts ICGS result text file (Guide3 result or MarkerFinder heatmap text file) from median folds to raw log2 expression files (reference). Inputs from other programs can be used if formatted similar to AltAnalyze inputs.
   2. Converts input queried gene expression file (unfiltered) to log2 expression (query)
   3. Converts and links gene IDs in the reference and query to a common ID type automatically.
@@ -16,7 +16,7 @@ cellHarmony Performs the following steps:
   5. Each classified cell is inserted into the query heatmap and as a separate reference-classified ordered heatmap. Optionally, cellHarmony will align to cluster centroids rather than cells. 
   6. Differentially expressed genes are obtained for common classified ICGS cell-states, comparing query to reference cell expression values for all genes and for each cell state.
 
-CellHarmony produces multiple outputs from its analysis:
+**CellHarmony produces multiple outputs from its analysis**:
   1. Heatmap of classified cells against the reference in ICGS order (cells and genes) (DataPlots)
   2. Heatmap of all reference and query cells in ICGS order (DataPlots)
   3. Similarity scores derived from the [LineageProfilerIterate](https://github.com/nsalomonis/altanalyze/wiki/SampleClassification) module of AltAnalyze.
