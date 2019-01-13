@@ -1,6 +1,6 @@
-![cellHarmony workflow](http://altanalyze.org/cellHarmony/cellHarmony-logo2.png)
 ## Cell-level matching and comparison of single-cell transcriptomes ##
 
+![cellHarmony workflow](http://altanalyze.org/cellHarmony/cellHarmony-logo2.png)
 ### Introduction ###
 
 cellHarmony is a cell-matching algorithm designed to identify a cell's most similar analogue in a distinct single-cell RNA-Seq (scRNA-Seq) dataset and find differentially expressed genes in each cell population. A preprint manuscript describing cellHarmony can be found in [bioRxiv](https://www.biorxiv.org/content/early/2018/12/17/412080). Sample data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/cellHarmony folder along with instructions.
