@@ -43,6 +43,9 @@ First, download the latest version of AltAnalyze from Github, PyPI (pip install 
 
 ## Outputs of cellHarmony ##
 
+![](http://altanalyze.org/cellHarmony/PlotsExamples.png)
+**cellHarmony Graphical Outputs**. A) Heatmap of matched cell alignments for an murine AML (cytogenetically normal FLT3-ITD and DNMT3A mutant) versus wild-type bone marrow progenitors. B) UMAP projection of AML and wild-type progenitors (reference genes only). C) Number of cells in each reference cell cluster and AML classified cells (cluster 8=dendritic cell precursors). D) Differentially expressed genes per cell cluster (AML vs. wild-type). E) MarkerFinder ordered gene heatmap of differentially expressed genes in all cell populations (AML vs. wild-type) to highlight genes with the greatest specificity for distinct cell populations. Statistically enriched Gene Ontology terms associated with each gene cluster (left) and associated common call-out genes (right) from the integrated software GO-Elite.
+
 See the precomputed-results folder which contains examples. The final results of cellHarmony include:
   1. Tabular results which detail the alignment scores (Pearson correlation) in the “CellClassification” directory.
   2. Tabular input text file for the combined query and reference cells in one expression matrix (suffix “-ReOrdered.txt”). Heatmap image file is saved for this file into the folder DataPlots with normalized expression values.
