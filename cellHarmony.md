@@ -1,4 +1,4 @@
-## Supervised Cell-State Classification analysis with cellHarmony ##
+## cellHarmony: Cell-level matching and comparison of single-cell transcriptomes ##
 
 ### Introduction ###
 
