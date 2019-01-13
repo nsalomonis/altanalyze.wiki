@@ -4,7 +4,7 @@
 
 cellHarmony is a cell-matching algorithm designed to identify a cell's most similar analogue in a distinct single-cell RNA-Seq (scRNA-Seq) dataset and find differentially expressed genes in each cell population. A preprint manuscript describing cellHarmony can be found in [bioRxiv](https://www.biorxiv.org/content/early/2018/12/17/412080). Sample data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/cellHarmony folder along with instructions.
 
-![cellHarmony workflow](http://altanalyze.org/graphics/cellHarmony.png)
+![cellHarmony workflow](http://altanalyze.org/cellHarmony/cellHarmony-overview.png)
 
 CellHarmony compares the expression profile of a given cell/sample in a query dataset to that in a reference [ICGS](ICGS) or [MarkerFinder](MarkerFinder) dataset, based on the relative euclidean distance of a query cell profile to all reference cells. CellHarmony uses [ICGS](ICGS) or [MarkerFinder](MarkerFinder) derived genes and cells as a reference for deriving lineage predictions for each query single-cell dataset. This approach allows for alignment of cells between distinct datasets and even single-cell technologies. While CellHarmony matches each individual cell in a query dataset to a single cell in the reference, a single reference cell can be associated with many cells in the query. Although designed for scRNA-Seq, the method can be used for any dataset in which [ICGS](ICGS) or [MarkerFinder](MarkerFinder) was run in AltAnalyze. 
 
@@ -44,8 +44,9 @@ First, download the latest version of AltAnalyze from Github, PyPI (pip install 
 ## Outputs of cellHarmony ##
 
 ![](http://altanalyze.org/cellHarmony/PlotsExamples.png)
-**cellHarmony Graphical Outputs**. A) Heatmap of matched cell alignments for an murine AML (cytogenetically normal FLT3-ITD and DNMT3A mutant) versus wild-type bone marrow progenitors. B) UMAP projection of AML and wild-type progenitors (reference genes only). C) Number of cells in each reference cell cluster and AML classified cells (cluster 8=dendritic cell precursors). D) Differentially expressed genes per cell cluster (AML vs. wild-type). E) MarkerFinder ordered gene heatmap of differentially expressed genes in all cell populations (AML vs. wild-type) to highlight genes with the greatest specificity for distinct cell populations. Statistically enriched Gene Ontology terms associated with each gene cluster (left) and associated common call-out genes (right) from the integrated software GO-Elite.
+> **cellHarmony Graphical Outputs**. A) Heatmap of matched cell alignments for an murine AML (cytogenetically normal FLT3-ITD and DNMT3A mutant) versus wild-type bone marrow progenitors. B) UMAP projection of AML and wild-type progenitors (reference genes only). C) Number of cells in each reference cell cluster and AML classified cells (cluster 8=dendritic cell precursors). D) Differentially expressed genes per cell cluster (AML vs. wild-type). E) MarkerFinder ordered gene heatmap of differentially expressed genes in all cell populations (AML vs. wild-type) to highlight genes with the greatest specificity for distinct cell populations. Statistically enriched Gene Ontology terms associated with each gene cluster (left) and associated common call-out genes (right) from the integrated software GO-Elite.
 
+**Overview**
 See the precomputed-results folder which contains examples. The final results of cellHarmony include:
   1. Tabular results which detail the alignment scores (Pearson correlation) in the “CellClassification” directory.
   2. Tabular input text file for the combined query and reference cells in one expression matrix (suffix “-ReOrdered.txt”). Heatmap image file is saved for this file into the folder DataPlots with normalized expression values.
