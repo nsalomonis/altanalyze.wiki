@@ -1,13 +1,13 @@
-## Unsupervised Single-Cell Expression Profile Identification - ICGS ##
+## ICGS: Unsupervised Single-Cell Population Identification ##
 
-### Introduction ###
+### Iterative Clustering and Guide-gene Selection (ICGS) ###
 
-A significant challenge in the analysis of single-cell RNA-Seq gene expression profiles is the unbiased identification of the most coherent, correlated gene signatures that are able to segregate distinct developmental states or cell-types without prior knowledge. As a means to do this, we development an algorithm that ultimately identifies those genes and transcription factors that correspond to the predominant expression signatures present in a sample, while excluding signatures that are likely stochastic or isolated to a single sample ([**Figure 1**](ICGS#figure-1)).
+ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. ([**Figure 1**](ICGS#figure-1)).
 
 ### Figure 1
 ![](images/ICGS.png)
 
-**Single cell expression clustering via driver gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with driver identification and BioMarker enrichment analysis.
+**Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
 ***
 
 To provide streamlined and automated analysis of single-cell datasets (without prior bioinformatics experiments), the Iterative Clustering and Guide-gene Selection (ICGS) algorithm was implemented as apart of the conventional AltAnalyze workflow in version 2.0.9. Associated source-code is provided with AltAnalyze (RNASeq module, singleCellRNASeqWorkflow function) ([**Figure 2**](ICGS#figure-2)). In addition to the algorithm details below, additional information is available on the AltAnalyze website and software documentation.
@@ -15,7 +15,7 @@ To provide streamlined and automated analysis of single-cell datasets (without p
 ### Figure 2
 ![](images/ClusterResults.png)
 
-**Single cell expression clustering via driver gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with driver identification and BioMarker enrichment analysis.
+**Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-gene identification and BioMarker enrichment analysis.
 ***
 
 ### Software Algorithm ###
@@ -32,7 +32,7 @@ As many gene clusters are produced following the initial round of HOPACH, each w
 
 **_Step 3 –Selection of Guide Genes Round 1_**
 
-Following HOPACH clustering, the algorithm selects the top intra-correlated gene(s) for each gene cluster (correlated to the most members in that cluster with the provided Pearson correlation cutoff), and any gene encoding transcription factors present in that cluster (UniProt or Gene Ontology defined) as drivers for the following round of clustering. At this stage, gene clusters and drivers with 2 or more Gene-Ontology-defined cell-cycle genes will be optionally excluded. All genes from the initially filtered expression dataset are correlated to these guide genes (positive correlations only) using the user provided cutoff (maximum of 140 correlated genes per guide gene), to obtain guide correlated gene sets that are clustered again with HOPACH.
+Following HOPACH clustering, the algorithm selects the top intra-correlated gene(s) for each gene cluster (correlated to the most members in that cluster with the provided Pearson correlation cutoff), and any gene encoding transcription factors present in that cluster (UniProt or Gene Ontology defined) as guide-genes for the following round of clustering. At this stage, gene clusters and guides with 2 or more Gene-Ontology-defined cell-cycle genes will be optionally excluded. All genes from the initially filtered expression dataset are correlated to these guide genes (positive correlations only) using the user provided cutoff (maximum of 140 correlated genes per guide gene), to obtain guide correlated gene sets that are clustered again with HOPACH.
 
 **_Step 4 – Selection of Guide Genes Round 2_**
 

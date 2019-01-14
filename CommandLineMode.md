@@ -12,7 +12,6 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 
   * Windows OS _**` AltAnalyze.exe `**_
   * Mac OS X _**` AltAnalyze.app/Contents/MacOS/AltAnalyze `**_
-  * Ubuntu OS _**` ./AltAnalyze `**_
   * Python source code _**` python AltAnalyze.py `**_
 
 ### Example Options ###
@@ -20,16 +19,25 @@ When running with OS-specific binaries of AltAnalyze directly call the binary fi
 _**Downloading and installing a species specific database (mouse)**_
 
 ```javascript
-python AltAnalyze.py --species Mm --update Official --version EnsMart65
+python AltAnalyze.py --species Mm --update Official --version EnsMart72
   --additional all
 ```
 
-_**Analyzing RNA-Seq files – BED format exons and junction results using default options and GO-Elite**_
+_**Analyzing RNA-Seq files – FASTQ file directory using ICGS Population Discovery**_
 
 ```javascript
-python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
-  --groupdir "C:/BEDFiles/groups.YourExperiment.txt"
-  --compdir "C:/BEDFiles/comps.YourExperiment.txt" --output "C:/BEDFiles"
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm 
+  --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 
+  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
+  --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
+```
+
+_**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
+
+```javascript
+python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BAMFiles"
+  --groupdir "C:/BAMFiles/groups.YourExperiment.txt"
+  --compdir "C:/BAMFiles/comps.YourExperiment.txt" --output "C:/BAMFiles"
   --expname "YourExperiment --runGOElite yes" --returnPathways all
 ```
 
@@ -40,6 +48,37 @@ python AltAnalyze.py --species Mm --platform "3'array" --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.YourExperiment.txt"
   --compdir "C:/CELFiles/comps.YourExperiment.txt" --output "C:/CELFiles"
   --expname "YourExperiment" --runGOElite yes --returnPathways all
+```
+
+_**Analyzing RNA-Seq files – TPM text file using ICGS Population Discovery**_
+
+```javascript
+python AltAnalyze.py --platform RNASeq --species Mm --column_method hopach
+  --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --restrictBy protein_coding
+  --excludeCellCycle conservative --removeOutliers no --row_method hopach
+  --expdir tests/demo_data/Fluidigim_TPM/input/BoneMarrow-scRNASeq.txt
+  --output tests/demo_data/Fluidigim_TPM/output/ --rho 0.4
+  --runICGS yes --expname BoneMarrow-scRNASeq --column_metric cosine
+```
+
+_**Analyzing RNA-Seq files – BAM file directory using ICGS Population Discovery**_
+
+```javascript
+python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
+  --column_metric cosine --rho 0.4 --removeOutliers no --row_method hopach
+  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
+  --bedDir tests/demo_data/BAM/input/ --expname cancer --ExpressionCutoff 1 
+  --output /tests/demo_data/BAM/input/ --runICGS yes
+```
+
+_**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Population Discovery**_
+
+```javascript
+python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
+  --column_metric cosine --rho 0.4 --removeOutliers no --row_method hopach
+  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
+  --ChromiumSparseMatrix tests/demo_data/10X/input/hg19/matrix.mtx --expname cancer 
+  --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ --runICGS yes
 ```
 
 ### Details ###

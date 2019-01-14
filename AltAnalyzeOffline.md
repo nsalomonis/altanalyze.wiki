@@ -1,12 +1,12 @@
 # Working with AltAnalyze Offline #
 
-If your computer is a non-networked machine, you typically will be able to run AltAnalyze fine as long as the initial components have been downloaded or installed from CD. If you are not allowed to download programs from the internet, contact us at genmapp@gladstone.ucsf.edu  for a program CD, indicating the species and version of Ensembl you wish to analyze data for. All needed files can be directly downloaded from within AltAnalyze and since AltAnalyze is not installed on a machine (just extracted from a compressed file), you can download any necessary components on a machine connected to the internet and then copy over the program directory to an offline machine, this folder will contain all necessary components. Necessary downloads are:
+If your computer is a non-networked machine, you typically will be able to run AltAnalyze fine as long as the initial components have been downloaded or installed from disk (e.g., USB drive). All needed files can be directly downloaded from within AltAnalyze and since AltAnalyze is not installed on a machine (just extracted from a compressed file), you can download any necessary components on a machine connected to the internet and then copy over the program directory to an offline machine, this folder will contain all necessary components. Necessary downloads are:
 
 1. AltAnalyze program
 
 2. Species specific gene databases
 
-3. Affymetrix library files (required) and annotation files (optional) for Affymetrix CEL file analyses
+3. For Affymetrix CEL file studies: Affymetrix library files (required) and annotation files (optional) for Affymetrix CEL file analyses
 
 ## Installing Species Gene Databases ##
 When starting AltAnalyze for the first time you will be prompted to download databases. If no internet connection is available, download and re-extract AltAnalyze to a networked computer. Download the appropriate species gene database(s) and quit AltAnalyze.

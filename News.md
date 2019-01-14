@@ -2,6 +2,20 @@
 
 Proceed [here](UpdateHistory) for detailed software version update information.
 
+## 12-16-18 ##
+The latest version of AltAnalyze (version 2.1.2) includes multiple innovative new algorithms for RNA-Seq analysis. 
+
+* First, a new version of the software ICGS has been included, which supports the analysis of ultra-large scRNA-Seq datasets (>100,000 cells) on a desktop or laptop computer with improved cluster delineation (ICGS-NMF output). This includes the direct analysis of 10x Genomics matrix files produced from the software Cell Ranger. This version of ICGS performs intelligent downsampling using the Google PageRank algorithm and UMAP with louvain clustering for datasets of over 12,500 cells. 
+* Improved support for t-SNE/UMAP visualization has been included to enable easy visualization of gene expression directly within prior produced plots. 
+* This version introduces the release version of the software cellHarmony for single-cell transcriptome matching and differential expression analysis between aligned clusters.
+* The release version of MultiPath-PSI, with improved accuracy for intron-retention detection and differential splicing analysis. 
+* Finally, we introduce the software Kallisto-Splice, which provides automated splicing analyses directly from FASTQ files on a standard desktop/laptop. 
+
+A Mac OS X compiled binary is currently available with improved support for Mojave. A Windows executable and PyPI version will be available online shortly. Additional information for each of these functions can be found on the online documentation.
+
+## 8-31-16 ##
+Several exciting new updates to AltAnalyze are now included in version 2.1.0. This version includes the release version of the unsupervised algorithm Iterative Clustering and Guide-gene Selection for unsupervised single-cell RNA-Seq analysis. This version includes improved support for BAM file processing to enable splicing analyses with the algorithm MultiPath-PSI in addition with improved support for direct sequence pseudo-alignment with Kallisto.
+
 ## 8-23-15 ##
 We have migrated this Wiki and code repository to [GitHub](https://github.com/nsalomonis/altanalyze). However, documentation on this site remains accessible (specifically for version less than AltAnalyze 2.0.9.1).
 

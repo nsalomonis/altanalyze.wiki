@@ -1,6 +1,20 @@
 # Where to Save Input Expression Files?
 
-When performing analyses in AltAnalyze, the user needs to store all of their Affymetrix CEL files or sequence alignment count files (BED or TAB) in one directory. This directory can be placed anywhere on your computer and will be later selected in AltAnalyze. Example files are available for [Affymetrix Exon Array Data](ftp://ftp.ncbi.nih.gov/pub/geo/DATA/supplementary/series/GSE13297/GSE13297_RAW.tar) and [BED and TAB Files](RNASeq_sample_data). Extract any downloaded TAR and/or GZIP compressed files prior to analysis.
+AltAnalyze accepts multiple file formats for RNA-Seq data. In addition, this software can process specific types of microarray, proteomics or metabolomics data. The compatible file types for each include:
+* **RNA-Seq**
+    * [FASTQ files](Kallisto-splice) (paired-end or single-end)
+    * BAM files (STAR, TopHat or equivalent)
+    * 10x Genomics matrix (.mtx) files
+    * Gene expression text files (tab-delimited .txt file)
+    * Junction expression files (STAR, TopHat, TCGA, AltAnalyze)
+* **Microarray**
+    * Affymetrix CEL files (various supported platforms)
+    * Agilent (Feature Extraction files)
+    * Gene expression text files (tab-delimited .txt file)
+* **Proteomics/metabolomics**
+    * tab-delimited .txt file with standard molecular identifiers
+
+When processing sample-level files in AltAnalyze, the user needs to store all of those files (e.g., [FASTQ files](Kallisto-splice), BAM, CEL, BED) in one directory. For [FASTQ files](Kallisto-splice), all gene expression and splicing analyses will be obtained from only these files. This directory can be placed anywhere on your computer and will be later selected in AltAnalyze. Example files are available for [Affymetrix Exon Array Data](ftp://ftp.ncbi.nih.gov/pub/geo/DATA/supplementary/series/GSE13297/GSE13297_RAW.tar) and [BED and TAB Files](RNASeq_sample_data). Extract any downloaded TAR and/or GZIP compressed files prior to analysis.
 
 For Affymetrix array analyses, if the user has already run normalization on their CEL files outside of AltAnalyze or have downloaded already analyzed expression data from another source, you can save the expression and DABG p-value file (optional) anywhere on your computer. These files should be tab delimited text files that only consist of probe sets, expression values and headers for each column. Example files can be downloaded [here](http://AltAnalyze.org/normalized_hESC_differentiation.zip).
 
@@ -10,11 +24,11 @@ If beginning with a tabular expression file, simply save this file to an accessi
 
 ## Windows and Mac Directions
 
-Once you have saved your BAM, FASTQ, BED, TAB, CEL, TXT or normalized expression value files to a single directory on your computer, open the AltAnalyze application folder and double-click on the executable file named “AltAnalyze.exe” (Windows) or “AltAnalyze” (Mac). This will open a set of user interface windows where you will be presented with a series of program options (see following sections). These compiled versions of AltAnalyze can also be run via a command-line to run remotely or as headless processes (see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)). Once the analysis is complete, you can open the other application **AltAnalyzeViewer** to easily browse your results, rather than navigate the result files stored on your computer (see the ViewerManual for details or [Interactive Results Viewer](InteractiveResultsViewer).
+Once you have saved your input files or normalized expression value files to a single directory on your computer, open the AltAnalyze application folder and double-click on the executable file named `AltAnalyze.exe` (**Windows**) or `AltAnalyze` (**Mac OSX**). On **Mac OSX**, if no application opens, click the alias icon for AltAnalyze which will bypass most machine-specific issues. These binary versions come complete will all necessary dependencies. If you installed AltAnalyze on the command-line using PyPi (`pip install altanalyze`), you can type `altanalyze` or `AltAnalyze` to invoke the GUI. This will open a set of user interface windows where you will be presented with a series of program options (see following sections). _**Note**_: These compiled versions of AltAnalyze can also be run via a command-line to run remotely or as headless processes (see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)). Once the analysis is complete, you can open the other application **AltAnalyzeViewer** to easily browse your results, rather than navigate the result files stored on your computer (see the ViewerManual for details or [Interactive Results Viewer](InteractiveResultsViewer).
 
-## Unix/Linux and Source Code Directions
+## Ubuntu/Linux and Source Code Installation
 
-On Linux, download the Linux executable and python source code archive version of AltAnalyze. To run the compiled version, double-click the executable file named “AltAnalyze” or open this file from command-line (./AltAnalyze). These compiled versions of AltAnalyze can also be run via a command-line to run remotely or as headless processes (see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)). If this file is not compatible with your configuration, you should download the Python source-code version instead. Start AltAnalyze by opening a terminal window and changing directories to the AltAnalyze main program (e.g. “cd AltAnalyze_v.2.X.X” from the program parent directory). Once in this directory, typing “python AltAnalyze.py” in the terminal window will begin to run AltAnalyze (you should see the AltAnalyze main menu within a matter of seconds). Prior to running, you will likely wish to install dependencies required for visualization and advanced analyses. To do so, see the instructions [here](StandAloneDependencies).
+On Linux and Ubuntu systems install AltAnalyze and all necessary dependencies using command-line using `pip install altanalyze`. To invoke the AltAnalyze GUI type `altanalyze` and return on the command-line. AltAnalyze can also be run from source-code (`python AltAnalyze.py`) but requires numerous dependencies (the program will notify you which dependencies are missing when run). 
 
 ## AltAnalyze Graphical Interface Options
 
@@ -197,6 +211,24 @@ For detailed examples, flag descriptions, default values and associated informat
 ```javascript
 python AltAnalyze.py --species Mm --update Official --version EnsMart62
   --additional all
+```
+
+### Analyzing RNA-Seq files – FASTQ file directory using ICGS Population Discovery
+
+```javascript
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm 
+  --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 
+  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
+  --expname "Mm_HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
+```
+
+### Analyzing RNA-Seq files – BAM file directory using ICGS Population Discovery
+
+```javascript
+python AltAnalyze.py --runICGS yes --platform "RNASeq" --species Mm 
+  --column_method hopach --rho 0.4 --ExpressionCutoff 1 --FoldDiff 4 
+  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
+  --expname "Mm_HSCs" --bedDir "C:/FASTQ_Files/"
 ```
 
 ### Analyzing CEL files - Affymetrix 3’ array using default options and GO-Elite
