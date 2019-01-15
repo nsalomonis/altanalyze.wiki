@@ -1,4 +1,4 @@
-<img src="/images/logo.gif" width="400"/>
+<img src="../images/logo.gif" width="400"/>
 
 # What is AltAnalyze?
 
