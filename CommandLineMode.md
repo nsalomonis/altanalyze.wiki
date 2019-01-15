@@ -10,9 +10,10 @@ The command-line can be run from the source code or OS-specific binaries. The bi
 
 When running with OS-specific binaries of AltAnalyze directly call the binary files themselves:
 
-  * Windows OS _**` AltAnalyze.exe `**_
-  * Mac OS X _**` AltAnalyze.app/Contents/MacOS/AltAnalyze `**_
-  * Python source code _**` python AltAnalyze.py `**_
+  * Windows OS **` AltAnalyze.exe `**
+  * Mac OS X **` AltAnalyze.app/Contents/MacOS/AltAnalyze `**
+  * PiPy (pip) installed **`altanalyze `** or **`AltAnalyze `**
+  * Python source code **` python AltAnalyze.py `**
 
 ### Example Options ###
 
