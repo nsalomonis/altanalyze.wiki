@@ -20,3 +20,6 @@ Notes:
 ### Running AltAnalyze
 
 **Graphical User Interface**: type `altanalyze` and return on the command-prompt
+
+**Command-line Arguments**: type `altanalyze` followed by appropriate [command-line arguments](CommandLineMode). Example:
+`altanalyze --update Official --species Sc --platform RNASeq --version EnsMart72`
