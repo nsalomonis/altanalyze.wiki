@@ -6,7 +6,7 @@ site_description: Documentation for AltAnalayze
 repo_url: https://github.com/nsalomonis/altanalyze/wiki
 docs_dir: 'docs'
 
-nav:
+pages:
 - Home: 'index.md'
 - About Us: 'AboutUs.md'
 - Contact Information: 'ContactUs.md'
