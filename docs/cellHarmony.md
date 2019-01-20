@@ -63,7 +63,7 @@ See the precomputed-results folder which contains examples. The final results of
 An introduction to running AltAnalyze on the command-line can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). The command-line can be run using the PyPi version (call `altanalyze`), source code (call `AltAnalyze.py`) or from the GUI code (call `./AltAnalyze.app/Contents/MacOS/AltAnalyze`). Prior to running AltAnalyze make sure you install the latest species database (e.g., python AltAnalyze.py --update Official --species Mm --platform RNASeq --version 72). Examples of running ICGS using different single-cell platforms and options can be found in the above introductory link. To produce equivalent ICGS results using the DemoData (normalized expression text file):
 
 ```javascript
-python AltAnalyze.py --runICGS yes --platform RNASeq --species Mm --rho 0.4 --excludeCellCycle conservative --expdir /Users/altanalyze/DemoData/cellHarmony/reference/ExpressionInput/exp.Mm-BoneMarrow_scRNASeq.txt --output /Users/altanalyze/DemoData/cellHarmony/reference
+altanalyze --runICGS yes --platform RNASeq --species Mm --rho 0.4 --excludeCellCycle conservative --expdir /Users/altanalyze/DemoData/cellHarmony/reference/ExpressionInput/exp.Mm-BoneMarrow_scRNASeq.txt --output /Users/altanalyze/DemoData/cellHarmony/reference
 ```
 
 Once ICGS is run, you can simply run cellHarmony with the below command:
