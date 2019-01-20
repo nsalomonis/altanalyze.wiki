@@ -60,7 +60,7 @@ See the precomputed-results folder which contains examples. The final results of
 
 ## Running cellHarmony Through the command-line ##
 
-An introduction to running AltAnalyze on the command-line can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). Prior to running AltAnalyze make sure you install the latest species database (e.g., python AltAnalyze.py --update Official --species Mm --platform RNASeq --version 72). Examples of running ICGS using different single-cell platforms and options can be found in the above introductory link. To produce equivalent ICGS results using the DemoData (normalized expression text file):
+An introduction to running AltAnalyze on the command-line can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). The command-line can be run using the PyPi version (call `altanalyze`), source code (call `AltAnalyze.py`) or from the GUI code (call `./AltAnalyze.app/Contents/MacOS/AltAnalyze`). Prior to running AltAnalyze make sure you install the latest species database (e.g., python AltAnalyze.py --update Official --species Mm --platform RNASeq --version 72). Examples of running ICGS using different single-cell platforms and options can be found in the above introductory link. To produce equivalent ICGS results using the DemoData (normalized expression text file):
 
 ```javascript
 python AltAnalyze.py --runICGS yes --platform RNASeq --species Mm --rho 0.4 --excludeCellCycle conservative --expdir /Users/altanalyze/DemoData/cellHarmony/reference/ExpressionInput/exp.Mm-BoneMarrow_scRNASeq.txt --output /Users/altanalyze/DemoData/cellHarmony/reference
@@ -69,13 +69,13 @@ python AltAnalyze.py --runICGS yes --platform RNASeq --species Mm --rho 0.4 --ex
 Once ICGS is run, you can simply run cellHarmony with the below command:
 
 ```javascript
-python AltAnalyze.py --cellHarmony yes --input /Users/altanalyze/DemoData/cellHarmony/input/AML.txt --reference /Users/altanalyze/DemoData/cellHarmony/reference/ICGS/Clustering-exp.Mm-BoneMarrow_scRNASeq.txt  --platform "RNASeq" --species Mm --correlationCutoff 0.4 --referenceType centroid --fold 2 --pval 0.05 --adjp True --performDiffExp True
+altanalyze --cellHarmony yes --input /Users/altanalyze/DemoData/cellHarmony/input/AML.txt --reference /Users/altanalyze/DemoData/cellHarmony/reference/ICGS/Clustering-exp.Mm-BoneMarrow_scRNASeq.txt  --platform "RNASeq" --species Mm --correlationCutoff 0.4 --referenceType centroid --fold 2 --pval 0.05 --adjp True --performDiffExp True
 ```
 
 See the above graphical user interface description for results file and visualization. To re-generate the heatmaps, the user can run these commands through the command-line as such:
 
 ```javascript
-python AltAnalyze.py --image hierarchical --platform "RNASeq" --species Mm 
+altanalyze --image hierarchical --platform "RNASeq" --species Mm 
   --row_method None --column_method None --color_gradient yellow_black_blue
   --GeneSetSelection BioMarkers --display False --contrast 5 --normalization median
   --input "/ExpressionInput/Guide3_exp.isogenic-mutation-ReOrdered.txt"
