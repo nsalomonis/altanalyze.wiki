@@ -1,16 +1,32 @@
 ## ICGS: Unsupervised Single-Cell Population Identification ##
 
-### Iterative Clustering and Guide-gene Selection (ICGS) ###
+### Iterative Clustering and Guide-gene Selection (ICGS) version 2.0 ###
 
-ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. ([**Figure 1**](ICGS#figure-1)).
+ICGS2 is a new computational approach that can resolve rare and transitional populations in single-cell (scRNA-Seq) datasets. A preprint manuscript describing ICGS2 will be available soon on bioRxiv and a video tutorial on ICGS2 and cellHarmony is available [here](https://youtu.be/mRiGIz-zV80). Sample data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/ICGS folder along with instructions. ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. ([**Figure 1**](ICGS#figure-1)).
 
 ### Figure 1
 ![](images/ICGS.png)
 
+The software ICGS2 has been developed as part of an open-source python toolkit, AltAnalyze, with a complete documentation of its use, algorithms and optional user-defined parameters (https://altanalyze.readthedocs.io/en/latest/). ICGS2 identifies cell clusters through a five-step process: 1) PageRank-Down-sampling (optional), 2) feature selection-ICGS2, 3) dimension reduction and clustering (sparse-NMF), 4) cluster refinement (MarkerFinder algorithm), and 5) cluster re-assignments (SVM). 
+
+ICGS2 performs the following steps:
+1.	Performs down-sampling using PageRank to reduce the number of cells to be analyzed by the downstream tools. For extremely large datasets (cells >25,000), Louvain clustering at minimum resolution is performed additionally to reduce the samples. This step is optional to improve speed of the approach.
+2.	Performs feature selection using the original version of ICGS to identify highly correlation gene modules. Generates several outputs including Guide1, Guide2 and Guide3 results.
+3.	Guide3 ICGS file is used to estimate k and supplied to SNMF. SNMF factorizes the matrix (Guide3 file) to generate a basis matrix W (dimensions, number of cells x number of k’s).
+4.	The W matrix generated is binarized i.e. 1 when the cell has the largest contribution to the rank and 0 otherwise.
+5.	Each rank (cell cluster) in the W binarized matrix is considered as a reference and MarkerFinder is performed to identify the top genes associated with these ranks.
+6.	Cluster fitness is performed to exclude cell clusters that do not have sufficient genes associated with it based on the fitness criteria.
+7.	Linear SVM is performed to to re-assign cells to cell clusters that satisfied the fitness criteria. Additionally, when down-sampling is performed, Linear SVM is used to assign the remaining cells to the identified clusters.
+
+Running ICGS2 Through the AltAnalyze Graphical Interface
+First, download the latest version of AltAnalyze from Github, PyPI (pip install AltAnalyze) or http://www.altanalyze.org. Install the appropriate species gene database when prompted. If starting with FASTQ or BAM files, see the main AltAnalyze documentation here.
+1.	Open AltAnalyze and proceed to the main menu. Select your species and platform for analysis.
+2.	Perform ICGS analysis on your query dataset as described here. 
+
 **Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
 ***
 
-To provide streamlined and automated analysis of single-cell datasets (without prior bioinformatics experiments), the Iterative Clustering and Guide-gene Selection (ICGS) algorithm was implemented as apart of the conventional AltAnalyze workflow in version 2.0.9. Associated source-code is provided with AltAnalyze (RNASeq module, singleCellRNASeqWorkflow function) ([**Figure 2**](ICGS#figure-2)). In addition to the algorithm details below, additional information is available on the AltAnalyze website and software documentation.
+To provide streamlined and automated analysis of single-cell datasets (without prior bioinformatics experiments), the Iterative Clustering and Guide-gene Selection (ICGS) algorithm was implemented as apart of the conventional AltAnalyze workflow in version 2.0.9. Associated source-code is provided with AltAnalyze (RNASeq module, singleCellRNASeqWorkflow function) ([**Figure 2**](ICGS#figure-2)). 
 
 ### Figure 2
 ![](images/ClusterResults.png)
@@ -18,7 +34,7 @@ To provide streamlined and automated analysis of single-cell datasets (without p
 **Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-gene identification and BioMarker enrichment analysis.
 ***
 
-### Software Algorithm ###
+### Core ICGS algoirthm Software Algorithm ###
 
 ICGS includes multiple options for filtering the expression data based on normalized gene values (e.g., TPM, FPKM), fold change, correlation thresholds for identifying the most coherent gene sets, clustering algorithms (e.g., HOPACH) and optional supervised clustering options using custom or established gene-sets, pathways or Ontology terms. Gene clusters containing multiple cell-cycle-annotated genes can be optionally excluded from the software graphical user interface. Results for each stage of clustering are stored and presented back to the user as a heatmap and HOPACH cluster sample. For the five separate heatmap results generated at each stage in the analysis, the user can select one of these for further analysis as pairwise group comparison between all possible HOPACH clusters using the default AltAnalyze gene and alternative splicing analysis workflows. While the ICGS analysis is being run, the software performs the following steps:
 
