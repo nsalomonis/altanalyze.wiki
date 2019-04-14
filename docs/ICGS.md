@@ -2,12 +2,11 @@
 
 ### Iterative Clustering and Guide-gene Selection (ICGS) version 2.0 ###
 
-ICGS2 is a new computational approach that can resolve rare and transitional populations in single-cell (scRNA-Seq) datasets. A preprint manuscript describing ICGS2 will be available soon on bioRxiv and a video tutorial on ICGS2 and cellHarmony is available [here](https://youtu.be/mRiGIz-zV80). Sample data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/ICGS folder along with instructions. ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. ([**Figure 1**](ICGS#figure-1)).
+ICGS2 is a new computational approach that can resolve rare and transitional populations in single-cell (scRNA-Seq) datasets. A preprint manuscript describing ICGS2 will be available soon on bioRxiv and a video tutorial on ICGS2 and cellHarmony is available [here](https://youtu.be/mRiGIz-zV80). Sample data for analysis can be found in the latest version of AltAnalyze (version >=2.1.2) in the DemoData/ICGS folder along with instructions. ICGS is a multi-step algorithm in AltAnalyze which applies intra-gene correlation and hybrid clustering to uniquely resolve novel transcriptionally coherent cell populations. 
 
-### Figure 1
-![](images/ICGS.png)
+The software ICGS2 has been developed as part of an open-source python toolkit, AltAnalyze, with a complete documentation of its use, algorithms and optional user-defined parameters (https://altanalyze.readthedocs.io/en/latest/). ICGS2 identifies cell clusters through a five-step process: 1) PageRank-Down-sampling (optional), 2) feature selection-ICGS2, 3) dimension reduction and clustering (sparse-NMF), 4) cluster refinement (MarkerFinder algorithm), and 5) cluster re-assignments (SVM).
 
-The software ICGS2 has been developed as part of an open-source python toolkit, AltAnalyze, with a complete documentation of its use, algorithms and optional user-defined parameters (https://altanalyze.readthedocs.io/en/latest/). ICGS2 identifies cell clusters through a five-step process: 1) PageRank-Down-sampling (optional), 2) feature selection-ICGS2, 3) dimension reduction and clustering (sparse-NMF), 4) cluster refinement (MarkerFinder algorithm), and 5) cluster re-assignments (SVM) ![Figure 2](http://altanalyze.org/ICGS/images/Fig.1.png). 
+![Figure 1](http://altanalyze.org/ICGS/images/Fig.1.png). 
 
 ICGS2 performs the following steps:
 1.	Performs down-sampling using PageRank to reduce the number of cells to be analyzed by the downstream tools. For extremely large datasets (cells >25,000), Louvain clustering at minimum resolution is performed additionally to reduce the samples. This step is optional to improve speed of the approach.
@@ -32,11 +31,8 @@ First, download the latest version of AltAnalyze from Github, PyPI (pip install 
 **Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
 ***
 
-### Core ICGS algorithm Software Algorithm ###
-**Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-gene identification and BioMarker enrichment analysis.
-***
-
 ### Core ICGS algorithm ###
+([**Figure 4**](ICGS#figure-4)).
 
 ICGS includes multiple options for filtering the expression data based on normalized gene values (e.g., TPM, FPKM), fold change, correlation thresholds for identifying the most coherent gene sets, clustering algorithms (e.g., HOPACH) and optional supervised clustering options using custom or established gene-sets, pathways or Ontology terms. Gene clusters containing multiple cell-cycle-annotated genes can be optionally excluded from the software graphical user interface. Results for each stage of clustering are stored and presented back to the user as a heatmap and HOPACH cluster sample. For the five separate heatmap results generated at each stage in the analysis, the user can select one of these for further analysis as pairwise group comparison between all possible HOPACH clusters using the default AltAnalyze gene and alternative splicing analysis workflows. While the ICGS analysis is being run, the software performs the following steps:
 
