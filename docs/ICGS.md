@@ -7,7 +7,7 @@ ICGS2 is a new computational approach that can resolve rare and transitional pop
 ### Figure 1
 ![](images/ICGS.png)
 
-The software ICGS2 has been developed as part of an open-source python toolkit, AltAnalyze, with a complete documentation of its use, algorithms and optional user-defined parameters (https://altanalyze.readthedocs.io/en/latest/). ICGS2 identifies cell clusters through a five-step process: 1) PageRank-Down-sampling (optional), 2) feature selection-ICGS2, 3) dimension reduction and clustering (sparse-NMF), 4) cluster refinement (MarkerFinder algorithm), and 5) cluster re-assignments (SVM). 
+The software ICGS2 has been developed as part of an open-source python toolkit, AltAnalyze, with a complete documentation of its use, algorithms and optional user-defined parameters (https://altanalyze.readthedocs.io/en/latest/). ICGS2 identifies cell clusters through a five-step process: 1) PageRank-Down-sampling (optional), 2) feature selection-ICGS2, 3) dimension reduction and clustering (sparse-NMF), 4) cluster refinement (MarkerFinder algorithm), and 5) cluster re-assignments (SVM) ![Figure 2](http://altanalyze.org/ICGS/images/Fig.1.png). 
 
 ICGS2 performs the following steps:
 1.	Performs down-sampling using PageRank to reduce the number of cells to be analyzed by the downstream tools. For extremely large datasets (cells >25,000), Louvain clustering at minimum resolution is performed additionally to reduce the samples. This step is optional to improve speed of the approach.
@@ -18,10 +18,16 @@ ICGS2 performs the following steps:
 6.	Cluster fitness is performed to exclude cell clusters that do not have sufficient genes associated with it based on the fitness criteria.
 7.	Linear SVM is performed to to re-assign cells to cell clusters that satisfied the fitness criteria. Additionally, when down-sampling is performed, Linear SVM is used to assign the remaining cells to the identified clusters.
 
-Running ICGS2 Through the AltAnalyze Graphical Interface
+**ICGS2 produces multiple outputs from its analysis**
+![Figure 3](http://altanalyze.org/ICGS/images/Fig.2.png)
+
+**Running ICGS2 Through the AltAnalyze Graphical Interface**
 First, download the latest version of AltAnalyze from Github, PyPI (pip install AltAnalyze) or http://www.altanalyze.org. Install the appropriate species gene database when prompted. If starting with FASTQ or BAM files, see the main AltAnalyze documentation here.
 1.	Open AltAnalyze and proceed to the main menu. Select your species and platform for analysis.
 2.	Perform ICGS analysis on your query dataset as described here. 
+
+**Outputs of ICGS2**
+![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
 
 **Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
 ***
