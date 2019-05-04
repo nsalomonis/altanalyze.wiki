@@ -21,11 +21,12 @@ ICGS2 performs the following steps:
 ![Figure 3](http://altanalyze.org/ICGS/images/Fig.2.png)
 
 **Running ICGS2 Through the AltAnalyze Graphical Interface**
-First, download the latest version of AltAnalyze from Github, PyPI (pip install AltAnalyze) or http://www.altanalyze.org. Install the appropriate species gene database when prompted. If starting with FASTQ or BAM files, see the main AltAnalyze documentation here.
-1.	Open AltAnalyze and proceed to the main menu. Select your species and platform for analysis.
-2.	Perform ICGS analysis on your query dataset as described here. 
+First, download either latest pre-compiled version of AltAnalyze from http://www.altanalyze.org or source code versions from PyPI (pip install AltAnalyze). Install the appropriate species gene database when prompted. Users can supply diverse input file formats including a normalized counts text files, 10x Genomics (h5 or mtx), FASTQ or BAM files. For FASTQ and BAM file inputs, each file must currently correspond to an individual cell library. An example video tutorial for processing these data is found [here](https://www.youtube.com/watch?v=mRiGIz-zV80). 
+### Steps
+1.	Open AltAnalyze and proceed to the main menu. Select your species and platform for analysis. For 10x Genomics h5 or mtx inputs, select **10X Genomics aligned** from the **Select Platform** menu.
+2.	In the following **Select Analysis Methods** menu, select the top menu option to process raw data (**Process Chromium Matrix/Process RNA-seq reads**) or a pre-processed normalized expression matrix (**Process Expression file**). Note, if beginning with a text file containing counts (csv, tsv, or text), this file can be column normalized for total counts per cell using the AltAnalyze script import_scripts/CountsNormalize.py as: python CountsNormalize.py --i "/users/Bill/wt_counts.txt".
 
-**Outputs of ICGS2**
+**Cell-Type Predictions and Heatmap Output of ICGS2**
 ![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
 
 **Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
