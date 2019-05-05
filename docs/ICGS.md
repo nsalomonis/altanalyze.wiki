@@ -20,11 +20,33 @@ ICGS2 performs the following steps:
 **ICGS2 produces multiple outputs from its analysis**
 ![Figure 3](http://altanalyze.org/ICGS/images/Fig.2.png)
 
-**Running ICGS2 Through the AltAnalyze Graphical Interface**
-First, download either latest pre-compiled version of AltAnalyze from http://www.altanalyze.org or source code versions from PyPI (pip install AltAnalyze). Install the appropriate species gene database when prompted. Users can supply diverse input file formats including a normalized counts text files, 10x Genomics (h5 or mtx), FASTQ or BAM files. For FASTQ and BAM file inputs, each file must currently correspond to an individual cell library. An example video tutorial for processing these data is found [here](https://www.youtube.com/watch?v=mRiGIz-zV80). 
+**Running ICGS2 through the AltAnalyze Graphical Interface**
+First, download either latest pre-compiled version of AltAnalyze from http://www.altanalyze.org or source code versions from PyPI (pip install AltAnalyze). Install the appropriate species gene database when prompted. ICGS should be run with HOPACH clustering. The R library HOPACH will be automatically installed by AltAnalyze (except when the user does not have administrative privileges) when R is already installed on the computer ([https://cran.r-project.org/](https://cran.r-project.org/)). Users can supply diverse input file formats including a normalized counts text files, 10x Genomics (h5 or mtx), FASTQ or BAM files. For FASTQ and BAM file inputs, each file must currently correspond to an individual cell library. An example video tutorial for processing these data is found [here](https://www.youtube.com/watch?v=mRiGIz-zV80). 
 ### Steps
-1.	Open AltAnalyze and proceed to the main menu. Select your species and platform for analysis. For 10x Genomics h5 or mtx inputs, select **10X Genomics aligned** from the **Select Platform** menu.
-2.	In the following **Select Analysis Methods** menu, select the top menu option to process raw data (**Process Chromium Matrix/Process RNA-seq reads**) or a pre-processed normalized expression matrix (**Process Expression file**). Note, if beginning with a text file containing counts (csv, tsv, or text), this file can be column normalized for total counts per cell using the AltAnalyze script import_scripts/CountsNormalize.py as: python CountsNormalize.py --i "/users/Bill/wt_counts.txt".
+1.	Open AltAnalyze and proceed to the main menu. AltAnalyze can be run from the pre-compiled binary file (double-click) or from the command-line when installed through PyPI (type **AltAnalyze** in the terminal). Select your species and platform for analysis. For 10x Genomics h5 or mtx inputs, select **10X Genomics aligned** from the **Select Platform** menu.
+2.	In the following **Select Analysis Methods** menu, select the top menu option to process raw data (**Process Chromium Matrix/Process RNA-seq reads**) or a pre-processed normalized expression matrix (**Process Expression file**). Note, if beginning with a text file containing counts (csv, tsv, or text), this file can be column normalized for total counts per cell using the AltAnalyze script import_scripts/CountsNormalize.py as: python CountsNormalize.py --i "/users/data/wt_counts.txt".
+3.	In the subsequent menu, select the input file (text, h5, mtx) as prompted or directory of input BAM or FASTQ files, along with the directory in which you want the analysis results saved to. After selecting continue, the program my lag for a moment, as it copies necessary input files to the output directory.
+4.	In the following two menus, the user can accept the default options or customize. These impact the stringency of post-ICGS2 analyses (optional), including pathway analyses and differential expression analyses comparing adjacent cell populations. 
+5.	In the **Assign files to a Group Annotation** menu, select the option **Run de novo cluster prediction (ICGS) to discover groups**. 
+6.	In the ICGS Main Menu, accept the default options (recommended) or modify as desired. The software begins with a low correlation cutoff and dynamically adjusts as needed (increases when initial correlated genes are >5000). Options that most significantly impact downstream cluster prediction are:
+  * Select the column clustering metric (cosine and euclidean recommended)
+  * (optional) Eliminate cell cycle effects (select conservative to exclude)
+  * (optional) number of user-defined ICGS cluster (k). By default, the program will determine automatically.
+7.	Once run, the final ICGS clustering results will be displayed. The final results will can be found in the folder ICGS-NMF and secondary results in the folder ICGS. These include cell to cluster notations, UMAP plots, marker gene heatmaps and cluster marker genes.
+
+**Running ICGS2 through the AltAnalyze Command**
+Install AltAnalyze through PyPI:
+`pip install altanalyze`
+
+Install the appropriate species database:
+`AltAnalyze --species Hs --update Official --version EnsMart72 --additional all`
+
+Run ICGS:
+```javascript
+AltAnalyze --runICGS yes --platform RNASeq --species Hs --removeOutliers yes --excludeCellCycle conservative --ChromiumSparseMatrix tests/demo_data/10X/input/filter_matrix.h5 --expname cancer --output /tests/demo_data/FASTQ/output/ --downsample 2500
+```
+
+Additional examples Can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode).
 
 **Cell-Type Predictions and Heatmap Output of ICGS2**
 ![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
