@@ -29,17 +29,21 @@ First, download either latest pre-compiled version of AltAnalyze from http://www
 4.	In the following two menus, the user can accept the default options or customize. These impact the stringency of post-ICGS2 analyses (optional), including pathway analyses and differential expression analyses comparing adjacent cell populations. 
 5.	In the **Assign files to a Group Annotation** menu, select the option **Run de novo cluster prediction (ICGS) to discover groups**. 
 6.	In the ICGS Main Menu, accept the default options (recommended) or modify as desired. The software begins with a low correlation cutoff and dynamically adjusts as needed (increases when initial correlated genes are >5000). Options that most significantly impact downstream cluster prediction are:
-  * Select the column clustering metric (cosine and euclidean recommended)
-  * (optional) Eliminate cell cycle effects (select conservative to exclude)
-  * (optional) number of user-defined ICGS cluster (k). By default, the program will determine automatically.
+	* Select the column clustering metric (cosine and euclidean recommended)
+	* (optional) Eliminate cell cycle effects (select conservative to exclude)
+	* (optional) number of user-defined ICGS cluster (k). By default, the program will determine automatically.
 7.	Once run, the final ICGS clustering results will be displayed. The final results will can be found in the folder ICGS-NMF and secondary results in the folder ICGS. These include cell to cluster notations, UMAP plots, marker gene heatmaps and cluster marker genes.
 
 **Running ICGS2 through the AltAnalyze Command**
 Install AltAnalyze through PyPI:
-`pip install altanalyze`
+```javascript
+pip install altanalyze
+```
 
 Install the appropriate species database:
-`AltAnalyze --species Hs --update Official --version EnsMart72 --additional all`
+```javascript
+AltAnalyze --species Hs --update Official --version EnsMart72 --additional all
+```
 
 Run ICGS:
 ```javascript
@@ -47,6 +51,8 @@ AltAnalyze --runICGS yes --platform RNASeq --species Hs --removeOutliers yes --e
 ```
 
 Additional examples Can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode).
+
+
 
 **Cell-Type Predictions and Heatmap Output of ICGS2**
 ![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
