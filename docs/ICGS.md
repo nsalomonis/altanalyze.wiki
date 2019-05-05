@@ -34,6 +34,9 @@ First, download either latest pre-compiled version of AltAnalyze from http://www
 	* (optional) number of user-defined ICGS cluster (k). By default, the program will determine automatically.
 7.	Once run, the final ICGS clustering results will be displayed. The final results will can be found in the folder ICGS-NMF and secondary results in the folder ICGS. These include cell to cluster notations, UMAP plots, marker gene heatmaps and cluster marker genes.
 
+**Cell-Type Predictions and Heatmap Output of ICGS2**
+![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
+
 **Running ICGS2 through the AltAnalyze Command**
 Install AltAnalyze through PyPI:
 ```javascript
@@ -52,16 +55,10 @@ AltAnalyze --runICGS yes --platform RNASeq --species Hs --removeOutliers yes --e
 
 Additional examples Can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode).
 
-
-
 **Cell-Type Predictions and Heatmap Output of ICGS2**
 ![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
 
-**Single cell expression clustering via guide-gene analysis:** Parameters, PCA stored derived gene-set, positive, top correlated genes (rho>0.4) with guide-identification and BioMarker enrichment analysis.
-***
-
 ### Core ICGS algorithm ###
-([**Figure 4**](ICGS#figure-4)).
 
 ICGS includes multiple options for filtering the expression data based on normalized gene values (e.g., TPM, FPKM), fold change, correlation thresholds for identifying the most coherent gene sets, clustering algorithms (e.g., HOPACH) and optional supervised clustering options using custom or established gene-sets, pathways or Ontology terms. Gene clusters containing multiple cell-cycle-annotated genes can be optionally excluded from the software graphical user interface. Results for each stage of clustering are stored and presented back to the user as a heatmap and HOPACH cluster sample. For the five separate heatmap results generated at each stage in the analysis, the user can select one of these for further analysis as pairwise group comparison between all possible HOPACH clusters using the default AltAnalyze gene and alternative splicing analysis workflows. While the ICGS analysis is being run, the software performs the following steps:
 
