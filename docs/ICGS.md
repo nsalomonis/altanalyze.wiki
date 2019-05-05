@@ -52,8 +52,6 @@ AltAnalyze --runICGS yes --platform RNASeq --species Hs --removeOutliers yes --e
 
 Additional examples Can be found [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode).
 
-**Cell-Type Predictions and Heatmap Output of ICGS2**
-![Figure 4](http://altanalyze.org/ICGS/images/Fig.3.png)
 
 ### Core ICGS algorithm ###
 
