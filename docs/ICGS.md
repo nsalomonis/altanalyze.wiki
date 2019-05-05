@@ -17,9 +17,6 @@ ICGS2 performs the following steps:
 6.	Cluster fitness is performed to exclude cell clusters that do not have sufficient genes associated with it based on the fitness criteria.
 7.	Linear SVM is performed to to re-assign cells to cell clusters that satisfied the fitness criteria. Additionally, when down-sampling is performed, Linear SVM is used to assign the remaining cells to the identified clusters.
 
-**ICGS2 produces multiple outputs from its analysis**
-![Figure 3](http://altanalyze.org/ICGS/images/Fig.2.png)
-
 **Running ICGS2 through the AltAnalyze Graphical Interface**
 First, download either latest pre-compiled version of AltAnalyze from http://www.altanalyze.org or source code versions from PyPI (pip install AltAnalyze). Install the appropriate species gene database when prompted. ICGS should be run with HOPACH clustering. The R library HOPACH will be automatically installed by AltAnalyze (except when the user does not have administrative privileges) when R is already installed on the computer ([https://cran.r-project.org/](https://cran.r-project.org/)). Users can supply diverse input file formats including a normalized counts text files, 10x Genomics (h5 or mtx), FASTQ or BAM files. For FASTQ and BAM file inputs, each file must currently correspond to an individual cell library. An example video tutorial for processing these data is found [here](https://www.youtube.com/watch?v=mRiGIz-zV80). 
 ### Steps
