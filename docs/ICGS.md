@@ -32,7 +32,7 @@ First, download either latest pre-compiled version of AltAnalyze from http://www
 7.	Once run, the final ICGS clustering results will be displayed. The final results will can be found in the folder ICGS-NMF and secondary results in the folder ICGS. These include cell to cluster notations, UMAP plots, marker gene heatmaps and cluster marker genes.
 
 **Cell-Type Predictions and Heatmap Output of ICGS2**
-![Figure 4](http://altanalyze.org/ICGS/images/Fig.3b.png)
+![Figure 4](http://altanalyze.org/ICGS/images/Fig3.png)
 
 **Running ICGS2 through the AltAnalyze Command**
 Install AltAnalyze through PyPI:
