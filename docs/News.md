@@ -2,10 +2,39 @@
 
 Proceed [here](UpdateHistory) for detailed software version update information.
 
+## 5-17-20 ##
+The latest version of AltAnalyze (version 2.1.4) includes multiple significant enhancements for existing splicing, single-cell and 
+
+* Improved heatmap displays (lines delineating clusters, cluster labels above the clusters, higher resolution interactive display on Mac).
+* Additional flexibility for ICGS version 2.0 options (release version) - including variable downsampling of cells (--downsample 5000), number of variable genes for pagerank downsampling (--numVarGenes 1000) and quality control filtering of cell barcodes (--numGenesExp 200).
+* Optimized UMAP/t-SNE displays (up-to-10x faster results, embedded cluster number/name display)
+* Expanded single-cell gene database for automated cell-type prediction (UMAP display of predicted cell-types with ICGS2), significant cellHarmony updates (support for pre-aligned data [Seurat3, ICGS2, etc]
+* Duplicate cellID handling in cellHarmony (same cell barcode found in the compared datasets).
+* Support for non-normalized counts data (counts normalize option) 
+* Alternative options for kallisto FASTQ file analysis (bug fixes, support for non-standard transcriptomes)
+* Updated PyPI installer (pip install altanalyze)
+
+## 3-24-20 ##
+The latest iteration of Iterative Clustering and Guide-gene Selection (ICGS 2.0) has been published online in Bioinformatics. To cite ICGS version 2.0: 
+Venkatasubramanian M, Chetal K, Schnell D, Atluri G, Salomonis N. Bioinformatics. 2020 Mar 24. [Resolving single-cell heterogeneity from hundreds of thousands of cells through sequential hybrid clustering and NMF](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btaa201/5811229).  pii: btaa201.
+
+## 12-2-19 ##
+A new publication describing the AltAnalyze accessory software cellHarmony is now online at Nucleic Acids Research. To cite: 
+DePasquale EAK, Schnell D, Dexheimer P, Ferchen K, Hay S, Chetal K, Valiente-Alandí Í, Blaxall BC, Grimes HL, Salomonis N. [cellHarmony: cell-level matching and holistic comparison of single-cell transcriptomes](https://academic.oup.com/nar/article/47/21/e138/5569987). Nucleic Acids Res. 2019 Dec 2;47(21):e138.
+
+## 4-16-19 ##
+The latest version of AltAnalyze (version 2.1.3) includes multiple updates for single-cell RNA-Seq and splicing analysis. 
+
+* Optimization of ICGS version 2.0 beta, optimized export of PDF files (higher-resolution) and improved default filtering options. 
+* Release version (1.0) of cellHarmony for the alignment and comparison of scRNA-Seq datasets. 
+* Improved program stability across different experimental designs and analysis options. 
+* Updated PyPI installation option (pip install altanalyze)
+Additional information for each of these functions can be found on the online documentation.
+
 ## 12-16-18 ##
 The latest version of AltAnalyze (version 2.1.2) includes multiple innovative new algorithms for RNA-Seq analysis. 
 
-* First, a new version of the software ICGS has been included, which supports the analysis of ultra-large scRNA-Seq datasets (>100,000 cells) on a desktop or laptop computer with improved cluster delineation (ICGS-NMF output). This includes the direct analysis of 10x Genomics matrix files produced from the software Cell Ranger. This version of ICGS performs intelligent downsampling using the Google PageRank algorithm and UMAP with louvain clustering for datasets of over 12,500 cells. 
+* First, a new version of the software ICGS has been included (ICGS version 2.0 alpha), which supports the analysis of ultra-large scRNA-Seq datasets (>100,000 cells) on a desktop or laptop computer with improved cluster delineation (ICGS-NMF output). This includes the direct analysis of 10x Genomics matrix files produced from the software Cell Ranger. This version of ICGS performs intelligent downsampling using the Google PageRank algorithm and UMAP with louvain clustering for datasets of over 12,500 cells. 
 * Improved support for t-SNE/UMAP visualization has been included to enable easy visualization of gene expression directly within prior produced plots. 
 * This version introduces the release version of the software cellHarmony for single-cell transcriptome matching and differential expression analysis between aligned clusters.
 * The release version of MultiPath-PSI, with improved accuracy for intron-retention detection and differential splicing analysis. 
