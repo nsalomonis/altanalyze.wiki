@@ -82,7 +82,7 @@ python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach
   --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ --runICGS yes
 ```
 
-_**Separate a custom UMAPs colored with for specific genes and restricted to cells from certain samples**_
+_**Separate custom UMAPs colored for specific genes and restricted to cells from certain samples**_
 
 ```javascript
 python AltAnalyze.py --image "UMAP" --plotType 2D --display False --species Mm --platform RNASeq --zscore no  --labels no --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --maskGroups "/Users/exp/ICGS-NMF/biological-replicates.txt" --genes "Gfi1 Irf8 Vwf" --reimportModelScores False --separateGenePlots yes
