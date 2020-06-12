@@ -78,8 +78,8 @@ _**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Popula
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
   --column_metric cosine --rho 0.2 --removeOutliers no --row_method hopach
   --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
-  --ChromiumSparseMatrix tests/demo_data/10X/input/hg19/matrix.mtx --expname cancer 
-  --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ --runICGS yes
+  --ChromiumSparseMatrix tests/demo_data/10X/input/filtered_feature_bc_matrix.h5 --expname cancer 
+  --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ --runICGS yes --downsample 5000 --numVarGenes 500 --numGenesExp 500
 ```
 
 _**Separate custom UMAPs colored for specific genes and restricted to cells from certain samples**_
