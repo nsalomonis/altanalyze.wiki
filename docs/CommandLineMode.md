@@ -55,10 +55,10 @@ _**Analyzing RNA-Seq files – TPM text file using ICGS Population Discovery**_
 
 ```javascript
 python AltAnalyze.py --platform RNASeq --species Mm --column_method hopach
-  --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --restrictBy protein_coding
+  --ExpressionCutoff 1 --FoldDiff 4 --SamplesDiffering 4 --rho 0.2 
   --excludeCellCycle conservative --removeOutliers no --row_method hopach
   --expdir tests/demo_data/Fluidigim_TPM/input/BoneMarrow-scRNASeq.txt
-  --output tests/demo_data/Fluidigim_TPM/output/ --rho 0.2
+  --output tests/demo_data/Fluidigim_TPM/output/ --restrictBy protein_coding
   --runICGS yes --expname BoneMarrow-scRNASeq --column_metric cosine
 ```
 
@@ -67,9 +67,9 @@ _**Analyzing RNA-Seq files – BAM file directory using ICGS Population Discover
 ```javascript
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
   --column_metric cosine --rho 0.2 --removeOutliers no --row_method hopach
-  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
+  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no
   --bedDir tests/demo_data/BAM/input/ --expname cancer --ExpressionCutoff 1 
-  --output /tests/demo_data/BAM/input/ --runICGS yes
+  --FoldDiff 4 --output /tests/demo_data/BAM/input/ --runICGS yes
 ```
 
 _**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Population Discovery**_
@@ -77,10 +77,10 @@ _**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Popula
 ```javascript
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
   --column_metric cosine --rho 0.2 --removeOutliers no --row_method hopach
-  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
+  --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no
   --ChromiumSparseMatrix tests/demo_data/10X/input/filtered_feature_bc_matrix.h5 
   --expname cancer --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ 
-  --runICGS yes
+  --FoldDiff 4 --runICGS yes
 ```
 
  * Other Options: 
@@ -104,9 +104,10 @@ python AltAnalyze.py --image "UMAP" --plotType 2D --display False --species Mm
 _**Create a custom Heatmap with enrichment of single-cell marker gene sets (BioMarkers)**_
 
 ```javascript
-python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False 
-  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient yellow_black_blue
-  --column_method None --row_method None --column_metric cosine --row_metric correlation 
+python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm  
+  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 
+  --display False --color_gradient yellow_black_blue --row_method None
+  --column_method None --column_metric cosine --row_metric correlation 
   --normalization median --clusterGOElite BioMarkers --justShowTheseIDs 
   "Hnrnpa2b1 Hnrnpc Rbm10 Sf3b1 Srsf10 Srsf7 Irf8"
 ```
@@ -114,10 +115,11 @@ python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --displ
 _**Create a custom Heatmap for genes corrrelated and anti-correlated to a target gene Prdm1**_
 
 ```javascript
-python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False 
-  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient 
-  yellow_black_blue --column_method None --row_method None --column_metric cosine 
-  --row_metric correlation --normalization median --genes "amplify Prdm1" --rho 0.3
+python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm
+  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5
+  --column_method None --row_method None --column_metric cosine
+  --color_gradient yellow_black_blue --row_metric correlation 
+  --normalization median --genes "amplify Prdm1" --rho 0.3
 ```
 
 ### Details ###
