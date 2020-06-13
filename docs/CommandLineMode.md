@@ -78,28 +78,46 @@ _**Analyzing RNA-Seq files – 10X Genomics Sparse Matrix file using ICGS Popula
 python AltAnalyze.py --platform RNASeq --species Hs --column_method hopach 
   --column_metric cosine --rho 0.2 --removeOutliers no --row_method hopach
   --SamplesDiffering 3 --restrictBy protein_coding --excludeCellCycle no --FoldDiff 4
-  --ChromiumSparseMatrix tests/demo_data/10X/input/filtered_feature_bc_matrix.h5 --expname cancer 
-  --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ --runICGS yes --downsample 5000 --numVarGenes 500 --numGenesExp 500 
+  --ChromiumSparseMatrix tests/demo_data/10X/input/filtered_feature_bc_matrix.h5 
+  --expname cancer --ExpressionCutoff 1 --output /tests/demo_data/FASTQ/output/ 
+  --runICGS yes
 ```
 
- * Other Options: --k 50 (increase the estimated number of ICGS predicted clusters for NMF)
+ * Other Options: 
+> --k 50 (increase the > estimated number of ICGS predicted clusters for NMF)
+
+> --downsample 5000 (increase/decrease the number of cells to downsample to [default=2500])
+
+> --numVarGenes 500 (increase/decrease the number of variable genes for downsampling [default=500])
+
+> --numGenesExp 500 (increase/decrease the number of genes/cell expressed for filtering [default=500])
 
 _**Separate custom UMAPs colored for specific genes and restricted to cells from certain samples**_
 
 ```javascript
-python AltAnalyze.py --image "UMAP" --plotType 2D --display False --species Mm --platform RNASeq --zscore no  --labels no --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --maskGroups "/Users/exp/ICGS-NMF/biological-replicates.txt" --genes "Gfi1 Irf8 Vwf" --reimportModelScores False --separateGenePlots yes
+python AltAnalyze.py --image "UMAP" --plotType 2D --display False --species Mm
+  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --platform RNASeq --zscore no
+  --labels no --maskGroups "/Users/exp/ICGS-NMF/biological-replicates.txt" 
+  --genes "Gfi1 Irf8 Vwf" --reimportModelScores False --separateGenePlots yes
 ```
 
 _**Create a custom Heatmap with enrichment of single-cell marker gene sets (BioMarkers)**_
 
 ```javascript
-python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient yellow_black_blue --column_method None --row_method None --column_metric cosine --row_metric correlation --normalization median --clusterGOElite BioMarkers --justShowTheseIDs "Hnrnpa2b1 Hnrnpc Rbm10 Sf3b1 Srsf10 Srsf7 Irf8"
+python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False 
+  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient yellow_black_blue
+  --column_method None --row_method None --column_metric cosine --row_metric correlation 
+  --normalization median --clusterGOElite BioMarkers --justShowTheseIDs 
+  "Hnrnpa2b1 Hnrnpc Rbm10 Sf3b1 Srsf10 Srsf7 Irf8"
 ```
 
 _**Create a custom Heatmap for genes corrrelated and anti-correlated to a target gene Prdm1**_
 
 ```javascript
-python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient yellow_black_blue --column_method None --row_method None --column_metric cosine --row_metric correlation --normalization median --genes "amplify Prdm1" --rho 0.3 --normalization median
+python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm --display False 
+  --input "/Users/exp/ICGS-NMF/exp.MarkerHeatmap.txt" --contrast 5 --color_gradient 
+  yellow_black_blue --column_method None --row_method None --column_metric cosine 
+  --row_metric correlation --normalization median --genes "amplify Prdm1" --rho 0.3
 ```
 
 ### Details ###
