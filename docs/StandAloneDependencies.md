@@ -2,10 +2,9 @@
 
 The compiled versions of AltAnalyze (Windows, Mac OSX and Ubuntu) should run immediately after extraction, however, the source code implementations may require additional Python modules installed. These are:
 
-  1. Required: Python version 2.3 or greater
+  1. Required: Python version 2.7 or greater
   1. Graphical User Interface requirement: Tkinter
-  1. WikiPathways API visualization: lxml
-  1. Faster Fisher Exact Test: Scipy
+  1. Statistical methods: Scipy, Sklearn, umap-learn, nimfa, numba, python-louvain, annoy, networkx
   1. Visualization output files: Matplotlib, Numpy, Scipy
   1. PNG viewing in the GUI: Python Imaging Library (PIL) ImageTk
   1. Statistical libraries for Combat: Patsy and Pandas
@@ -34,17 +33,23 @@ If python or tkinter is not installed, install Python 2.7 from [http://www.pytho
 Python and Tkinter are all that are needed for AltAnalyze to run, but other dependencies are required if you wish to visualize WikiPathways (suds, PIL), cluster or QC plots (Matplotlib, Numpy, Scipy) or speed up the Fisher Exact Test analysis (scipy). To install these, see the below instructions.
 
   1. **Install setuptools**: [http://pypi.python.org/pypi/setuptools/](http://pypi.python.org/pypi/setuptools/)
-  1. **Install suds**: `sudo easy_install suds`
-  1. **Install matplotlib**: `sudo easy_install matplotlib`
-  1. **Install numpy**: `sudo easy_install numpy`
-  1. **Install scipy**: `sudo easy_install scipy`
-  1. **Install Imagetk**: `easy_install --find-links http://www.pythonware.com/products/pil/ Imaging`
-  1. **Install patsy**: `sudo easy_install patsy`
-  1. **Install pandas**: `sudo easy_install pandas`
-  1. **Install fastcluster**: recommend install from source
+  1. **Install matplotlib**: `sudo pip install matplotlib`
+  1. **Install numpy**: `sudo pip install numpy`
+  1. **Install scipy**: `sudo pip install scipy`
+  1. **Install Imagetk**: `sudo pip install pillow`
+  1. **Install patsy**: `sudo pip install patsy` (only required for combat)
+  1. **Install pandas**: `sudo pip install pandas` (only required for combat)
+  1. **Install fastcluster**: `sudo pip install fastcluster`
+  1. **Install fastcluster**: `sudo pip install sklearn`
+  1. **Install fastcluster**: `sudo pip install umap-learn`
+  1. **Install fastcluster**: `sudo pip install nimfa`
+  1. **Install fastcluster**: `sudo pip install numba`
+  1. **Install fastcluster**: `sudo pip install python-louvain`
+  1. **Install fastcluster**: `sudo pip install annoy`
+  1. **Install fastcluster**: `sudo pip install networkx`
   1. **Install igraph**: recommend installer
   1. **Install cairo**: recommend install from source (see INSTALL file or [here](PotentialIntegration#igraph-directed-networks-with-arrows) for Windows users)
-  1. **Install ordereddict (Python 2.6 or below) :** `easy_install ordereddict`
+  1. **Install ordereddict:** `easy_install ordereddict`
 
 ### Instructions for Ubuntu ###
 
@@ -53,14 +58,19 @@ Adding support for python applications call Tk is particularly challenging on Ub
   1. _**Ensure all Ubuntu updates have been installed**_
   1. **Install Tkinter**: `apt-get install python-tk` _**(restart after)**_
   1. **Install setuptools**: `sudo apt-get install python-setuptools`
-  1. **Install suds**: `sudo easy_install suds`
   1. **Install matplotlib**: `sudo apt-get install python-matplotlib`
   1. **Install numpy**: `sudo apt-get install python-numpy`
   1. **Install scipy**: `sudo apt-get install python-scipy`
   1. **Install Imagetk**: `sudo apt-get install python-imaging python-imaging-tk`
-  1. **Install patsy**: `sudo easy_install patsy`
-  1. **Install pandas**: `sudo easy_install pandas`
-  1. **Install fastcluster**: `sudo easy_install fastcluster`
+  1. **Install patsy**: `sudo pip install patsy`
+  1. **Install pandas**: `sudo pip install pandas`
+  1. **Install fastcluster**: `sudo pip install sklearn`
+  1. **Install fastcluster**: `sudo pip install umap-learn`
+  1. **Install fastcluster**: `sudo pip install nimfa`
+  1. **Install fastcluster**: `sudo pip install numba`
+  1. **Install fastcluster**: `sudo pip install python-louvain`
+  1. **Install fastcluster**: `sudo pip install annoy`
+  1. **Install fastcluster**: `sudo pip install networkx`
 
 Note: Installing from source is necessary when `apt-get` or `easy_install` does not properly obtain all dependent libraries. To install from source use these commands:
 
