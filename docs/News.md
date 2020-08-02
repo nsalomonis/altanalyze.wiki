@@ -1,9 +1,10 @@
 # News and Updates #
 
-Proceed [here](UpdateHistory) for detailed software version update information.
+## 8-1-20 ##
+An update to the last version of AltAnalyze (version 2.1.4.2) includes bug fixes introduced by new feature additions in cellHarmony and additional feature additions for ICGS-NMF analysis (--markerPearsonCutoff). This version can be found on the (AltAnalyze website)[http://www.altanalyze.org].
 
 ## 5-17-20 ##
-The latest version of AltAnalyze (version 2.1.4) includes multiple significant enhancements for existing splicing, single-cell and 
+The latest version of AltAnalyze (version 2.1.4) includes multiple significant enhancements for existing splicing, single-cell and cellHarmony analyses.
 
 * Improved heatmap displays (lines delineating clusters, cluster labels above the clusters, higher resolution interactive display on Mac).
 * Additional flexibility for ICGS version 2.0 options (release version) - including variable downsampling of cells (--downsample 5000), number of variable genes for pagerank downsampling (--numVarGenes 1000) and quality control filtering of cell barcodes (--numGenesExp 200).
