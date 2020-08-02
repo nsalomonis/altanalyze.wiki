@@ -1,7 +1,7 @@
 # News and Updates #
 
 ## 8-1-20 ##
-An update to the last version of AltAnalyze (version 2.1.4.2) includes bug fixes introduced by new feature additions in cellHarmony and additional feature additions for ICGS-NMF analysis (--markerPearsonCutoff). This version can be found on the (AltAnalyze website)[http://www.altanalyze.org].
+An update to the last version of AltAnalyze (version 2.1.4.2) includes bug fixes introduced by new feature additions in cellHarmony and additional feature additions for ICGS-NMF analysis (--markerPearsonCutoff). This version can be found on the [AltAnalyze website](http://www.altanalyze.org).
 
 ## 5-17-20 ##
 The latest version of AltAnalyze (version 2.1.4) includes multiple significant enhancements for existing splicing, single-cell and cellHarmony analyses.
