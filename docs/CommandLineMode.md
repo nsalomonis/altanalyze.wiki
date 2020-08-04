@@ -39,7 +39,7 @@ _**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
 python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BAMFiles"
   --groupdir "C:/BAMFiles/groups.YourExperiment.txt"
   --compdir "C:/BAMFiles/comps.YourExperiment.txt" --output "C:/BAMFiles"
-  --expname "YourExperiment --runGOElite yes" --returnPathways all
+  --expname "YourExperiment" --runGOElite yes"
 ```
 
 _**Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite**_
@@ -48,7 +48,7 @@ _**Analyzing CEL files – Affymetrix 3’ array using default options and GO-El
 python AltAnalyze.py --species Mm --platform "3'array" --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.YourExperiment.txt"
   --compdir "C:/CELFiles/comps.YourExperiment.txt" --output "C:/CELFiles"
-  --expname "YourExperiment" --runGOElite yes --returnPathways all
+  --expname "YourExperiment" --runGOElite yes
 ```
 
 _**Analyzing RNA-Seq files – TPM text file using ICGS Population Discovery**_
