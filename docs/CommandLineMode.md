@@ -41,7 +41,8 @@ python AltAnalyze.py --platform "RNASeq" --species Mm
   --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
   --expname "HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
   --groupdir "C:/FASTQ_Files/groups.HSCs.txt" 
-  --compdir "C:/FASTQ_Files/comps.HSCs.txt"
+  --compdir "C:/FASTQ_Files/comps.HSCs.txt" --GEelitefold 1.5 
+  --GEelitepval 0.05 --GEeliteptype "adjp"
 ```
 
 _**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
