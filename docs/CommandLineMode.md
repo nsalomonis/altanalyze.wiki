@@ -40,7 +40,8 @@ python AltAnalyze.py --platform "RNASeq" --species Mm
   --column_method hopach --rho 0.2 --ExpressionCutoff 1 --FoldDiff 4 
   --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
   --expname "HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
-  --groupdir "C:/FASTQ_Files/groups.HSCs.txt" --compdir "C:/FASTQ_Files/comps.HSCs.txt"
+  --groupdir "C:/FASTQ_Files/groups.HSCs.txt" 
+  --compdir "C:/FASTQ_Files/comps.HSCs.txt"
 ```
 
 _**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
@@ -50,7 +51,7 @@ python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BAMFiles"
   --groupdir "C:/BAMFiles/groups.YourExperiment.txt"
   --compdir "C:/BAMFiles/comps.YourExperiment.txt" --output "C:/BAMFiles"
   --expname "YourExperiment" --runGOElite yes" --GEelitefold 1.5 
-  --GEelitepval 0.05 --GEeliteptype adjp
+  --GEelitepval 0.05 --GEeliteptype "adjp"
 ```
 
 _**Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite**_
