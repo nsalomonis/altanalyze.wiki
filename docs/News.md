@@ -1,5 +1,8 @@
 # News and Updates #
 
+## 1-14-21 ##
+An update to the last version of AltAnalyze (version 2.1.4.3) includes bug fixes introduced by new features that enable: 1) combined analysis of any number of desired scRNA-Seq input files in a directory (e.g., h5, mtx, txt), 2) miscellaneous bug fixes in cellHarmony, 3) options for producing exon.bed files from BAM files (faster without them), 4) GUI and CLI options to select a prior cell/sample coordinate file for UMAP/t-SNE plots and option to selectively view UMAP cells based on restricted sample groups (http://www.altanalyze.org).
+
 ## 8-1-20 ##
 An update to the last version of AltAnalyze (version 2.1.4.2) includes bug fixes introduced by new feature additions in cellHarmony and additional feature additions for ICGS-NMF analysis (--markerPearsonCutoff). This version can be found on the [AltAnalyze website](http://www.altanalyze.org).
 
