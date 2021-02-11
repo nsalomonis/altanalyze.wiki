@@ -1,5 +1,8 @@
 # News and Updates #
 
+## 2-11-21 ##
+Interim updates: As a note to AltAnalyze users, we are working to add significant improvements to AltAnalyze which we expect to be released soon. These include new visualization methods for scRNA-Seq (SPRING plots) and updated WikiPathways visualization that no longer rely on outdated web services. Please contact us for questions and suggestions ([altanalyze@gmail.com](altanalyze@gmail.com)).
+
 ## 1-14-21 ##
 An update to the last version of AltAnalyze (version 2.1.4.3) includes bug fixes introduced by new features that enable: 1) combined analysis of any number of desired scRNA-Seq input files in a directory (e.g., h5, mtx, txt), 2) miscellaneous bug fixes in cellHarmony, 3) options for producing exon.bed files from BAM files (faster without them), 4) GUI and CLI options to select a prior cell/sample coordinate file for UMAP/t-SNE plots and option to selectively view UMAP cells based on restricted sample groups (http://www.altanalyze.org).
 
