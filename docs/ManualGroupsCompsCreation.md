@@ -6,7 +6,7 @@ Two other files, besides expression are also required by AltAnalyze to instruct 
 
 The below example is with Affymetrix CEL files, but the same format applies to using .bed or .tab files (RNASeq). To make the groups file outside of AltAnalyze:
 
-## Starting from CEL Files: ##
+## Starting from array or RNA-Seq Files: ##
 
   * Open AltAnalyze, proceed to analyze CEL files and decide on a name for your dataset. Remember this name or copy it, as it will be needed later.
   * Proceed to the next window and QUIT AltAnalyze.
