@@ -114,6 +114,16 @@ python AltAnalyze.py --image "UMAP" --plotType 2D --display False --species Mm
   --genes "Gfi1 Irf8 Vwf" --reimportModelScores False --separateGenePlots yes
 ```
 
+_**Cluster and expression file to produce a heatmap with a groups file**_
+
+```javascript
+python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm
+  --input "/Users/exp/exp.cancer_genes.txt" --contrast 5
+  --column_method ward --row_method ward --column_metric cosine
+  --color_gradient yellow_black_blue --row_metric correlation 
+  --normalization median
+```
+
 _**Create a custom Heatmap with enrichment of single-cell marker gene sets (BioMarkers)**_
 
 ```javascript
@@ -125,7 +135,7 @@ python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm
   "Hnrnpa2b1 Hnrnpc Rbm10 Sf3b1 Srsf10 Srsf7 Irf8"
 ```
 
-_**Create a custom Heatmap for genes corrrelated and anti-correlated to a target gene Prdm1**_
+_**Create a custom Heatmap for genes correlated and anti-correlated to a target gene Prdm1**_
 
 ```javascript
 python AltAnalyze.py --image hierarchical --platform RNASeq --species Mm
