@@ -65,6 +65,7 @@ EOF
 ```
 
 _**Create Sample Groups and Comparison Files**_
+
 See the instructions [here](ManualGroupsCompsCreation). These must have consistent names with the expname noted below (groups. and comps.). Ideally, these should be stored in the same directory as the BAM files to allow for automated SashimiPlot creation
 
 _**Perform Differential Gene and Splicing Analyses**_
