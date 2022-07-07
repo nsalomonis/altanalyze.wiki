@@ -82,12 +82,24 @@ cat <<EOF
 module load python/2.7.5
 module load R
 
-python /data/AltAnalyze/AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BEDFiles"
+python /data/AltAnalyze/AltAnalyze.py --species Hs --platform RNASeq --bedDir "/data/experiment/"
   --groupdir "/data/experiment/groups.TumorsAndControls.txt"
   --compdir "/data/experiment/comps.TumorsAndControls.txt" --output "/data/experiment"
   --expname "TumorsAndControls" --GEelitefold 1.5 --GEelitepval 0.05 --GEeliteptype "adjp"
   --multiProcessing yes
 
-### run as: ./AltAnalyze.sh | bsub
+### Run as: ./AltAnalyze.sh | bsub
 ```
+
+The primary outputs of AltAnalyze will contain:
+  1. Gene expression quantification as gene-level junction RPKMs (ExpressionInput/exp.TumorsAndControls-steady-state.txt)
+  2. Junction-level counts (ExpressionInput/counts.TumorsAndControls.txt)
+  3. Differential expression analysis results (ExpressionOutput/DATASET-TumorsAndControls.txt)
+  4. Gene-set and pathway enrichment results (GO-Elite) (GO-Elite)
+  5. Transcriptional regulatory networks (GO-Elite/regulated/networks)
+  6. Alternative splicing PSI values (AltResults/AlternativeOutput/Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt)
+  7. Differential splicing results (AltResults/AlternativeOutput/Events-dPSI_0.1_rawp)
+  8. MarkerGenes (DataPlots/MarkerFinder)
+  9. QC results (DataPlots)
+  10. SashimiPlots (SashimiPlots)
 
