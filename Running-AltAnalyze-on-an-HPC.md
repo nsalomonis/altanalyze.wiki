@@ -3,6 +3,7 @@
 To run AltAnalyze from command-line, you will need to have installed AltAnalyze and make sure the source code is in the AltAnalyze program main directory. If you have downloaded the python-source code or Linux version, this will be the case, otherwise, you will need to copy the contents of the folder "Source\_code" to the parent AltAnalyze directory. Before supplying the command-line argument to this program, you will need to open a command prompt and change to the directory with the AltAnalyze source code. The below instructions are designed for an LSF cluster.
 
 _**Generate BAM files from FASTQ files using STAR - ideally with strand predictions**_
+
 Run the below or similar (for i in *_read1_*.fastq.gz; do ./STARhg38.sh $i | bsub; done)
 
 ```javascript
