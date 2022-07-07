@@ -91,7 +91,8 @@ python /data/AltAnalyze/AltAnalyze.py --species Hs --platform RNASeq --bedDir "/
 ### Run as: ./AltAnalyze.sh | bsub
 ```
 
-The primary outputs of AltAnalyze will contain:
+**The primary outputs of AltAnalyze will contain:**
+
   1. Gene expression quantification as gene-level junction RPKMs (ExpressionInput/exp.TumorsAndControls-steady-state.txt)
   2. Junction-level counts (ExpressionInput/counts.TumorsAndControls.txt)
   3. Differential expression analysis results (ExpressionOutput/DATASET-TumorsAndControls.txt)
