@@ -32,8 +32,7 @@ _**Downloading and installing a species specific database (human)**_
 
 ```javascript
 module load python/2.7.5
-python AltAnalyze.py --species Hs --update Official --version EnsMart100 
---additional all
+python AltAnalyze.py --species Hs --update Official --version EnsMart100 --additional all
 ```
 
 _**Exporting a Junction and Intron BED reference file for BedTools**_
