@@ -82,11 +82,7 @@ cat <<EOF
 module load python/2.7.5
 module load R
 
-python /data/AltAnalyze/AltAnalyze.py --species Hs --platform RNASeq --bedDir "/data/experiment/"
-  --groupdir "/data/experiment/groups.TumorsAndControls.txt"
-  --compdir "/data/experiment/comps.TumorsAndControls.txt" --output "/data/experiment"
-  --expname "TumorsAndControls" --GEelitefold 1.5 --GEelitepval 0.05 --GEeliteptype "adjp"
-  --multiProcessing yes
+python /data/AltAnalyze/AltAnalyze.py --species Hs --platform RNASeq --bedDir "/data/experiment/" --groupdir "/data/experiment/groups.TumorsAndControls.txt" --compdir "/data/experiment/comps.TumorsAndControls.txt" --output "/data/experiment" --expname "TumorsAndControls" --GEelitefold 1.5 --GEelitepval 0.05 --GEeliteptype "adjp" --multiProcessing yes
 
 ### Run as: ./AltAnalyze.sh | bsub
 ```
