@@ -1,6 +1,6 @@
 ## About Us ##
 
-AltAnalyze is an open-source software project principally run by developers in the [Nathan Salomonis laboratory](http://www.cincinnatichildrens.org/bio/s/nathan-salomonis) at Cincinnati Children's Hosptial Medical Center and the University of Cincinnati. This project began in the laboratory of [Bruce Conklin](https://labs.gladstone.org/conklin) at the Gladstone Institutes. The goal of this project is to provide easy to use applications for biologists with little computational training as well as computational biologists for the analysis of microarray, bulk and single-cell RNA sequencing datasets.
+AltAnalyze is an open-source software project principally run by developers in the [Nathan Salomonis laboratory](http://www.cincinnatichildrens.org/bio/s/nathan-salomonis) at Cincinnati Children's Hosptial Medical Center and the University of Cincinnati. This project began in the laboratory of [Bruce Conklin](https://labs.gladstone.org/conklin) at the Gladstone Institutes. The goal of this project is to provide easy to use applications for biologists with little computational training as well as computational biologists for the analysis of microarray, bulk, and single-cell RNA sequencing datasets.
 
 AltAnalyze and its associated tools have provided a broad range novel biological insights across distinct domains of biology (see Citations below). A significnat focus of AltAnalyze is on the functional interpretation of results (alternative splicing, single-cell, gene regulatory mechanisms).
 
