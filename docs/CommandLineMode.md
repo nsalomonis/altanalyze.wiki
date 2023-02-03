@@ -37,9 +37,8 @@ _**Analyzing RNA-Seq files – FASTQ file directory using known groups**_
 
 ```javascript
 python AltAnalyze.py --platform "RNASeq" --species Mm 
-  --column_method hopach --rho 0.2 --ExpressionCutoff 1 --FoldDiff 4 
-  --SamplesDiffering 4 --excludeCellCycle conservative --output "C:/FASTQ_Files/" 
-  --expname "HSCs" --fastq_dir "C:/FASTQ_Files/" --runKallisto yes
+  --output "C:/FASTQ_Files/" --runKallisto yes
+  --expname "HSCs" --fastq_dir "C:/FASTQ_Files/" 
   --groupdir "C:/FASTQ_Files/groups.HSCs.txt" 
   --compdir "C:/FASTQ_Files/comps.HSCs.txt" --GEelitefold 1.5 
   --GEelitepval 0.05 --GEeliteptype "adjp"
