@@ -50,7 +50,7 @@ _**Analyzing RNA-Seq files – BAM files using default options and GO-Elite**_
 python AltAnalyze.py --species Hs --platform RNASeq --bedDir "C:/BAMFiles"
   --groupdir "C:/BAMFiles/groups.YourExperiment.txt"
   --compdir "C:/BAMFiles/comps.YourExperiment.txt" --output "C:/BAMFiles"
-  --expname "YourExperiment" --runGOElite yes" --GEelitefold 1.5 
+  --expname "YourExperiment" --runGOElite yes --GEelitefold 1.5 
   --GEelitepval 0.05 --GEeliteptype "adjp"
 ```
 
